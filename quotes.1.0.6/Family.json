@@ -1,0 +1,442 @@
+[
+    {
+        "id": "family-1",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "أحيانا تكون النعم التي ننسى شكر الله عليها هي الوجوه المألوفة التي تنتظرنا في البيت.",
+            "english": "Sometimes the blessings we forget to thank Allah for are the familiar faces waiting for us at home.",
+            "hindi": "कभी-कभी जिन नेमतों पर हम अल्लाह का शुक्र अदा करना भूल जाते हैं, वे घर पर हमारा इंतज़ार करने वाले अपने ही होते हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-2",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "يتعلم الأبناء جمال الرحمة ليس مما تعلمهم إياه فحسب، بل من رفقك بهم في البيت أيضا.",
+            "english": "Children learn the beauty of mercy not only from what you teach them, but from how gently you treat them at home.",
+            "hindi": "बच्चे रहमदिली की ख़ूबसूरती सिर्फ़ तुम्हारी सीख से नहीं, बल्कि घर में तुम्हारे नरम सुलूक से भी सीखते हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-3",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "البيت الجميل نعمة، لكن البيت الذي يعامل فيه الجميع باحترام كنز.",
+            "english": "A beautiful house is a blessing, but a home where everyone is treated with respect is a treasure.",
+            "hindi": "ख़ूबसूरत मकान एक नेमत है, मगर जिस घर में हर किसी की इज़्ज़त हो, वह एक ख़ज़ाना है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-4",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "احمد الله على إخوة يفهمون صمتك ويؤنسونك في حزنك دون أن يطلبوا منك تفسيره.",
+            "english": "Thank Allah for siblings who understand your silence and sit with you in your sadness without asking you to explain it.",
+            "hindi": "उन भाई-बहनों पर अल्लाह का शुक्र अदा करो जो तुम्हारी ख़ामोशी समझते हैं और तुम्हारे ग़म की वजह पूछे बिना तुम्हारे साथ रहते हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-5",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "أسأل الله أن يتذكر أبناؤك بعد سنوات طفولة ملأها العدل والمودة ودفء بيت لم يشعر فيه أحد بأنه أقل حبا من غيره.",
+            "english": "Years from now, may your children remember a childhood filled with fairness, affection and the warmth of a home where nobody felt less loved.",
+            "hindi": "अल्लाह करे बरसों बाद तुम्हारी औलाद को ऐसा बचपन याद आए जिसमें इंसाफ़, मुहब्बत और ऐसे घर का अपनापन था जहाँ किसी को कम प्यार मिलने का एहसास नहीं हुआ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-6",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "من أثمن ما تعلمه أبناءك أن يذكروا الله في السراء والضراء.",
+            "english": "Among the most precious things you can teach your children is to remember Allah in both happiness and hardship.",
+            "hindi": "अपनी औलाद को दी जाने वाली सबसे क़ीमती सीखों में से एक यह है कि वह ख़ुशी और मुश्किल दोनों में अल्लाह को याद रखे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-7",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "لا تتكون الأسرة المتحابة من أناس كاملين، بل من أناس يعترفون بأخطائهم ويسعون إلى إصلاحها.",
+            "english": "A loving family is not made of perfect people, but of people willing to admit mistakes and make things better.",
+            "hindi": "मुहब्बत भरा घर बेऐब लोगों से नहीं, बल्कि अपनी ग़लतियाँ मानकर उन्हें सुधारने की कोशिश करने वालों से बनता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-8",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "حين تتعلم الأسرة شكر الله على ما لديها، قد تصبح أبسط وجبة ذكرى جميلة.",
+            "english": "When a family learns to thank Allah for what it has, even an ordinary meal can become a beautiful memory.",
+            "hindi": "जब घरवाले मिली हुई नेमतों पर अल्लाह का शुक्र करना सीख लेते हैं, तो मामूली सा खाना भी ख़ूबसूरत याद बन सकता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-9",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "أحيانا تكون كلمة رقيقة من أحد أهل البيت كل ما كنت تتوق إليه من مواساة طوال اليوم.",
+            "english": "Sometimes a gentle word from someone at home is all the comfort you were longing for throughout the day.",
+            "hindi": "कभी-कभी घर में किसी अपने का एक नरम लफ़्ज़ ही वह सुकून होता है जिसकी तुम्हें पूरे दिन तलाश थी।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-10",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "لا تبذل كل جهدك في حماية صورة أسرتك أمام الناس حتى تنسى رعاية القلوب داخل بيتك.",
+            "english": "Do not spend so much effort protecting your family's image that you forget to care for the hearts within your home.",
+            "hindi": "अपने ख़ानदान की इज़्ज़त लोगों की नज़रों में बचाने में इतने मशग़ूल मत हो जाओ कि घर के दिलों की परवाह भूल जाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-11",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "اللهم لين قلوبنا حتى نعتذر إلى أحبائنا قبل أن يمر يوم آخر والجفاء بيننا.",
+            "english": "May Allah soften our hearts enough to apologize to our loved ones before another day passes with distance between us.",
+            "hindi": "या अल्लाह, हमारे दिलों को इतना नरम कर दे कि अपनों से माफ़ी माँग लें, इससे पहले कि दूरियों में एक और दिन गुज़र जाए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-12",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "حين تستمع إلى أهلك برفق، قد تكتشف هموما حملوها وحدهم لسنوات.",
+            "english": "When you listen to your family with kindness, you may discover worries they have been carrying alone for years.",
+            "hindi": "जब तुम अपनों की बात नरमी से सुनते हो, तो शायद उन फ़िक्रों का पता चले जिन्हें वे बरसों से अकेले सह रहे थे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-13",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "ليكن لطفك مع الغرباء هو نفسه لطفك مع أهلك حين لا يراك أحد.",
+            "english": "Let the kindness you show strangers be the same kindness your family receives when nobody else is watching.",
+            "hindi": "अजनबियों के साथ जो नरमी बरतते हो, वही नरमी अपने घरवालों के साथ भी रखो जब कोई और न देख रहा हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-14",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "قد تبعدك المسافات عن أحبائك، لكنها لا تمنعك من الدعاء لهم.",
+            "english": "Distance may keep you away from your loved ones, but it need not keep them out of your duas.",
+            "hindi": "फ़ासले तुम्हें अपनों से दूर रख सकते हैं, मगर उन्हें अपनी दुआओं में याद रखने से नहीं रोक सकते।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-15",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "احمد الله على أهل يهتمون ليس بسعادتك في الدنيا فحسب، بل بآخرتك أيضا.",
+            "english": "Thank Allah for family members who care not only about your happiness in this world, but also about your Akhirah.",
+            "hindi": "उन अपनों पर अल्लाह का शुक्र अदा करो जिन्हें सिर्फ़ तुम्हारी दुनिया की ख़ुशी नहीं, बल्कि तुम्हारी आख़िरत की भी फ़िक्र है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-16",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "اللهم املأ بيوتنا بالكلمات الطيبة والقلوب الصادقة والشجاعة على الاعتذار حين يؤذي بعضنا بعضا.",
+            "english": "O Allah, fill our homes with gentle words, honest hearts and the courage to apologize when we hurt one another.",
+            "hindi": "या अल्लाह, हमारे घरों को नरम बातों और सच्चे दिलों से भर दे, और एक-दूसरे का दिल दुखाने पर माफ़ी माँगने की हिम्मत दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-17",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "قد تصبح الأمسيات الصاخبة التي اعتدتها اليوم أكثر ذكريات الأسرة التي تشتاق إليها يوما ما.",
+            "english": "One day the noisy evenings you take for granted may become the family memories you miss the most.",
+            "hindi": "आज की जिन शोर भरी शामों को तुम मामूली समझते हो, शायद एक दिन उन्हीं की याद सबसे ज़्यादा आए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-18",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "لا تجعل الميراث أغلى عندك من العدل وصلة الرحم التي نشأت على محبتها.",
+            "english": "Never let an inheritance become more precious to you than justice and the family ties you grew up cherishing.",
+            "hindi": "विरासत को इंसाफ़ और उन रिश्तों से ज़्यादा क़ीमती मत समझो जिनकी मुहब्बत में तुम पले-बढ़े हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-19",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "ما أجمل الأسرة التي تفرح بنعم أفرادها دون حسد ويذكر بعضها بعضا عند الحاجة.",
+            "english": "There is beauty in a family that celebrates each other's blessings without envy and remembers each other in times of need.",
+            "hindi": "कितना ख़ूबसूरत है वह ख़ानदान जो बिना जलन के एक-दूसरे की नेमतों पर ख़ुश हो और ज़रूरत के वक़्त एक-दूसरे को याद रखे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-20",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "اللهم احفظ أبناءنا حين يغيبون عن أعيننا واهد قلوبهم حين يضطرون إلى اتخاذ قراراتهم دوننا.",
+            "english": "May Allah protect our children when they are beyond our sight, and guide their hearts when they must make choices without us.",
+            "hindi": "या अल्लाह, हमारी औलाद की हिफ़ाज़त कर जब वह हमारी नज़रों से दूर हो, और उसके दिलों की रहनुमाई कर जब उसे हमारे बिना फ़ैसले लेने पड़ें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-21",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "للفرح طعم خاص حين تسمع صغارك يذكرون الله بكلماتهم البريئة.",
+            "english": "There is a special joy in hearing your little ones remember Allah in their own innocent words.",
+            "hindi": "एक अलग ही ख़ुशी मिलती है जब अपने छोटे बच्चों को उनके मासूम अल्फ़ाज़ में अल्लाह को याद करते सुनते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-22",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "لا تنتظر اجتماع العائلة لتتذكر قريبا يقضي معظم أيامه وحيدا.",
+            "english": "Do not wait for a family gathering to remember the relative who spends most of their days alone.",
+            "hindi": "उस रिश्तेदार को याद करने के लिए किसी ख़ानदानी महफ़िल का इंतज़ार मत करो जो अपने ज़्यादातर दिन तन्हाई में गुज़ारता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-23",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "اللهم بارك في رزقنا الحلال الذي نطعم منه أهلنا مهما كان قليلا.",
+            "english": "May Allah put barakah in the halal earnings that feed our families, however modest those earnings may be.",
+            "hindi": "या अल्लाह, उस हलाल रिज़्क़ में बरकत अता कर जिससे हम अपने घरवालों को खिलाते हैं, चाहे वह कितना ही थोड़ा हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-24",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "قد ينسى أبناؤك الهدايا التي اشتريتها لهم، لكنهم قد يتذكرون دائما شعورهم بالأمان حين صارحوك بالحقيقة.",
+            "english": "Your children may forget the gifts you bought them, but they may always remember feeling safe enough to tell you the truth.",
+            "hindi": "तुम्हारी औलाद तुम्हारे दिए तोहफ़े भूल सकती है, मगर शायद हमेशा याद रखे कि तुमसे सच कहने में उसे कभी डर नहीं लगा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-25",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "اللهم اجعل بيوتنا أماكن نتذكر فيها حتى عند الغضب أن لأحبائنا كرامة عندك.",
+            "english": "May our homes be places where even in moments of anger, we remember that our loved ones have dignity before Allah.",
+            "hindi": "या अल्लाह, हमारे घर ऐसे हों जहाँ ग़ुस्से के लम्हों में भी हमें याद रहे कि तेरे सामने हमारे अपनों की भी इज़्ज़त है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-26",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "ما أجمل أن يكبر الإخوة ويستقل كل منهم بحياته ويظل بعضهم يجد وقتا للاطمئنان على بعض.",
+            "english": "How beautiful it is when siblings grow older, build separate lives, and still find time to check on one another.",
+            "hindi": "कितना ख़ूबसूरत है जब भाई-बहन बड़े होकर अपनी अलग ज़िंदगी बसा लें, फिर भी एक-दूसरे की ख़ैरियत पूछने का वक़्त निकालें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-27",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "اذكر أقاربك الذين رحلوا في دعائك، خاصة حين تعيد إليك عادات الأسرة المألوفة ذكرياتهم.",
+            "english": "Remember your relatives who have passed away in your duas, especially when familiar family traditions bring their memories back.",
+            "hindi": "गुज़र चुके रिश्तेदारों को अपनी दुआओं में याद रखो, ख़ासकर जब घर की पुरानी रस्में उनकी याद दिलाएँ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-28",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "ما أعظم نعمة الأسرة التي تذكرك بالله برفق حين تضل الطريق.",
+            "english": "What a blessing it is to have a family that reminds you of Allah with kindness when you lose your way.",
+            "hindi": "कितनी बड़ी नेमत हैं वे अपने जो राह भटकने पर तुम्हें नरमी से अल्लाह की याद दिलाते हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-29",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "قد يصبح وقتك في مساعدة أهلك في عمل عادي عبادة حين تكون نيتك رضا الله.",
+            "english": "The time you spend helping your family with an ordinary task can become worship when your intention is to please Allah.",
+            "hindi": "घर के किसी मामूली काम में अपनों की मदद करना भी इबादत बन सकता है, जब तुम्हारी नीयत अल्लाह की रज़ा हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-30",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "اللهم واس من في مجالس أسرهم مقعد فارغ لا يستطيع أحد أن يملأه.",
+            "english": "May Allah bring comfort to those whose family gatherings have an empty chair that no one else can fill.",
+            "hindi": "या अल्लाह, उन लोगों को सुकून अता कर जिनकी ख़ानदानी महफ़िल में किसी अपने की जगह ख़ाली है जिसे कोई और नहीं भर सकता।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-31",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "اللهم أصلح ما بين الأقارب الذين يتمنون الصلح، وارزق السكينة لمن يحتاجون إلى الحماية من الأذى.",
+            "english": "May Allah heal the distance between relatives who long for reconciliation, and grant peace to those who need protection from harm.",
+            "hindi": "या अल्लाह, सुलह की चाह रखने वाले रिश्तेदारों के बीच की दूरियाँ मिटा दे और जिन्हें तकलीफ़ से हिफ़ाज़त की ज़रूरत है उन्हें सुकून अता कर।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-32",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "قد لا تترك الأسرة مالا كثيرا، لكن كرمها وإحسانها قد يبقيان حيين في ذاكرة الأجيال.",
+            "english": "A family may leave behind little wealth, yet its generosity and kindness can remain alive in the memories of generations.",
+            "hindi": "कोई ख़ानदान भले ही ज़्यादा दौलत न छोड़ जाए, मगर उसकी सख़ावत और नेकी की यादें कई नस्लों तक ज़िंदा रह सकती हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-33",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "اللهم اجعل النعم التي ترزقنا إياها في بيتنا مصدر راحة لمن هم أقل منا حظا منها.",
+            "english": "O Allah, let the blessings You place in our home become a source of comfort for those who have less.",
+            "hindi": "या अल्लाह, हमारे घर को अता की हुई नेमतों को उन लोगों के लिए राहत का ज़रिया बना जिनके पास कम है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-34",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "بعض أجمل ذكريات العيد ليست عن الثياب الجديدة، بل عن الأحبة الذين اجتمعوا يوما حول مائدة واحدة.",
+            "english": "Some of the sweetest Eid memories are not about new clothes, but about the loved ones who once gathered around the same table.",
+            "hindi": "ईद की कुछ सबसे प्यारी यादें नए कपड़ों की नहीं, बल्कि उन अपनों की होती हैं जो कभी एक ही दस्तरख़्वान पर साथ बैठते थे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-35",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "اللهم ارزق كل طفل فرحة أن يكون محبوبا لذاته لا لما يحققه من نجاح فحسب.",
+            "english": "May Allah grant every child the joy of being loved for who they are, not only for what they achieve.",
+            "hindi": "या अल्लाह, हर बच्चे को यह ख़ुशी अता कर कि उसे उसकी अपनी शख़्सियत के लिए चाहा जाए, सिर्फ़ उसकी कामयाबी के लिए नहीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-36",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "اللهم اجعل القرآن مسموعا في بيوتنا ومفهوما في قلوبنا وظاهرا في معاملتنا لأهلنا.",
+            "english": "May the Quran be heard in our homes, understood in our hearts, and reflected in the way we treat our families.",
+            "hindi": "या अल्लाह, हमारे घरों में क़ुरआन की तिलावत हो, हमारे दिल उसकी बात समझें और अपनों के साथ हमारे सुलूक में उसकी हिदायत नज़र आए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-37",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "ما أجمل القريب الذي يعرف معاناتك ويحفظ أسرارك ويذكرك في دعائه.",
+            "english": "There is quiet beauty in a relative who knows your struggles, guards your secrets and remembers you in their duas.",
+            "hindi": "कितना ख़ूबसूरत है वह रिश्ता जो तुम्हारी तकलीफ़ों से वाक़िफ़ हो, तुम्हारे राज़ महफ़ूज़ रखे और तुम्हें अपनी दुआओं में याद करे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-38",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "أفسح لكبار السن مكانا في أسرتك، فقد تحمل حكاياتهم ذكريات لا تستطيع صورة أن تحفظها.",
+            "english": "Make room in your family for the elderly, whose stories may hold memories that no photograph could ever preserve.",
+            "hindi": "अपने ख़ानदान के बुज़ुर्गों को वक़्त और जगह दो, उनकी बातों में शायद ऐसी यादें हों जिन्हें कोई तस्वीर महफ़ूज़ नहीं रख सकती।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-39",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "اللهم قو من يرعون مرضى أهلهم وارزقهم لحظات راحة دون شعور بالذنب.",
+            "english": "May Allah give strength to those caring for sick family members and grant them moments of rest without guilt.",
+            "hindi": "या अल्लाह, बीमार घरवालों की देखभाल करने वालों को ताक़त दे और उन्हें बिना मलाल के आराम के कुछ लम्हे अता कर।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "family-40",
+        "category": "Family",
+        "text":
+        {
+            "arabic": "الأهل الذين ترجو لقاءهم في الجنة يستحقون لطفك اليوم، فلا تنتظر حتى لا يبقى لك منهم إلا الذكريات.",
+            "english": "The family you hope to meet in Jannah deserves your kindness today. Do not wait until memories are all you have left.",
+            "hindi": "जिन अपनों से जन्नत में मिलने की उम्मीद है, वे आज तुम्हारी नरमी के हक़दार हैं। उस वक़्त का इंतज़ार मत करो जब सिर्फ़ यादें बाक़ी रह जाएँ।"
+        },
+        "reference": ""
+    }
+]

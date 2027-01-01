@@ -1,0 +1,442 @@
+[
+    {
+        "id": "peace-1",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+            "english": "Indeed, in the remembrance of Allah do hearts find peace.",
+            "hindi": "बेशक अल्लाह के ज़िक्र से दिलों को सुकून मिलता है।"
+        },
+        "reference": "Quran 13:28"
+    },
+    {
+        "id": "peace-2",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "هُوَ الَّذِي أَنْزَلَ السَّكِينَةَ فِي قُلُوبِ الْمُؤْمِنِينَ",
+            "english": "He is the One who sent down tranquility into the hearts of the believers.",
+            "hindi": "वही है जिसने ईमान वालों के दिलों में सुकून उतारा।"
+        },
+        "reference": "Quran 48:4"
+    },
+    {
+        "id": "peace-3",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "سَلَامٌ قَوْلًا مِنْ رَبٍّ رَحِيمٍ",
+            "english": "Peace, a word from a Merciful Lord.",
+            "hindi": "सलाम, एक रहमत वाले रब की तरफ़ से।"
+        },
+        "reference": "Quran 36:58"
+    },
+    {
+        "id": "peace-4",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "ابذل ما تستطيع ثم فوّض أمرك إلى الله، فلا يلزمك أن تتحكم في كل شيء لتجد السكينة.",
+            "english": "Do what you can and entrust the rest to Allah; you do not need to control everything to find peace.",
+            "hindi": "जो तुम्हारे बस में है वह करो और बाक़ी अल्लाह के हवाले कर दो। सुकून के लिए हर चीज़ पर क़ाबू पाना ज़रूरी नहीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-5",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "حين تتعب من البحث عن الأجوبة، خذ وقتًا للصلاة واسأل الله أن يرزق قلبك السكينة.",
+            "english": "When searching for answers leaves you exhausted, make time for prayer and ask Allah to grant your heart tranquility.",
+            "hindi": "जब जवाब तलाश करते-करते थक जाओ, नमाज़ के लिए वक़्त निकालो और अल्लाह से दिल का सुकून माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-6",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "يمكنك أن تشعر بالخوف وتتوكل على الله في الوقت نفسه، فليس عليك أن تنتظر زوال الخوف حتى تتوكل عليه.",
+            "english": "You can feel afraid and still trust Allah; you do not have to wait for fear to disappear before relying on Him.",
+            "hindi": "डर महसूस होने के बावजूद तुम अल्लाह पर भरोसा रख सकते हो। तवक्कुल के लिए डर का ख़त्म होना ज़रूरी नहीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-7",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "حين تعجز عن وصف ألمك، تدبر القرآن واسأل الله أن يجعل آياته سلوى لقلبك.",
+            "english": "When you cannot describe your pain, reflect on the Quran and ask Allah to make its verses your comfort.",
+            "hindi": "जब अपनी तकलीफ़ बयान न कर सको, क़ुरआन की आयतों पर ग़ौर करो और अल्लाह से उनके ज़रिए सुकून माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-8",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اسأل الله أن يرزقك الرضا بما لا تستطيع تغييره والشجاعة لإصلاح ما تستطيع إصلاحه.",
+            "english": "Ask Allah for contentment with what you cannot change and the courage to improve what you still can.",
+            "hindi": "अल्लाह से उन बातों पर राज़ी रहने की तौफ़ीक़ माँगो जिन्हें बदल नहीं सकते, और जिन्हें बदल सकते हो उन्हें सुधारने की हिम्मत माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-9",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "ليس عليك أن تفهم كل ما حدث لتسأل الله أن يرزقك السكينة وأنت تمضي في حياتك.",
+            "english": "You do not need to understand everything that happened before asking Allah for peace as you move forward.",
+            "hindi": "आगे बढ़ते हुए अल्लाह से सुकून माँगने के लिए गुज़री हुई हर बात को समझना ज़रूरी नहीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-10",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "قد تمر بأيام مضطربة، فاستمر في عبادة الله واسأله السكينة ولو لم تجدها بعد.",
+            "english": "Even on restless days, continue worshipping Allah and asking Him for peace, even if you have not found it yet.",
+            "hindi": "बेचैनी के दिनों में भी अल्लाह की इबादत करते रहो और उससे सुकून माँगो, चाहे अभी सुकून न मिला हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-11",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "الله يعلم ما في قلبك وإن عجزت عن وصفه، فادعه بما تستطيع ولا تستح من ضعفك.",
+            "english": "Allah knows what your heart carries even when you cannot explain it; make dua as best you can without shame.",
+            "hindi": "अल्लाह तुम्हारे दिल का हाल जानता है, चाहे तुम उसे बयान न कर सको। अपनी कमज़ोरी से शर्माए बिना दुआ करो, जैसे भी कर सको।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-12",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا سكينة لا تفسدها كلمات الناس القاسية، وقلوبا لا ترد الأذى بالأذى.",
+            "english": "O Allah, grant us peace undisturbed by harsh words and hearts that do not repay hurt with hurt.",
+            "hindi": "ऐ अल्लाह, हमें ऐसा सुकून दे जिसे लोगों की कड़वी बातें न छीन सकें, और ऐसे दिल दे जो तकलीफ़ का जवाब तकलीफ़ से न दें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-13",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "حين تخاف مما يحمله الغد، اسأل الله أن يرزقك سكينة اليوم والعون على ما يأتي.",
+            "english": "When tomorrow frightens you, ask Allah for peace today and the strength to face whatever comes your way.",
+            "hindi": "जब आने वाले कल का डर सताए, अल्लाह से आज का सुकून और आगे आने वाली मुश्किलों का सामना करने की ताक़त माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-14",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "لا تقس حياتك بحياة الآخرين، واشكر الله على ما رزقك واسأله البركة فيما بين يديك.",
+            "english": "Do not measure your life against someone else’s; thank Allah for what you have and ask Him for barakah.",
+            "hindi": "अपनी ज़िंदगी को दूसरों की ज़िंदगी से मत तोलो। जो मिला है उस पर अल्लाह का शुक्र करो और उससे बरकत माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-15",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا قلوبًا تنام شاكرة لنعمك، راجية رحمتك، مطمئنة إلى تدبيرك.",
+            "english": "O Allah, grant us hearts that fall asleep grateful for Your blessings, hopeful of Your mercy and trusting Your wisdom.",
+            "hindi": "ऐ अल्लाह, हमें ऐसे दिल अता फ़रमा जो तेरी नेमतों का शुक्र करते हुए, तेरी रहमत की उम्मीद और तेरी हिकमत पर भरोसा रखते हुए सोएँ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-16",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم هوّن على من يبتسم أمام الناس ثم يقضي ليله وحيدًا مع هموم لا يستطيع وصفها.",
+            "english": "O Allah, ease the burden of those who smile before others and spend their nights alone with worries they cannot describe.",
+            "hindi": "ऐ अल्लाह, उन लोगों की तकलीफ़ आसान फ़रमा जो सबके सामने मुस्कुराते हैं और रातें अकेले ऐसी फ़िक्रों में गुज़ारते हैं जिन्हें बयान नहीं कर पाते।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-17",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "ليس من ضعف الإيمان أن تحتاج إلى من يسمعك، فاستعن بالله وتحدث إلى شخص تثق به.",
+            "english": "Needing someone to listen is not a sign of weak faith; seek Allah’s help and speak to someone you trust.",
+            "hindi": "किसी सुनने वाले की ज़रूरत होना कमज़ोर ईमान की निशानी नहीं। अल्लाह से मदद माँगो और किसी भरोसेमंद इंसान से बात करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-18",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا سلاما لا يتوقف على مدح الناس، وقلوبا تطلب رضاك قبل رضاهم.",
+            "english": "O Allah, grant us peace that does not depend on praise, and hearts that seek Your pleasure above people’s approval.",
+            "hindi": "ऐ अल्लाह, हमें ऐसा सुकून दे जो लोगों की तारीफ़ का मोहताज न हो, और ऐसे दिल दे जो लोगों की रज़ा से पहले तेरी रज़ा चाहें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-19",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزق من أثقلته أحزانه لحظات من السكينة، وأملا في رحمتك لا ينطفئ.",
+            "english": "O Allah, grant moments of tranquility to those weighed down by sorrow, and hope in Your mercy that never fades.",
+            "hindi": "ऐ अल्लाह, ग़मों से दबे हुए लोगों को सुकून के लम्हे दे और अपनी रहमत की ऐसी उम्मीद दे जो कभी न बुझे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-20",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم طهّر قلوبنا من الحسد، وعلّمنا أن نفرح بنعم الآخرين كما نفرح بما رزقتنا.",
+            "english": "O Allah, cleanse our hearts of envy and teach us to rejoice in others’ blessings as we rejoice in our own.",
+            "hindi": "ऐ अल्लाह, हमारे दिलों को हसद से पाक कर और हमें दूसरों की नेमतों पर वैसे ही खुश होना सिखा जैसे अपनी नेमतों पर होते हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-21",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "حين تشتاق إلى عزيز مات، اسأل الله أن يرحمه ويرزقك الصبر.",
+            "english": "When you miss a loved one who has passed away, ask Allah for mercy upon them and patience for yourself.",
+            "hindi": "जब किसी दुनिया से जा चुके अज़ीज़ की याद आए, अल्लाह से उसके लिए रहमत और अपने लिए सब्र माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-22",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا قلوبا تجد الأنس بذكرك حين تخلو من حولنا الأماكن التي كانت عامرة بالأحبة.",
+            "english": "O Allah, grant our hearts comfort in Your remembrance when the places once filled with loved ones become quiet.",
+            "hindi": "ऐ अल्लाह, जब अपनों से आबाद रहने वाली जगहें ख़ामोश हो जाएँ, हमारे दिलों को अपने ज़िक्र से सुकून अता फ़रमा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-23",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم اجعل بيوتنا آمنة، وألسنتنا رحيمة، وقلوبنا قادرة على الاعتذار حين نخطئ في حق من نحب.",
+            "english": "O Allah, make our homes safe, our words gentle and our hearts willing to apologize when we hurt those we love.",
+            "hindi": "ऐ अल्लाह, हमारे घरों को महफ़ूज़, हमारी ज़बान को नरम और हमारे दिलों को ऐसा बना कि अपनों को ठेस पहुँचाने पर माफ़ी माँग सकें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-24",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا سلاما لا نحتاج معه إلى إخفاء آلامنا، وصحبة نستطيع معها أن نتحدث دون خوف.",
+            "english": "O Allah, grant us peace without having to hide our pain, and companionship where we can speak without fear.",
+            "hindi": "ऐ अल्लाह, हमें ऐसा सुकून दे जिसमें अपनी तकलीफ़ छुपानी न पड़े, और ऐसी सोहबत दे जिसमें बिना डर के बात कर सकें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-25",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزق من ينتظر خبرًا عن عزيز مريض سكينة في الانتظار، وارزق مريضه الشفاء والعافية.",
+            "english": "O Allah, comfort those waiting for news of an ill loved one, and grant their loved ones healing and well-being.",
+            "hindi": "ऐ अल्लाह, किसी बीमार अज़ीज़ की ख़बर का इंतज़ार करने वालों को सुकून दे और उनके अज़ीज़ को शिफ़ा और आफ़ियत अता फ़रमा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-26",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "حين تستيقظ مثقل القلب، لا تقس يومك كله بأول شعور فيه، واسأل الله العون والبركة.",
+            "english": "When you wake with a heavy heart, do not judge the whole day by its first feeling; ask Allah for help and barakah.",
+            "hindi": "जब सुबह दिल भारी हो, तो पहले एहसास से पूरे दिन का अंदाज़ा मत लगाओ। अल्लाह से मदद और बरकत माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-27",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "في هدوء الليل، اذكر الله واسأله أن يرزق قلبك السكينة وإن بقيت همومك إلى الصباح.",
+            "english": "In the stillness of night, remember Allah and ask for tranquility, even if your worries remain until morning.",
+            "hindi": "रात की ख़ामोशी में अल्लाह का ज़िक्र करो और उससे सुकून माँगो, चाहे तुम्हारी फ़िक्र सुबह तक बाक़ी रहे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-28",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا قناعة لا تمنعنا من السعي، وطموحا لا يسلبنا شكر ما أنعمت به علينا.",
+            "english": "O Allah, grant us contentment that does not prevent effort, and ambition that never takes away gratitude for Your blessings.",
+            "hindi": "ऐ अल्लाह, हमें ऐसा इत्मीनान दे जो कोशिश से न रोके, और ऐसे मक़सद दे जो तेरी नेमतों का शुक्र करना न भुलाएँ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-29",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "إذا أثقلتك ذكريات أخطائك فتب إلى الله وأصلح ما تستطيع، ولا تجعل الندم يقطع رجاءك في رحمته.",
+            "english": "When memories of mistakes weigh on you, repent to Allah, repair what you can and never let regret destroy your hope in His mercy.",
+            "hindi": "जब ग़लतियों की यादें दिल पर भारी हों, अल्लाह से तौबा करो, जो सुधार सकते हो सुधारो और पछतावे को उसकी रहमत की उम्मीद ख़त्म न करने दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-30",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزق من يخاف على رزقه قوتًا حلالًا، وقلبًا يرجوك، ومن يعينه في أيام الشدة.",
+            "english": "O Allah, grant those worried about their livelihood lawful provision, hearts hopeful in You and people who help them through hardship.",
+            "hindi": "ऐ अल्लाह, रोज़ी की फ़िक्र करने वालों को हलाल रिज़्क़, तुझसे उम्मीद रखने वाले दिल और मुश्किल दिनों में मदद करने वाले लोग अता फ़रमा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-31",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "لا يلزمك أن تبتسم في كل يوم صعب، فاعترف بما تشعر به واسأل الله الصبر والعافية.",
+            "english": "You need not smile through every difficult day; acknowledge your feelings and ask Allah for patience and well-being.",
+            "hindi": "हर मुश्किल दिन मुस्कुराना ज़रूरी नहीं। अपने एहसासों को स्वीकार करो और अल्लाह से सब्र और आफ़ियत माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-32",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا أصدقاء نطمئن إلى صحبتهم، يذكروننا بك ويحفظون أسرارنا حين نأتمنهم عليها.",
+            "english": "O Allah, grant us friends whose company feels safe, who remind us of You and protect the secrets we entrust to them.",
+            "hindi": "ऐ अल्लाह, हमें ऐसे दोस्त दे जिनकी सोहबत में सुकून मिले, जो तेरी याद दिलाएँ और हमारे सौंपे हुए राज़ों की हिफ़ाज़त करें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-33",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم اجعل لحظات السجود أنسا لقلوبنا المتعبة حين نعجز عن وصف ما يؤلمنا.",
+            "english": "O Allah, make our moments of sajdah a comfort to our weary hearts when we cannot describe our pain.",
+            "hindi": "ऐ अल्लाह, जब हम अपनी तकलीफ़ बयान न कर सकें, सज्दे के लम्हों को हमारे थके हुए दिलों का सुकून बना दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-34",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا الرفق بمن يمرون بأيام صعبة، فلا نزيد همومهم بكلمة ولا نستهين بما يشعرون به.",
+            "english": "O Allah, help us be gentle with those facing difficult days, never adding to their worries or dismissing what they feel.",
+            "hindi": "ऐ अल्लाह, मुश्किल दिनों से गुज़रने वालों के साथ नरमी की तौफ़ीक़ दे, ताकि हम उनकी फ़िक्र न बढ़ाएँ और उनके एहसास को मामूली न समझें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-35",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم طهر قلوبنا من الحقد، وارزقنا سلاما لا يتوقف على اعتذار أحد.",
+            "english": "O Allah, cleanse our hearts of resentment and grant us peace that does not depend on an apology.",
+            "hindi": "ऐ अल्लाह, हमारे दिलों से रंजिश दूर कर दे और हमें ऐसा सुकून दे जो किसी की माफ़ी का मोहताज न हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-36",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزق من لا يجد مكانًا آمنًا مأوى يحفظه، ومن يخاف على أهله أمنًا وسلامًا.",
+            "english": "O Allah, grant shelter to those without a safe place and peace to those who fear for their families.",
+            "hindi": "ऐ अल्लाह, जिनके पास महफ़ूज़ जगह नहीं उन्हें पनाह दे और जिन्हें अपने घरवालों की फ़िक्र है उन्हें अमन और सलामती दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-37",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزق من تطول لياليه بالهم سكينة في قلبه، ونوما هانئا، وصباحا يحمل له أملا جديدا.",
+            "english": "O Allah, grant tranquility, restful sleep and a morning filled with renewed hope to those whose nights feel endless with worry.",
+            "hindi": "ऐ अल्लाह, जिनकी रातें फ़िक्र में लंबी हो जाती हैं, उन्हें दिल का सुकून, आराम की नींद और नई उम्मीद भरी सुबह अता फ़रमा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-38",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا السكينة في أيام الانتظار، ولا تجعل قلوبنا تفقد الرجاء في رحمتك حين تتأخر الإجابات.",
+            "english": "O Allah, grant us tranquility in seasons of waiting, and keep our hearts hopeful in Your mercy when answers take time.",
+            "hindi": "ऐ अल्लाह, इंतज़ार के दिनों में हमें सुकून दे और जब जवाब मिलने में देर हो, हमारे दिलों में अपनी रहमत की उम्मीद बनाए रख।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-39",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم اجعل آخر كلماتنا شهادة التوحيد، وارزقنا برحمتك سلامًا لا ينقطع في الجنة.",
+            "english": "O Allah, make the testimony of faith our final words and grant us, by Your mercy, everlasting peace in Jannah.",
+            "hindi": "ऐ अल्लाह, हमारे आख़िरी अल्फ़ाज़ कलिमा-ए-तौहीद बना और अपनी रहमत से हमें जन्नत का कभी न ख़त्म होने वाला सुकून अता फ़रमा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "peace-40",
+        "category": "Peace",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا في الدنيا سكينة تعيننا على طاعتك، وفي الآخرة دارا لا نخاف فيها فراق من نحب.",
+            "english": "O Allah, grant us tranquility that helps us obey You in this life, and a home in the Hereafter where we need not fear separation from our loved ones.",
+            "hindi": "ऐ अल्लाह, दुनिया में हमें ऐसा सुकून दे जो तेरी इताअत में मदद करे, और आख़िरत में ऐसा ठिकाना दे जहाँ अपनों से जुदाई का डर न हो।"
+        },
+        "reference": ""
+    }
+]

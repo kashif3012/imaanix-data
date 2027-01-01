@@ -1,0 +1,442 @@
+[
+    {
+        "id": "gratitude-1",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "تذكّر النعم يوقظ قلبًا كاد أن يعتادها",
+            "english": "Remembering blessings awakens the heart before it becomes blind to them.",
+            "hindi": "नेमतों को याद करना दिल को उनसे बेखबर होने से पहले जगा देता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-2",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "الشكر يظهر في لطفك مع من كانوا سببًا في نعمك",
+            "english": "Gratitude appears in how gently you treat those through whom blessings reached you.",
+            "hindi": "शुक्र इस बात में दिखाई देता है कि इंसान उन लोगों के साथ कितनी नरमी रखता है जिनके ज़रिए उसे नेमतें मिलीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-3",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "من شكر النعمة أن تستعملها فيما يرضي الله",
+            "english": "Part of gratitude is using Allah’s blessings in ways that please Him.",
+            "hindi": "नेमत का शुक्र यह भी है कि इंसान उसे अल्लाह की रज़ा में इस्तेमाल करे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-4",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "أحيانًا يكون الشكر على ما نجاك الله منه، لا على ما أعطاك فقط.",
+            "english": "Sometimes gratitude is for what Allah saved you from, not only what He gave you.",
+            "hindi": "कभी-कभी शुक्र सिर्फ मिली हुई नेमतों पर नहीं, बल्कि उस बात पर भी होता है जिससे अल्लाह ने तुम्हें बचाया।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-5",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "من عاش شاكرًا رأى الجمال في تفاصيل لا يلتفت إليها كثيرون",
+            "english": "The one who lives gratefully begins to see beauty in details most people walk past.",
+            "hindi": "जो इंसान शुक्र के साथ जीता है, वह उन बारीकियों में भी खूबसूरती देख लेता है जिन पर ज़्यादातर लोग ध्यान ही नहीं देते।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-6",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "الحمد لله ليست مجرد كلمة، بل إدراك للنعمة ومعرفة بمن أنعم بها.",
+            "english": "Alhamdulillah is more than a phrase. It is recognizing the blessing and remembering the One who gave it.",
+            "hindi": "अल्हम्दुलिल्लाह सिर्फ एक लफ़्ज़ नहीं। यह नेमत को पहचानना और नेमत देने वाले को याद रखना है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-7",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "كلما ازداد حمدك قلّ شعورك بالنقص",
+            "english": "The more your heart learns praise, the less it becomes consumed by what is missing.",
+            "hindi": "जितना दिल हम्द सीखता है, उतना ही वह कमी के एहसास से आज़ाद होने लगता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-8",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "الشكر لا يلغي الحزن لكنه يمنع القلب من الجحود",
+            "english": "Gratitude does not erase sadness, but it protects the heart from becoming ungrateful while hurting.",
+            "hindi": "शुक्र ग़म को मिटाता नहीं, लेकिन दर्द के बीच भी दिल को नाशुक्रा होने से बचा लेता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-9",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "أجمل الشكر أن تبقى قريبًا من الله حين تتسع عليك الدنيا",
+            "english": "One of the most beautiful forms of gratitude is staying close to Allah even when life becomes easy.",
+            "hindi": "शुक्र की सबसे खूबसूरत सूरतों में से एक यह है कि जब दुनिया आसान हो जाए तब भी इंसान अल्लाह के करीब बना रहे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-10",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "قد يغير الشكر نظرتك إلى الحياة وإن لم تتغير ظروفك.",
+            "english": "Gratitude can change the way you see life, even when your circumstances remain the same.",
+            "hindi": "शुक्र ज़िंदगी को देखने का तुम्हारा नज़रिया बदल सकता है, चाहे हालात वैसे ही रहें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-11",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "ليس كل شكر يقال بالكلمات؛ فقد تعبر عنه دمعة صادقة أو سجدة طويلة أو قلب تعجز الكلمات عن وصف ما فيه.",
+            "english": "Not all gratitude is spoken. Sometimes it lives in a sincere tear, a long prostration, or a heart too full for words.",
+            "hindi": "हर शुक्र अल्फ़ाज़ में नहीं होता। कभी वह एक सच्चे आँसू, एक लंबे सज्दे या ऐसे दिल में होता है जिसके जज़्बात अल्फ़ाज़ में नहीं समाते।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-12",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "حين تدرك أن كل ما عندك فضل يبدأ الحمد الحقيقي",
+            "english": "True praise begins when you realize everything you have is Allah’s favor.",
+            "hindi": "असली हम्द तब शुरू होती है जब इंसान समझ ले कि उसके पास जो कुछ है वह अल्लाह का फ़ज़्ल है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-13",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "أجمل الحمد ما خرج من قلب عرف مرارة الفقد ثم بقي ممتنًا",
+            "english": "One of the most beautiful forms of praise comes from a heart that has known loss, yet still chooses gratitude.",
+            "hindi": "हम्द की सबसे खूबसूरत सूरतों में से एक वह है जो ऐसे दिल से निकले जिसने खोने का दर्द जाना हो, लेकिन फिर भी शुक्र को चुना हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-14",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "أحيانًا يبدأ الشكر حين تكف عن مقارنة نفسك بالآخرين وترضى بما عندك.",
+            "english": "Sometimes gratitude begins when you stop comparing yourself to others and start appreciating what you have.",
+            "hindi": "कभी-कभी शुक्र तब शुरू होता है जब तुम दूसरों से अपना मुक़ाबला करना छोड़कर अपनी नेमतों की क़दर करने लगते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-15",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "أجمل النعم قلبٌ لا ينسى صاحب النعمة",
+            "english": "One of the greatest blessings is a heart that never forgets the Giver.",
+            "hindi": "सबसे बड़ी नेमतों में से एक ऐसा दिल है जो नेमत देने वाले को कभी न भूले।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-16",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "لا تنتظر يومًا مثاليًا لتقول الحمد لله.",
+            "english": "Do not wait for a perfect day to say Alhamdulillah.",
+            "hindi": "अल्हम्दुलिल्लाह कहने के लिए किसी बेहतरीन दिन का इंतज़ार मत करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-17",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "قد تكون حياتك العادية حلمًا يتمناه غيرك.",
+            "english": "Your ordinary life may be someone else's dream. Thank Allah for what you have.",
+            "hindi": "तुम्हारी आम सी ज़िंदगी किसी और का ख़्वाब हो सकती है। जो मिला है उस पर अल्लाह का शुक्र करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-18",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "قبل أن تطلب المزيد، اشكر الله على ما أعطاك.",
+            "english": "Before asking for more, thank Allah for what He has already given you.",
+            "hindi": "और माँगने से पहले उस पर अल्लाह का शुक्र करो जो वह तुम्हें दे चुका है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-19",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "بيت يأويك وطعام يكفيك؛ نعم تستحق الحمد.",
+            "english": "A home to shelter you and enough food to eat are blessings worth thanking Allah for.",
+            "hindi": "रहने को घर और खाने को खाना, ऐसी नेमतें हैं जिन पर अल्लाह का शुक्र करना चाहिए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-20",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "لا تجعل انشغالك بطلب الرزق ينسيك شكر الرازق.",
+            "english": "Do not let the pursuit of provision make you forget to thank the Provider.",
+            "hindi": "रिज़्क़ की तलाश में रिज़्क़ देने वाले का शुक्र करना मत भूलो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-21",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "اشكر الله على من يسأل عنك بصدق.",
+            "english": "Thank Allah for the people who genuinely care about you.",
+            "hindi": "उन लोगों के लिए अल्लाह का शुक्र करो जो सच्चे दिल से तुम्हारी फ़िक्र करते हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-22",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "كم من دعوة دعوتها بالأمس أصبحت جزءًا من حياتك اليوم؛ فلا تنس الحمد.",
+            "english": "How many of yesterday's prayers are part of your life today? Do not forget to say Alhamdulillah.",
+            "hindi": "कल की कितनी दुआएँ आज तुम्हारी ज़िंदगी का हिस्सा हैं। अल्हम्दुलिल्लाह कहना मत भूलो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-23",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "اجعل نجاحك سببًا للتواضع والشكر، لا للغرور.",
+            "english": "Let your success be a reason for humility and gratitude, not pride.",
+            "hindi": "अपनी कामयाबी को गुरूर की नहीं, आजिज़ी और शुक्र की वजह बनाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-24",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "الحمد لله على القدرة على البدء من جديد.",
+            "english": "Alhamdulillah for the ability to begin again.",
+            "hindi": "दोबारा शुरुआत करने की हिम्मत पर अल्हम्दुलिल्लाह।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-25",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "إذا وجدت وقتًا للصلاة فاشكر الله، ولا تجعل انشغالك يحرمك من هذه النعمة.",
+            "english": "When you have time to pray, thank Allah. Do not let a busy life take that blessing away.",
+            "hindi": "जब नमाज़ का वक़्त मिले तो अल्लाह का शुक्र करो। अपनी मसरूफ़ियत की वजह से इस नेमत से महरूम मत हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-26",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "من شكر المال أن تجعل للمحتاج نصيبًا منه.",
+            "english": "One way to thank Allah for wealth is to share it with someone in need.",
+            "hindi": "दौलत का शुक्र करने का एक तरीक़ा यह है कि उसमें से किसी ज़रूरतमंद की मदद करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-27",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "لا تنس الحمد حين تتحقق الأمنية التي طال دعاؤك بها.",
+            "english": "When the wish you prayed for finally comes true, do not forget Alhamdulillah.",
+            "hindi": "जिस तमन्ना के लिए लंबे अरसे तक दुआ की, उसके पूरा होने पर अल्हम्दुलिल्लाह कहना मत भूलो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-28",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "اشكر الله على علم نافع، وزد شكرك بتعليمه لغيرك.",
+            "english": "Thank Allah for beneficial knowledge, and express your gratitude by sharing it with others.",
+            "hindi": "फ़ायदेमंद इल्म पर अल्लाह का शुक्र करो और उसे दूसरों को सिखाकर अपने शुक्र का इज़हार करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-29",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "قد لا تملك كل ما تحب، لكنك تستطيع أن تقدر ما تملك.",
+            "english": "You may not have everything you love, but you can appreciate what you already have.",
+            "hindi": "तुम्हारे पास हर पसंदीदा चीज़ नहीं होगी, मगर जो तुम्हारे पास है उसकी क़दर कर सकते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-30",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "الحمد لله على لحظات الراحة بين أيام التعب.",
+            "english": "Alhamdulillah for moments of rest between tiring days.",
+            "hindi": "थकान भरे दिनों के बीच राहत के लम्हों पर अल्हम्दुलिल्लाह।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-31",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "حين تعود إلى بيتك سالمًا، تذكر أن السلامة نعمة.",
+            "english": "When you return home safely, remember that safety itself is a blessing.",
+            "hindi": "जब सही-सलामत घर लौटो, याद रखो कि सलामती भी एक नेमत है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-32",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "لا تقيس نعم الله عليك بما يعرضه الناس من حياتهم.",
+            "english": "Do not measure Allah's blessings in your life against the life others choose to show you.",
+            "hindi": "अल्लाह की दी हुई नेमतों को दूसरों की दिखाई हुई ज़िंदगी से मत आँको।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-33",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "اشكر الله على من يعلمك الخير ويذكرك به.",
+            "english": "Thank Allah for those who teach you goodness and remind you of it.",
+            "hindi": "उन लोगों के लिए अल्लाह का शुक्र करो जो तुम्हें नेकी सिखाते और याद दिलाते हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-34",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "إذا بقي والداك معك فأحسن إليهما، واشكر الله على فرصة برهما.",
+            "english": "If your parents are still with you, cherish them and thank Allah for the opportunity to serve them.",
+            "hindi": "अगर तुम्हारे वालिदैन तुम्हारे साथ हैं, उनकी क़दर करो और उनकी ख़िदमत के मौक़े पर अल्लाह का शुक्र करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-35",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "ليس عليك أن تنكر ألمك حتى تكون شاكرًا؛ يمكنك أن تحزن وتحمد الله في الوقت نفسه.",
+            "english": "You do not have to deny your pain to be grateful. You can grieve and still say Alhamdulillah.",
+            "hindi": "शुक्रगुज़ार होने के लिए अपने दर्द को झुठलाना ज़रूरी नहीं। तुम ग़म में भी अल्हम्दुलिल्लाह कह सकते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-36",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "قبل النوم تذكر نعمة واحدة واشكر الله عليها.",
+            "english": "Before sleeping, remember one blessing and thank Allah for it.",
+            "hindi": "सोने से पहले एक नेमत याद करो और उस पर अल्लाह का शुक्र करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-37",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "لا تجعل النعمة التي تنتظرها تنسيك النعم التي تعيش فيها.",
+            "english": "Do not let the blessing you are waiting for make you forget the blessings you are living with.",
+            "hindi": "जिस नेमत का इंतज़ार है, उसकी वजह से उन नेमतों को मत भूलो जिनके साथ आज जी रहे हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-38",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "اشكر الله على قدرتك على مساعدة غيرك، فليس العطاء نعمة للآخذ وحده.",
+            "english": "Thank Allah for the ability to help others. Giving is a blessing for more than just the receiver.",
+            "hindi": "दूसरों की मदद करने की ताक़त पर अल्लाह का शुक्र करो। देना सिर्फ पाने वाले के लिए नेमत नहीं है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-39",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "الحمد لله على الهداية، ونسأله الثبات عليها.",
+            "english": "Alhamdulillah for guidance. May Allah keep us steadfast upon it.",
+            "hindi": "हिदायत पर अल्हम्दुलिल्लाह। अल्लाह हमें उस पर क़ायम रखे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "gratitude-40",
+        "category": "Shukr",
+        "text":
+        {
+            "arabic": "لا تنتظر أن تفقد نعمة حتى تعرف قيمتها؛ اشكر الله عليها وهي بين يديك.",
+            "english": "Do not wait until a blessing is gone to recognize its value. Thank Allah for it while it is still yours.",
+            "hindi": "किसी नेमत की क़दर करने के लिए उसके छिन जाने का इंतज़ार मत करो। जब वह पास है तभी अल्लाह का शुक्र करो।"
+        },
+        "reference": ""
+    }
+]

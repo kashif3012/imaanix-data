@@ -1,0 +1,497 @@
+[
+    {
+        "id": "jummah-1",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "إذا شغلتك الدنيا طوال الأسبوع عن ذكر الله، فاجعل هذه الجمعة بداية لتجديد إخلاصك والحرص على عبادته.",
+            "english": "If the world has distracted you from remembering Allah all week, let this Friday be a fresh beginning of sincere devotion to Him.",
+            "hindi": "अगर पूरे हफ़्ते दुनिया की मसरूफ़ियत ने तुम्हें अल्लाह के ज़िक्र से दूर रखा, तो इस जुमा सच्चे दिल से उसकी इबादत की नई शुरुआत करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-2",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "خصص وقتا للدعاء الصادق يوم الجمعة، وتذكر ساعة الإجابة التي ورد ذكرها في السنة.",
+            "english": "Make time for sincere dua this Friday, remembering the special hour of acceptance mentioned in the Sunnah.",
+            "hindi": "इस जुमा सच्चे दिल से दुआ के लिए वक़्त निकालो और सुन्नत में बताई गई क़ुबूलियत की घड़ी को याद रखो।"
+        },
+        "reference": "Sahih al-Bukhari 935; Sahih Muslim 852 (thematic reference)"
+    },
+    {
+        "id": "jummah-3",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "وسط مشاغل الجمعة، خصص وقتا للإكثار من الصلاة على نبينا الحبيب محمد ﷺ.",
+            "english": "Amid the demands of Friday, take time to send abundant durood upon our beloved Prophet Muhammad ﷺ.",
+            "hindi": "जुमा की मसरूफ़ियत के बीच हमारे प्यारे नबी मुहम्मद ﷺ पर कसरत से दरूद भेजने के लिए वक़्त निकालो।"
+        },
+        "reference": "Sunan Abi Dawud 1047 (thematic reference)"
+    },
+    {
+        "id": "jummah-4",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "خصص وقتا لسورة الكهف هذه الجمعة، وتأمل دروسها في الإيمان والصبر والتواضع.",
+            "english": "Set aside time for Surah Al-Kahf this Friday, and reflect on its lessons of faith, patience and humility.",
+            "hindi": "इस जुमा सूरह अल-कहफ़ के लिए वक़्त निकालो और ईमान, सब्र और आजिज़ी के उसके सबक़ पर ग़ौर करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-5",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "قبل أن تطلب من الله أن يغير أحوالك هذه الجمعة، اسأله أن يعينك على إصلاح ما يحتاج إلى تغيير في نفسك.",
+            "english": "Before asking Allah to change your circumstances this Friday, ask Him to help you change what needs to be corrected within yourself.",
+            "hindi": "इस जुमा अल्लाह से अपने हालात बदलने की दुआ करने से पहले, ख़ुद में जो सुधार ज़रूरी है उसके लिए भी उससे मदद माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-6",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "جعل الله هذه الجمعة بداية الفرج الذي طال انتظاره، ورزقك الصبر حتى يأتي.",
+            "english": "May Allah make this Friday the beginning of the relief you have long awaited and grant you patience until it comes.",
+            "hindi": "अल्लाह इस जुमा उस राहत की शुरुआत फ़रमाए जिसका तुम्हें अरसे से इंतज़ार है, और उसके आने तक सब्र अता करे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-7",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "استقبل الجمعة بقلب مستعد للتخلي عن الأحقاد، راج لرحمة الله.",
+            "english": "Welcome Jummah with a heart willing to let go of grudges and hopeful of Allah's mercy.",
+            "hindi": "जुमा का इस्तक़बाल ऐसे दिल से करो जो रंजिशें छोड़ने को तैयार हो और अल्लाह की रहमत का उम्मीदवर हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-8",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "مهما ابتعدت هذا الأسبوع، اغتنم هذه الجمعة للاستغفار والرجوع إلى الله بصدق.",
+            "english": "However far you have drifted this week, use this Friday to seek forgiveness and return sincerely to Allah.",
+            "hindi": "इस हफ़्ते चाहे कितने भी दूर हो गए हो, इस जुमा मग़फ़िरत माँगो और सच्चे दिल से अल्लाह की तरफ़ लौटो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-9",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "عد إلى القرآن هذه الجمعة كما يقبل المسافر العطشان على الماء، متطلعا إلى هدايته.",
+            "english": "Return to the Quran this Friday as a thirsty traveler turns to water, eager to receive its guidance.",
+            "hindi": "इस जुमा क़ुरआन की तरफ़ ऐसे लौटो जैसे प्यासा मुसाफ़िर पानी की तरफ़ जाता है, दिल में हिदायत पाने की चाह लेकर।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-10",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "اللهم اجبر القلوب المنكسرة هذه الجمعة، وآنس من يخفون أحزانهم.",
+            "english": "O Allah, mend the broken hearts this Friday and grant comfort to those who hide their sorrow.",
+            "hindi": "या अल्लाह, इस जुमा टूटे दिलों को सँभाल और अपना ग़म छिपाने वालों को सुकून अता कर।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-11",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "جعل الله ذكره رفيق أيامك بعد هذه الجمعة، حتى في اللحظات التي تشغلك فيها الدنيا عن عبادته.",
+            "english": "May the remembrance of Allah accompany you beyond this Friday, even in the moments when worldly demands distract you from worship.",
+            "hindi": "अल्लाह का ज़िक्र इस जुमा के बाद भी तुम्हारा साथी बना रहे, उन लम्हों में भी जब दुनिया की मसरूफ़ियत तुम्हें इबादत से दूर करे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-12",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "ما أجمل أن تبدأ الجمعة بالصلاة وتنهيها وأنت تسعى إلى مزيد من القرب من الله.",
+            "english": "How beautiful it is to begin Friday with prayer and end it striving to be closer to Allah.",
+            "hindi": "कितना ख़ूबसूरत है कि जुमा की शुरुआत नमाज़ से हो और दिन का आख़िर अल्लाह के और क़रीब होने की कोशिश में हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-13",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "قد تلهمك موعظة واحدة من خطبة الجمعة تغييرا يبقى أثره معك سنوات.",
+            "english": "A single lesson from a Friday khutbah may inspire a change that stays with you for years.",
+            "hindi": "जुमा के ख़ुत्बे की एक नसीहत भी ऐसी तब्दीली की वजह बन सकती है जिसका असर बरसों साथ रहे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-14",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "حين تمشي إلى صلاة الجمعة، دع مشاغل الدنيا وراءك وجدد نيتك لعبادة الله وحده.",
+            "english": "When you walk toward Jummah prayer, leave your worldly distractions behind and renew your intention to worship Allah alone.",
+            "hindi": "जब जुमा की नमाज़ के लिए चलो, दुनिया की मसरूफ़ियत पीछे छोड़ो और सिर्फ़ अल्लाह की इबादत की नीयत ताज़ा करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-15",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "جمعة مباركة. ملأ الله يومك نورا، ورزق قلبك السرور، وتقبل دعواتك الصادقة، وبارك في أحبائك.",
+            "english": "Jummah Mubarak. May Allah fill your day with light, grant your heart joy, accept your sincere duas and bless your loved ones.",
+            "hindi": "जुमा मुबारक। अल्लाह तुम्हारे दिन को नूर से भर दे, दिल को ख़ुशी अता करे, सच्ची दुआएँ क़ुबूल करे और तुम्हारे अपनों को बरकत दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-16",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "تذكر في دعائك هذه الجمعة من كنت تسمع أسماءهم في البيت وأصبحت تراها على شواهد القبور.",
+            "english": "This Friday, remember in your duas those whose names you once heard at home but now find on gravestones.",
+            "hindi": "इस जुमा अपनी दुआओं में उन्हें याद करो जिनके नाम कभी घर में सुनते थे और अब क़ब्रों पर लिखे देखते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-17",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "اللهم ارزق في هذه الجمعة والدينا الصحة والعافية، واغفر لمن عاد منهم إليك.",
+            "english": "May Allah grant our parents health and ease this Friday, and forgive those among them who have returned to Him.",
+            "hindi": "या अल्लाह, इस जुमा, हमारे वालिदैन को सेहत और आफ़ियत अता कर और उनमें से जो तेरी तरफ़ लौट चुके हैं उनकी मग़फ़िरत फ़रमा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-18",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "قبل أن ترسل تهنئة جميلة بالجمعة، خذ لحظة لتدعو بصدق لمن سترسلها إليه.",
+            "english": "Before sharing a beautiful Jummah greeting, take a moment to make a sincere dua for the person receiving it.",
+            "hindi": "जुमा का ख़ूबसूरत पैग़ाम भेजने से पहले एक लम्हा उसके पाने वाले के लिए सच्चे दिल से दुआ करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-19",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "اللهم ارزق في هذه الجمعة رزقا حلالا من يكافحون في صمت لتوفير الطعام لأسرهم.",
+            "english": "O Allah, on this Friday grant lawful provision to those quietly struggling to put food on their tables.",
+            "hindi": "या अल्लाह, इस जुमा उन्हें हलाल रिज़्क़ अता कर जो ख़ामोशी से अपने घर का खाना जुटाने की जद्दोजहद कर रहे हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-20",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "ليذكرك نداء صلاة الجمعة بأن لا موعد دنيويا يستحق أن يقدم على فريضة لله.",
+            "english": "Let the call to Friday prayer remind you that no worldly appointment deserves priority over an obligation to Allah.",
+            "hindi": "जुमा की अज़ान तुम्हें याद दिलाए कि दुनिया का कोई काम अल्लाह के फ़र्ज़ से बढ़कर नहीं है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-21",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "اللهم اشف المرضى هذه الجمعة، وقو من يقضون أيامهم في رعايتهم.",
+            "english": "May Allah grant healing this Friday to the sick and strength to those spending their days caring for them.",
+            "hindi": "या अल्लाह, इस जुमा बीमारों को शिफ़ा और उनकी देखभाल में दिन गुज़ारने वालों को हिम्मत अता कर।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-22",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "لا تدع اللحظات الأخيرة من الجمعة تمر في غفلة، واقض بعضها في استغفار الله.",
+            "english": "Do not let the last moments of Friday pass in distraction; spend some of them asking Allah for forgiveness.",
+            "hindi": "जुमा के आख़िरी लम्हे ग़फ़लत में मत गुज़ारो, उनमें से कुछ अल्लाह से मग़फ़िरत माँगने में बिताओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-23",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "قد تكون صدقة صغيرة تقدمها هذه الجمعة عونا لأسرة لا تعرف شيئا عن حاجتها، فاسأل الله أن يتقبل منك.",
+            "english": "A small act of charity this Friday may help a family whose struggles you know nothing about; ask Allah to accept it.",
+            "hindi": "इस जुमा तुम्हारा छोटा सा सदक़ा किसी ऐसे घर की मदद बन सकता है जिसकी परेशानियों से तुम अनजान हो। अल्लाह से उसकी क़ुबूलियत माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-24",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "جمعة مباركة. جمع الله شمل الأسر المتفرقة، وآنس القلوب الوحيدة، ورزق الخائفين الأمن، وأعاننا على مساعدة المحتاجين.",
+            "english": "Jummah Mubarak. May Allah reunite separated families, comfort lonely hearts, grant safety to those living in fear and help us support those in need.",
+            "hindi": "जुमा मुबारक। अल्लाह बिछड़े घरानों को मिला दे, तन्हा दिलों को सुकून दे, ख़ौफ़ में जीने वालों को अमन दे और ज़रूरतमंदों की मदद की तौफ़ीक़ दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-25",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "قد تسمع في خطبة الجمعة كلمة تمس همّا لم تخبر به أحدا، فأنصت بقلب حاضر واسأل الله الهداية.",
+            "english": "A Friday khutbah may touch a worry you have never shared with anyone; listen with an attentive heart and ask Allah for guidance.",
+            "hindi": "जुमा के ख़ुत्बे में शायद कोई ऐसी बात सुनो जो तुम्हारी उस परेशानी को छू जाए जिसे किसी से नहीं कहा। दिल से सुनो और अल्लाह से हिदायत माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-26",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "اللهم اجعلنا في هذه الجمعة شاكرين على طعام يسد جوعنا، وسقف يؤوينا، ويوم آخر من حياتنا.",
+            "english": "O Allah, make us grateful this Friday for food that satisfies our hunger, a roof over our heads and another day of life.",
+            "hindi": "या अल्लाह, इस जुमा हमें उस खाने का शुक्र अदा करने वाला बना जो भूख मिटाए, उस छत का जो पनाह दे और ज़िंदगी के एक और दिन का।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-27",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "ما أجمل أن يرى أهلك أثر عبادتك يوم الجمعة في رفق كلماتك وصبرك معهم طوال الأسبوع.",
+            "english": "How beautiful when your family sees the influence of your Friday worship in your gentle words and patience with them throughout the week.",
+            "hindi": "कितना ख़ूबसूरत हो जब घरवाले जुमा की तुम्हारी इबादत का असर पूरे हफ़्ते तुम्हारी नर्म बातों और उनके साथ सब्र में देखें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-28",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "اللهم تقبل عبادتنا هذه الجمعة على ما فيها من تقصير، وعلمنا أن نعبدك بمزيد من الإخلاص.",
+            "english": "O Allah, accept our worship this Friday despite its shortcomings, and teach us to worship You with greater sincerity.",
+            "hindi": "या अल्लाह, हमारी कमियों के बावजूद इस जुमा की इबादत क़ुबूल कर और हमें ज़्यादा इख़लास से तेरी इबादत करना सिखा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-29",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "وأنت ترتدي ثيابك النظيفة للجمعة، اسأل الله أن يطهر قلبك أيضا من الكبر والحسد وحب ثناء الناس.",
+            "english": "As you put on clean clothes for Jummah, ask Allah to cleanse your heart of pride, envy and the desire for praise.",
+            "hindi": "जुमा के लिए साफ़ कपड़े पहनते वक़्त अल्लाह से दुआ करो कि वह तुम्हारे दिल को भी ग़ुरूर, हसद और तारीफ़ की चाह से पाक करे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-30",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "اللهم هون على قلوب من ينتظرون أخبارا صعبة هذه الجمعة، وارزقهم القوة لمواجهة ما يأتي.",
+            "english": "May Allah ease the hearts of those awaiting difficult news this Friday and grant them strength for whatever comes.",
+            "hindi": "या अल्लाह, इस जुमा मुश्किल ख़बर का इंतज़ार करने वालों के दिलों को राहत दे और आने वाले हालात का सामना करने की हिम्मत अता कर।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-31",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "اسأل الله هذه الجمعة قلبا يذكره في الرخاء بصدق كما يذكره في الشدة.",
+            "english": "This Friday, ask Allah for a heart that remembers Him in comfort just as earnestly as it does in hardship.",
+            "hindi": "इस जुमा अल्लाह से ऐसा दिल माँगो जो आसानी में भी उसे उतनी ही सच्चाई से याद करे जितनी मुश्किल में करता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-32",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "اللهم احفظ أبناءنا هذه الجمعة واهدهم إلى الإيمان حين تجذبهم الدنيا في اتجاهات مختلفة.",
+            "english": "May Allah protect our children this Friday and guide them toward faith when the world pulls them in different directions.",
+            "hindi": "या अल्लाह, इस जुमा हमारी औलाद की हिफ़ाज़त कर और जब दुनिया उन्हें अलग राहों पर खींचे तो ईमान की हिदायत अता कर।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-33",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "اللهم لا تجعلنا ننصرف من صلاة الجمعة غافلين عن قلب جرحناه أو حق لأحد لم نؤده بعد.",
+            "english": "O Allah, do not let us leave Friday prayer forgetting a heart we have wounded or a right we have yet to restore.",
+            "hindi": "या अल्लाह, हमें जुमा की नमाज़ से ऐसा न लौटने दे कि हम उस दिल को भूल जाएँ जिसे दुखाया या उस हक़ को जो अभी अदा नहीं किया।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-34",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "يسر الله لكل مؤمن يفتقد المسجد بسبب المرض أو ظروف خارجة عن إرادته.",
+            "english": "May Allah grant ease to every believer who misses the mosque because of illness or circumstances beyond their control.",
+            "hindi": "अल्लाह हर उस मोमिन को आसानी अता करे जिसे बीमारी या अपने बस से बाहर के हालात की वजह से मस्जिद जाने की कमी महसूस होती है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-35",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "ادع هذه الجمعة لمن لا يجدون من يسأل عن همومهم أو يذكرهم بأسمائهم.",
+            "english": "This Friday, pray for those who have nobody to ask about their troubles or remember them by name.",
+            "hindi": "इस जुमा उनके लिए दुआ करो जिनका हाल पूछने वाला या नाम लेकर याद करने वाला कोई नहीं है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-36",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "اللهم اجعل لقاءاتنا يوم الجمعة مناسبات للتواضع والأخوة، لا للتفاخر بالمال أو المكانة.",
+            "english": "May Allah make our Friday gatherings occasions for humility and brotherhood, rather than pride in wealth or social standing.",
+            "hindi": "या अल्लाह, जुमा के दिन हमारे मिलने-जुलने को आजिज़ी और भाईचारे का ज़रिया बना, माल या रुतबे पर ग़ुरूर का नहीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-37",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا هذه الجمعة الشجاعة لنعتذر لمن آذيناهم ونرد ما علينا من حقوق.",
+            "english": "O Allah, grant us the courage this Friday to apologize where we have caused pain and restore what we owe.",
+            "hindi": "या अल्लाह, इस जुमा हमें हिम्मत दे कि जिन्हें दुखाया उनसे माफ़ी माँगें और जो हक़ हम पर हैं उन्हें अदा करें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-38",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "لتذكرك قصص سورة الكهف هذه الجمعة بأن المال والعلم لا ينبغي أن يكونا سببا للكبر.",
+            "english": "Let the stories of Surah Al-Kahf remind you this Friday that wealth and knowledge should never become reasons for arrogance.",
+            "hindi": "इस जुमा सूरह अल-कहफ़ के वाक़िआत तुम्हें याद दिलाएँ कि माल और इल्म कभी ग़ुरूर की वजह नहीं बनने चाहिए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-39",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "بارك الله في الأيدي التي تعد الطعام لأسرها هذه الجمعة، وأثابها على رعايتها وجهدها الصامت.",
+            "english": "May Allah bless the hands that prepare meals for their families this Friday and reward their care and quiet efforts.",
+            "hindi": "अल्लाह इस जुमा अपने घरवालों के लिए खाना बनाने वाले हाथों में बरकत दे और उनकी देखभाल और ख़ामोश मेहनत का अज्र अता करे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-40",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "إن تركك هذا الأسبوع خائبا، فابث همومك إلى الله في الدعاء دون أن تفقد رجاءك في حكمته.",
+            "english": "If this week has left you disappointed, bring your worries to Allah in dua without losing hope in His wisdom.",
+            "hindi": "अगर यह हफ़्ता तुम्हें मायूस कर गया है, तो अपनी फ़िक्र अल्लाह के सामने दुआ में रखो और उसकी हिकमत से उम्मीद मत छोड़ो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-41",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "تذكر هذه الجمعة المسلمين الذين يواجهون الجوع والنزوح والظلم، واسأل الله أن يهدينا إلى سبل مساعدتهم.",
+            "english": "This Jummah, remember Muslims facing hunger, displacement and oppression, and ask Allah to guide us toward ways of helping them.",
+            "hindi": "इस जुमा भूख, बेघर होने और ज़ुल्म का सामना करने वाले मुसलमानों को याद करो और अल्लाह से उनकी मदद की राह माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-42",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا بيوتا يتلى فيها القرآن، ويحرص أهلها على الصلاة، ويحسنون إلى بعضهم بعد الجمعة أيضا.",
+            "english": "May Allah grant us homes where the Quran is recited, prayers are cherished and kindness is practiced beyond Friday.",
+            "hindi": "या अल्लाह, हमें ऐसे घर अता कर जहाँ क़ुरआन पढ़ा जाए, नमाज़ का एह्तिमाम हो और जुमा के बाद भी आपस में नरमी रहे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-43",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "قبل أن تنتهي الجمعة، اشكر الله على نعمة قلما تذكرها، وادع لمن يفتقدها.",
+            "english": "Before Friday ends, thank Allah for a blessing you rarely mention and make dua for someone who lacks it.",
+            "hindi": "जुमा ख़त्म होने से पहले उस नेमत पर अल्लाह का शुक्र करो जिसका ज़िक्र कम करते हो और उससे महरूम शख़्स के लिए दुआ करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-44",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا في هذه الجمعة حسن الخاتمة، واغفر ذنوبنا الخفية، واجعلنا نلقاك بإيمان صادق وقلب سليم.",
+            "english": "O Allah, this Friday we ask You for a good ending, forgiveness for our hidden sins and a faithful, sound heart when we meet You.",
+            "hindi": "या अल्लाह, इस जुमा हम तुझसे हुस्न-ए-ख़ातिमा, छिपे गुनाहों की मग़फ़िरत और तुझसे मुलाक़ात के वक़्त सच्चा ईमान और पाक दिल माँगते हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "jummah-45",
+        "category": "Jummah",
+        "text":
+        {
+            "arabic": "جمعة مباركة. أسأل الله أن يبارك في أيامك القادمة، ويغفر ما مضى من ذنوبك، ويرزقك قلبا لا يمل من ذكره.",
+            "english": "Jummah Mubarak. May Allah bless your coming days, forgive your past sins and grant you a heart that never tires of remembering Him.",
+            "hindi": "जुमा मुबारक। अल्लाह तुम्हारे आने वाले दिनों में बरकत दे, पिछले गुनाहों को माफ़ करे और ऐसा दिल अता करे जो उसके ज़िक्र से कभी न थके।"
+        },
+        "reference": ""
+    }
+]
