@@ -1,0 +1,552 @@
+[
+    {
+        "id": "dua-status-1",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "في الدعاء سكينة لا تجدها دائما في كلام الناس، فاشك إلى الله ما يعجز لسانك عن شرحه لهم.",
+            "english": "There is a peace in dua that you may not find in people's words. Tell Allah what you cannot explain to them.",
+            "hindi": "दुआ में एक ऐसा सुकून है जो हमेशा लोगों की बातों में नहीं मिलता। जो दर्द उन्हें समझा नहीं सकते, वह अल्लाह से कह दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-2",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "حين تضعف الأسباب من حولك، تذكر أنك تدعو ربا لا يعجزه شيء، ولا تفقد رجاءك في رحمته.",
+            "english": "When the support around you grows weak, remember that nothing is beyond the power of Allah. Keep hoping in His mercy.",
+            "hindi": "जब दुनिया के सहारे कमज़ोर पड़ने लगें, याद रखो कि अल्लाह के लिए कुछ भी नामुमकिन नहीं। उसकी रहमत से उम्मीद बनाए रखो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-3",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "يعلم الله كل دمعة تذرفها في الدعاء، وكل ألم تخفيه خلف ابتسامتك.",
+            "english": "Allah knows every tear you shed in dua and every pain you hide behind your smile.",
+            "hindi": "दुआ में बहने वाला हर आँसू और मुस्कुराहट के पीछे छुपा हर दर्द अल्लाह जानता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-4",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "قد تجد في الدعاء سكينة لقلبك قبل أن ترى أي تغيير في ظروفك.",
+            "english": "Sometimes you find peace for your heart through dua before you see any change in your circumstances.",
+            "hindi": "कभी-कभी हालात में कोई बदलाव आने से पहले ही दुआ में दिल को सुकून मिल जाता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-5",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم فرج همي، وآمن خوفي، وارزقني الصبر والسكينة في أيام الشدة.",
+            "english": "Ya Allah, relieve my worries, ease my fears, and grant me patience and peace through the difficult days.",
+            "hindi": "या अल्लाह, मेरी फ़िक्र दूर कर, मेरे डर को कम कर और मुश्किल दिनों में मुझे सब्र और सुकून अता फ़रमा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-6",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم أصلح قلبي وحالي، واشف من أوجاعي ما لا أستطيع وصفه بالكلمات.",
+            "english": "Ya Allah, mend my heart, improve my circumstances, and heal the pain I cannot put into words.",
+            "hindi": "या अल्लाह, मेरे दिल और हालात को सँवार दे और उस दर्द से शिफ़ा दे जिसे मैं लफ़्ज़ों में बयान नहीं कर सकता।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-7",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "ما دمت تدعو الله فلا تيأس من رحمته، وإن طال عليك الطريق إلى الفرج.",
+            "english": "As long as you keep turning to Allah in dua, do not despair of His mercy, however long the road to relief may be.",
+            "hindi": "जब तक तुम अल्लाह से दुआ करते हो, उसकी रहमत से मायूस मत होना, चाहे राहत का सफ़र कितना भी लंबा हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-8",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "يعلم الله ما في قلبك قبل أن تنطق بدعائك، فلا تتكلف الكلمات حين تناجيه.",
+            "english": "Allah knows what is in your heart before you speak your dua. You do not need elaborate words to call upon Him.",
+            "hindi": "तुम्हारे दुआ करने से पहले ही अल्लाह तुम्हारे दिल का हाल जानता है। उसे पुकारने के लिए भारी-भरकम लफ़्ज़ों की ज़रूरत नहीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-9",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم اهد قلبي وثبت قدمي على الحق، ولا تدعني أضل حين تكثر الفتن من حولي.",
+            "english": "Ya Allah, guide my heart, keep me firm upon the truth, and protect me from losing my way when temptations surround me.",
+            "hindi": "या अल्लाह, मेरे दिल को हिदायत दे, मुझे हक़ पर क़ायम रख और जब हर तरफ़ फ़ितने हों तो मुझे भटकने से बचा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-10",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم ارزقني قلبا سليما، وطهره من الحسد والكبر وسوء الظن بالناس.",
+            "english": "Ya Allah, grant me a sound heart, free from envy, pride and unjust suspicion of others.",
+            "hindi": "या अल्लाह, मुझे पाक दिल अता फ़रमा और उसे हसद, ग़ुरूर और लोगों के बारे में बदगुमानी से बचा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-11",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا حسن الخاتمة، واجعل آخر أيامنا عامرة بالإيمان والطاعة.",
+            "english": "Ya Allah, grant us a good ending and let our final days be filled with faith and obedience to You.",
+            "hindi": "या अल्लाह, हमें हुस्न-ए-ख़ातिमा अता फ़रमा और हमारे आख़िरी दिनों को ईमान और अपनी इबादत से भर दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-12",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "إذا طال انتظار ما دعوت به فلا تجعل استعجالك للإجابة سببا لترك الدعاء، وواصل سؤال الله بقلب صابر.",
+            "english": "When you have waited a long time for what you prayed for, do not let impatience silence your duas. Keep asking Allah with patience.",
+            "hindi": "जब अपनी दुआ के लिए लंबा इंतज़ार करना पड़े, तो जल्दबाज़ी की वजह से दुआ करना मत छोड़ो। सब्र के साथ अल्लाह से माँगते रहो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-13",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "ادع الله بقلب يثق به، لا بقلب يعلق طمأنينته على تحقق أمنية واحدة.",
+            "english": "Make dua with a heart that trusts Allah, not one whose peace depends entirely on a single wish coming true.",
+            "hindi": "ऐसे दिल से दुआ करो जिसे अल्लाह पर भरोसा हो, न कि ऐसे दिल से जिसका सुकून सिर्फ़ एक ख़्वाहिश पूरी होने पर टिका हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-14",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "ليس كل تأخير حرمانا، فاسأل الله الخير فيما تنتظره وفيما يقدره لك.",
+            "english": "Not every delay is deprivation. Ask Allah for goodness in what you are waiting for and in whatever He decrees for you.",
+            "hindi": "हर देर महरूमी नहीं होती। जिसका इंतज़ार है उसमें भी और जो अल्लाह तुम्हारे लिए मुक़द्दर करे उसमें भी ख़ैर माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-15",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "لا تستح من ضعفك حين تناجي الله، فهو يعلم حاجتك حتى حين تحاول أن تبدو قويا أمام الناس.",
+            "english": "Never be ashamed of your weakness when making dua. Allah knows your needs even when you try to appear strong before people.",
+            "hindi": "दुआ में अपनी कमज़ोरी बयान करने से मत झिझको। जब तुम लोगों के सामने मज़बूत दिखने की कोशिश करते हो, तब भी अल्लाह तुम्हारी ज़रूरत जानता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-16",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "مهما عظمت حاجتك فلا تستعظمها على قدرة الله، واسأله بقلب يرجو رحمته.",
+            "english": "However great your need may be, never consider it beyond Allah's power. Ask Him with a heart full of hope in His mercy.",
+            "hindi": "तुम्हारी ज़रूरत कितनी भी बड़ी हो, उसे अल्लाह की क़ुदरत से बड़ा मत समझो। उसकी रहमत की उम्मीद के साथ दुआ करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-17",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم اجعل قلبي متعلقا بك في الرخاء والشدة، ولا تجعل نعمك تشغلني عن ذكرك.",
+            "english": "Ya Allah, keep my heart devoted to You in ease and hardship, and never let Your blessings distract me from remembering You.",
+            "hindi": "या अल्लाह, ख़ुशहाली और मुश्किल दोनों में मेरा दिल तुझसे जुड़ा रख और अपनी नेमतों में मुझे अपना ज़िक्र भूलने न दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-18",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم اجعل رضاك أحب إلي من رضا الناس، وأعني على اختيار ما تحب.",
+            "english": "Ya Allah, make Your pleasure dearer to me than people's approval, and help me choose what You love.",
+            "hindi": "या अल्लाह, लोगों की ख़ुशी से बढ़कर अपनी रज़ा मुझे प्यारी बना और वह चुनने में मेरी मदद कर जो तुझे पसंद है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-19",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم اجعل لي من كل ضيق مخرجا، وارزقني من الخير ما لم يخطر ببالي.",
+            "english": "Ya Allah, grant me a way through every hardship and bless me with goodness I have never imagined.",
+            "hindi": "या अल्लाह, हर तंगी से निकलने का रास्ता अता फ़रमा और मुझे ऐसी भलाई नसीब कर जिसका मैंने कभी तसव्वुर भी न किया हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-20",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم اشرح صدري وطمئن قلبي، وارزقني حسن التوكل عليك حين لا أفهم ما يجري.",
+            "english": "Ya Allah, ease the heaviness in my heart and grant me peace. Help me trust You even when I cannot understand what is happening.",
+            "hindi": "या अल्लाह, मेरे दिल की घुटन दूर कर और सुकून अता फ़रमा। जब हालात समझ न आएँ, तब भी तुझ पर भरोसा रखने की तौफ़ीक़ दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-21",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم حبب إلي مناجاتك، واجعل عبادتك أحب إلى قلبي من كل ما يلهيني عنك.",
+            "english": "Ya Allah, make calling upon You dear to my heart, and let me love worship more than anything that distracts me from You.",
+            "hindi": "या अल्लाह, तुझे पुकारना मेरे दिल को अज़ीज़ बना दे और अपनी इबादत की ऐसी मुहब्बत दे जो हर ग़फ़लत से बढ़कर हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-22",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "الدعاء ليس مجرد كلمات تنطق بها، بل عبادة يعود بها القلب إلى ربه.",
+            "english": "Dua is more than the words you speak; it is an act of worship through which your heart returns to its Lord.",
+            "hindi": "दुआ सिर्फ़ ज़ुबान से निकले लफ़्ज़ नहीं, बल्कि एक इबादत है जिसके ज़रिए दिल अपने रब की तरफ़ लौटता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-23",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "لا تنس أن تشكر الله على توفيقه لك للدعاء، وأنت تسأله ما تتمناه.",
+            "english": "While asking Allah for everything you wish for, remember to thank Him for enabling you to turn to Him in dua.",
+            "hindi": "अल्लाह से अपनी ख़्वाहिशें माँगते हुए उसका शुक्र भी अदा करो कि उसने तुम्हें दुआ करने की तौफ़ीक़ दी।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-24",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم ارزقني يقينا يثبت قلبي عند الشدائد، ورجاء لا ينقطع عن رحمتك.",
+            "english": "Ya Allah, grant me faith that steadies my heart through hardship and hope that never gives up on Your mercy.",
+            "hindi": "या अल्लाह, मुझे ऐसा यक़ीन अता कर जो मुश्किलों में मेरे दिल को संभाले और ऐसी उम्मीद दे जो तेरी रहमत से कभी मायूस न हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-25",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "حين يثقل عليك التفكير في الغد، اسأل الله أن يعينك على يومك وأن يرزقك الطمأنينة فيما لا تملك تغييره.",
+            "english": "When tomorrow feels overwhelming, ask Allah for strength to face today and peace with what you cannot change.",
+            "hindi": "जब आने वाले कल की फ़िक्र दिल पर भारी पड़े, अल्लाह से आज का सामना करने की हिम्मत और अपने इख़्तियार से बाहर की बातों पर सुकून माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-26",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم احفظ والدي وارحمهما، واجزِهما عن كل تعب تحملاه من أجلي خير الجزاء.",
+            "english": "Ya Allah, protect my parents, have mercy on them, and reward them for every hardship they endured for my sake.",
+            "hindi": "या अल्लाह, मेरे वालिदैन की हिफ़ाज़त फ़रमा, उन पर रहम कर और मेरे लिए उठाई गई हर तकलीफ़ का उन्हें बेहतरीन अज्र अता कर।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-27",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم اغفر لمن فقدناهم، ونور قبورهم، واجمعنا بهم في جنتك برحمتك.",
+            "english": "Ya Allah, forgive those we have lost, illuminate their graves, and reunite us with them in Jannah through Your mercy.",
+            "hindi": "या अल्लाह, जो हमसे बिछड़ गए उनकी मग़फ़िरत फ़रमा, उनकी क़ब्रों को रौशन कर और अपनी रहमत से हमें जन्नत में उनसे मिला दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-28",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "لا تجعل دعاءك لنفسك وحدها، فكم من قلب حولك يحتاج إلى دعوة صادقة لا يعلم بها.",
+            "english": "Do not make dua only for yourself. There may be hearts around you that need a sincere prayer they will never know about.",
+            "hindi": "सिर्फ़ अपने लिए दुआ मत करो। तुम्हारे आसपास कितने दिल ऐसे हो सकते हैं जिन्हें तुम्हारी एक ख़ामोश, सच्ची दुआ की ज़रूरत हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-29",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم ارزقني رزقا حلالا طيبا، وبارك لي في القليل، وأغنني بفضلك عن الحرام.",
+            "english": "Ya Allah, grant me pure and halal rizq, bless what little I have, and keep me away from the forbidden through Your grace.",
+            "hindi": "या अल्लाह, मुझे पाक और हलाल रिज़्क़ अता फ़रमा, मेरे थोड़े में बरकत दे और अपने फ़ज़्ल से मुझे हराम से बचा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-30",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم اشف كل مريض يتألم في صمت، وخفف عنه وجعه، وارزق من يرعاه القوة والصبر.",
+            "english": "Ya Allah, heal every person suffering in silence, ease their pain, and grant strength and patience to those caring for them.",
+            "hindi": "या अल्लाह, ख़ामोशी में तकलीफ़ सहने वाले हर मरीज़ को शिफ़ा दे, उसका दर्द कम कर और उसकी देखभाल करने वालों को हिम्मत और सब्र दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-31",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم كما دعوتك في أيام الشدة فأعني على شكرك في أيام الفرح، ولا تجعلني أنسى فضلك حين تتحقق أمنياتي.",
+            "english": "Ya Allah, just as I called upon You in hardship, help me thank You in happiness. Never let fulfilled wishes make me forget Your grace.",
+            "hindi": "या अल्लाह, जैसे मुश्किल दिनों में मैंने तुझे पुकारा, वैसे ही ख़ुशी में तेरा शुक्र अदा करने की तौफ़ीक़ दे। ख़्वाहिशें पूरी हों तो तेरा फ़ज़्ल न भूलूँ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-32",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم إن تعلقت بما يضرني فاصرفه عني، وارزقني الرضا بما فيه خير لي.",
+            "english": "Ya Allah, if my heart becomes attached to something harmful, turn it away from me and grant me contentment with what is good for me.",
+            "hindi": "या अल्लाह, अगर मेरा दिल किसी नुक़सानदेह चीज़ से जुड़ जाए, तो उसे मुझसे दूर कर और जिसमें मेरी भलाई है उस पर मुझे राज़ी कर दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-33",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم اجعل بيوتنا عامرة بالمودة والرحمة، وأعنا على العفو وحسن الكلام عند الخلاف.",
+            "english": "Ya Allah, fill our homes with love and mercy, and help us forgive one another and speak kindly when we disagree.",
+            "hindi": "या अल्लाह, हमारे घरों को मोहब्बत और रहमत से भर दे और इख़्तिलाफ़ के वक़्त एक-दूसरे को माफ़ करने और नरमी से बात करने की तौफ़ीक़ दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-34",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "إذا رأيت نعمة عند غيرك فادع الله أن يبارك له فيها، واسأله من فضله بقلب خال من الحسد.",
+            "english": "When you see someone else's blessing, pray that Allah increases its goodness for them, and ask Him for His grace without envy.",
+            "hindi": "जब किसी और के पास कोई नेमत देखो, उसके लिए बरकत की दुआ करो और हसद के बिना अल्लाह से उसका फ़ज़्ल माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-35",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم اغفر لي ما أذكر من ذنوبي وما نسيت، وأعني على رد حقوق الناس وإصلاح ما أفسدت.",
+            "english": "Ya Allah, forgive the sins I remember and those I have forgotten. Help me restore people’s rights and repair the harm I caused.",
+            "hindi": "या अल्लाह, मेरे याद और भूले हुए गुनाह माफ़ कर। लोगों के हक़ लौटाने और अपनी वजह से हुए नुक़सान की भरपाई करने में मेरी मदद कर।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-36",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم احفظ أبناءنا من الفتن، وارزقهم صحبة صالحة وقلوبا تحب الخير أينما كانوا.",
+            "english": "Ya Allah, protect our children from trials, bless them with righteous companions, and give them hearts that love goodness wherever they go.",
+            "hindi": "या अल्लाह, हमारी औलाद को फ़ितनों से बचा, उन्हें नेक सोहबत और ऐसे दिल अता कर जो हर जगह भलाई से मोहब्बत करें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-37",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم بارك في سعيي، وأعني على بذل ما أستطيع، وارزقني الرضا بما تقدره لي بعد كل ما بذلت.",
+            "english": "Ya Allah, bless my efforts, give me strength to do all I can, and grant me contentment with what You decree after I have tried.",
+            "hindi": "या अल्लाह, मेरी कोशिशों में बरकत दे, मुझे अपनी पूरी मेहनत करने की हिम्मत दे और फिर जो तू मुक़द्दर करे उस पर राज़ी रहने की तौफ़ीक़ दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-38",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم كن عونا لمن ظلموا، وأطعم من جاعوا، وآو من فقدوا بيوتهم، واجعل لنا نصيبا من التخفيف عنهم.",
+            "english": "Ya Allah, help those who suffer injustice, feed those who hunger, shelter those who have lost their homes, and enable us to ease their suffering.",
+            "hindi": "या अल्लाह, मज़लूमों की मदद कर, भूखों को खाना दे, बेघरों को पनाह दे और हमें भी उनकी तकलीफ़ कम करने की तौफ़ीक़ अता फ़रमा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-39",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم ارزقني علما نافعا وفهما سليما، واجعلني مخلصا فيما أتعلمه وأعلمه للناس.",
+            "english": "Ya Allah, grant me knowledge that benefits others, understanding that guides me, and sincerity in everything I learn and teach.",
+            "hindi": "या अल्लाह, मुझे ऐसा इल्म दे जिससे लोगों को फ़ायदा हो, ऐसी समझ दे जो मेरी रहनुमाई करे और सीखने-सिखाने में इख़्लास अता फ़रमा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-40",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم أرني عيوبي برحمتك، وأصلح خلقي، ولا تجعل انشغالي بأخطاء الناس ينسيني حاجتي إلى إصلاح نفسي.",
+            "english": "Ya Allah, help me see my own faults, beautify my character, and never let the mistakes of others make me forget my need to change.",
+            "hindi": "या अल्लाह, मुझे अपनी कमियाँ पहचानने की तौफ़ीक़ दे, मेरे अख़लाक़ सँवार दे और दूसरों की ग़लतियों में मुझे अपनी इस्लाह भूलने न दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-41",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم ارزقني زوجا صالحا، واجعل زواجي سكنا ومودة، وأعني على أداء الحقوق بالرحمة والعدل.",
+            "english": "Ya Allah, grant me a righteous spouse, make my marriage a source of peace and affection, and help me fulfil its rights with mercy and fairness.",
+            "hindi": "या अल्लाह, मुझे नेक हमसफ़र नसीब कर, मेरे निकाह को सुकून और मोहब्बत का ज़रिया बना और रहम व इंसाफ़ के साथ उसके हक़ अदा करने की तौफ़ीक़ दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-42",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم أعني على قضاء ديني، واحفظ كرامتي، وارزقني عملا حلالا أكفي به نفسي ومن أعول.",
+            "english": "Ya Allah, help me repay my debts, preserve my dignity, and grant me halal work through which I can support myself and my family.",
+            "hindi": "या अल्लाह, मेरा क़र्ज़ अदा करने में मदद कर, मेरी इज़्ज़त की हिफ़ाज़त कर और मुझे ऐसा हलाल काम दे जिससे अपना और अपने घरवालों का गुज़ारा कर सकूँ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-43",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم اشف قلبي من أثر الأذى، واحفظني من تكراره، ولا تجعل ما أصابني يدفعني إلى ظلم أحد.",
+            "english": "Ya Allah, heal my heart from the hurt I have endured, protect me from further harm, and never let my pain lead me to wrong others.",
+            "hindi": "या अल्लाह, जो तकलीफ़ मैंने सही है उसका असर मेरे दिल से दूर कर, मुझे दोबारा उससे बचा और मेरे दर्द को किसी पर ज़ुल्म करने की वजह न बनने दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-44",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم أعني على صلاة لا يشغلني عنها عمل، وعلى ذكر لا تنسيني إياه كثرة المشاغل.",
+            "english": "Ya Allah, help me guard my prayers despite my work and remember You despite the busyness of my days.",
+            "hindi": "या अल्लाह, काम की मसरूफ़ियत में अपनी नमाज़ की पाबंदी और दिनभर की उलझनों में अपना ज़िक्र करने की तौफ़ीक़ अता कर।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-45",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم اغفر لي ما قصرت فيه من شكر نعمك، وارزقني قلبا يذكر فضلك في النعم الصغيرة قبل الكبيرة.",
+            "english": "Ya Allah, forgive me for the gratitude I have neglected, and grant me a heart that recognizes Your grace in the smallest blessings.",
+            "hindi": "या अल्लाह, तेरा शुक्र अदा करने में जो कोताही हुई उसे माफ़ कर और मुझे ऐसा दिल दे जो छोटी से छोटी नेमत में भी तेरा फ़ज़्ल पहचाने।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-46",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم بارك لي في وقتي، وأعني على ترك ما لا ينفعني، واجعل أيامي مليئة بالخير.",
+            "english": "Ya Allah, bless my time, help me leave what does not benefit me, and fill my days with goodness.",
+            "hindi": "या अल्लाह, मेरे वक़्त में बरकत दे, बेफ़ायदा चीज़ें छोड़ने में मेरी मदद कर और मेरे दिनों को ख़ैर से भर दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-47",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم اهد من أحب، وأصلح ما بيننا، واجعل محبتنا عونا لنا على طاعتك لا سببا للغفلة عنك.",
+            "english": "Ya Allah, guide those I love, mend what lies between us, and let our love bring us closer to obedience rather than away from You.",
+            "hindi": "या अल्लाह, मेरे अज़ीज़ों को हिदायत दे, हमारे रिश्ते सँवार दे और हमारी मुहब्बत को तेरी इताअत का ज़रिया बना, तुझसे ग़फ़लत की वजह नहीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-48",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم اجعل لساني رطبا بذكرك، واحفظه من الغيبة والكذب والكلمات التي تجرح القلوب.",
+            "english": "Ya Allah, keep my tongue engaged in Your remembrance and protect it from backbiting, lies and words that wound hearts.",
+            "hindi": "या अल्लाह, मेरी ज़ुबान को अपने ज़िक्र में मशग़ूल रख और उसे ग़ीबत, झूठ और दिल दुखाने वाले लफ़्ज़ों से बचा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-49",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم ارزقني صحبة صالحة تذكرني بك حين أغفل، وتدعو لي في غيابي، وتعينني على الخير في حياتي.",
+            "english": "Ya Allah, bless me with companions who remind me of You when I forget, pray for me in my absence, and encourage me toward goodness.",
+            "hindi": "या अल्लाह, मुझे ऐसे नेक साथी अता फ़रमा जो ग़फ़लत में मुझे तेरी याद दिलाएँ, मेरी ग़ैरमौजूदगी में मेरे लिए दुआ करें और नेकी में मेरा साथ दें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "dua-status-50",
+        "category": "Dua",
+        "text":
+        {
+            "arabic": "اللهم بلغنا رمضان وأعنا فيه على الصيام وقيام الليل، وتقبل منا صالح الأعمال.",
+            "english": "Ya Allah, allow us to reach Ramadan, grant us strength to fast and stand in prayer at night, and accept our good deeds.",
+            "hindi": "या अल्लाह, हमें रमज़ान तक पहुँचा, रोज़े रखने और रात की नमाज़ अदा करने की तौफ़ीक़ दे और हमारे नेक अमल क़बूल फ़रमा।"
+        },
+        "reference": ""
+    }
+]

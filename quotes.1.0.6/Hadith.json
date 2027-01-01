@@ -1,0 +1,442 @@
+[
+    {
+        "id": "hadith-01",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "إنما الأعمال بالنيات وإنما لكل امرئ ما نوى",
+            "english": "Actions are only by intentions, and each person will have only what they intended.",
+            "hindi": "अमल का दारोमदार नीयत पर है, और हर इंसान को वही मिलेगा जिसकी उसने नीयत की।"
+        },
+        "reference": "Sahih al-Bukhari 1; Sahih Muslim 1907"
+    },
+    {
+        "id": "hadith-02",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "من كان يؤمن بالله واليوم الآخر فليقل خيرًا أو ليصمت",
+            "english": "Whoever believes in Allah and the Last Day should speak good or remain silent.",
+            "hindi": "जो अल्लाह और आख़िरत पर ईमान रखता है, उसे अच्छी बात कहनी चाहिए या खामोश रहना चाहिए।"
+        },
+        "reference": "Sahih al-Bukhari 6018; Sahih Muslim 47"
+    },
+    {
+        "id": "hadith-03",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه",
+            "english": "None of you truly believes until he loves for his brother what he loves for himself.",
+            "hindi": "तुम में से कोई सच्चा मोमिन नहीं हो सकता जब तक वह अपने भाई के लिए वही पसंद न करे जो अपने लिए करता है।"
+        },
+        "reference": "Sahih al-Bukhari 13; Sahih Muslim 45"
+    },
+    {
+        "id": "hadith-04",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "الكلمة الطيبة صدقة",
+            "english": "A good word is charity.",
+            "hindi": "अच्छी बात कहना सदक़ा है।"
+        },
+        "reference": "Sahih al-Bukhari 2989; Sahih Muslim 1009"
+    },
+    {
+        "id": "hadith-05",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "من لا يرحم الناس لا يرحمه الله",
+            "english": "Whoever does not show mercy to people, Allah will not show mercy to him.",
+            "hindi": "जो लोगों पर रहम नहीं करता, अल्लाह उस पर रहम नहीं करता।"
+        },
+        "reference": "Sahih al-Bukhari 6013; Sahih Muslim 2319"
+    },
+    {
+        "id": "hadith-06",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "أحب الأعمال إلى الله أدومها وإن قل",
+            "english": "The most beloved deeds to Allah are those that are consistent, even if small.",
+            "hindi": "अल्लाह को सबसे ज्यादा पसंद वह अमल है जो लगातार किया जाए, चाहे वह कम ही क्यों न हो।"
+        },
+        "reference": "Sahih al-Bukhari 6464; Sahih Muslim 783"
+    },
+    {
+        "id": "hadith-07",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "من صام رمضان إيمانًا واحتسابًا غفر له ما تقدم من ذنبه",
+            "english": "Whoever fasts Ramadan with faith and seeking reward will have his past sins forgiven.",
+            "hindi": "जो रमज़ान के रोज़े ईमान और सवाब की नीयत से रखे, उसके पिछले गुनाह माफ कर दिए जाते हैं।"
+        },
+        "reference": "Sahih al-Bukhari 38; Sahih Muslim 760"
+    },
+    {
+        "id": "hadith-08",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "من يرد الله به خيرًا يفقهه في الدين",
+            "english": "When Allah wishes good for someone, He grants him understanding of the religion.",
+            "hindi": "अल्लाह जब किसी के लिए भलाई चाहता है तो उसे दीन की समझ देता है।"
+        },
+        "reference": "Sahih al-Bukhari 71; Sahih Muslim 1037"
+    },
+    {
+        "id": "hadith-09",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "من نفس عن مؤمن كربة من كرب الدنيا نفس الله عنه كربة من كرب يوم القيامة",
+            "english": "Whoever relieves a believer of a hardship of this world, Allah will relieve him of a hardship on the Day of Resurrection.",
+            "hindi": "जो किसी मोमिन की दुनिया की कोई परेशानी दूर करे, अल्लाह क़ियामत के दिन उसकी कोई परेशानी दूर करेगा।"
+        },
+        "reference": "Sahih Muslim 2699"
+    },
+    {
+        "id": "hadith-10",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "خيركم من تعلم القرآن وعلمه",
+            "english": "The best of you are those who learn the Qur’an and teach it.",
+            "hindi": "तुम में सबसे बेहतर वह है जो क़ुरआन सीखता है और सिखाता है।"
+        },
+        "reference": "Sahih al-Bukhari 5027"
+    },
+    {
+        "id": "hadith-11",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "أقرب ما يكون العبد من ربه وهو ساجد فأكثروا الدعاء",
+            "english": "The closest a servant comes to his Lord is while he is in prostration, so increase your supplication in that state.",
+            "hindi": "बंदा अपने रब के सबसे करीब सज्दे की हालत में होता है, इसलिए उस हालत में खूब दुआ किया करो।"
+        },
+        "reference": "Sahih Muslim 482"
+    },
+    {
+        "id": "hadith-12",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "ليس الشديد بالصرعة إنما الشديد الذي يملك نفسه عند الغضب",
+            "english": "The strong person is not the one who overpowers others, but the one who controls himself when angry.",
+            "hindi": "ताक़तवर वह नहीं जो दूसरों को पछाड़ दे, बल्कि वह है जो ग़ुस्से के वक्त खुद पर काबू रखे।"
+        },
+        "reference": "Sahih al-Bukhari 6114; Sahih Muslim 2609"
+    },
+    {
+        "id": "hadith-13",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "احرص على ما ينفعك واستعن بالله ولا تعجز",
+            "english": "Be keen on what benefits you, seek Allah’s help, and do not give up.",
+            "hindi": "जो चीज़ तुम्हारे लिए फ़ायदेमंद हो उस पर लगे रहो, अल्लाह से मदद माँगो, और हिम्मत मत हारो।"
+        },
+        "reference": "Sahih Muslim 2664"
+    },
+    {
+        "id": "hadith-14",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "ما نقصت صدقة من مال",
+            "english": "Charity does not decrease wealth.",
+            "hindi": "सदका देने से माल कम नहीं होता।"
+        },
+        "reference": "Sahih Muslim 2588"
+    },
+    {
+        "id": "hadith-15",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "المرء مع من أحب",
+            "english": "A person will be with those whom he loves.",
+            "hindi": "इंसान उसी के साथ होगा जिससे वह मोहब्बत करता है।"
+        },
+        "reference": "Sahih al-Bukhari 6169; Sahih Muslim 2640"
+    },
+    {
+        "id": "hadith-16",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "كلمتان خفيفتان على اللسان ثقيلتان في الميزان حبيبتان إلى الرحمن سبحان الله وبحمده سبحان الله العظيم",
+            "english": "Two phrases are light on the tongue, heavy on the scales and beloved to the Most Merciful: Subhan Allah wa bihamdihi, Subhan Allah al-Azim.",
+            "hindi": "दो कलिमे ज़बान पर हल्के, मीज़ान में भारी और रहमान को प्यारे हैं: सुब्हानल्लाहि व बिहम्दिही, सुब्हानल्लाहिल अज़ीम।"
+        },
+        "reference": "Sahih al-Bukhari 6406; Sahih Muslim 2694"
+    },
+    {
+        "id": "hadith-17",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "من صلى علي واحدة صلى الله عليه عشرا",
+            "english": "Whoever sends blessings upon me once, Allah sends blessings upon him ten times.",
+            "hindi": "जो मुझ पर एक बार दुरूद भेजे, अल्लाह उस पर दस बार रहमत भेजता है।"
+        },
+        "reference": "Sahih Muslim 408"
+    },
+    {
+        "id": "hadith-18",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "الطهور شطر الإيمان",
+            "english": "Purification is half of faith.",
+            "hindi": "पाकीज़गी आधा ईमान है।"
+        },
+        "reference": "Sahih Muslim 223"
+    },
+    {
+        "id": "hadith-19",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "الصيام جنة",
+            "english": "Fasting is a shield.",
+            "hindi": "रोज़ा एक ढाल है।"
+        },
+        "reference": "Sahih al-Bukhari 1894; Sahih Muslim 1151"
+    },
+    {
+        "id": "hadith-20",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "كل معروف صدقة",
+            "english": "Every act of kindness is charity.",
+            "hindi": "हर नेकी सदक़ा है।"
+        },
+        "reference": "Sahih al-Bukhari 6021; Sahih Muslim 1005"
+    },
+    {
+        "id": "hadith-21",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "من غشنا فليس منا",
+            "english": "Whoever cheats us is not one of us.",
+            "hindi": "जो हमें धोखा दे वह हम में से नहीं।"
+        },
+        "reference": "Sahih Muslim 101"
+    },
+    {
+        "id": "hadith-22",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "لا يدخل الجنة قاطع",
+            "english": "One who severs ties of kinship will not enter Paradise.",
+            "hindi": "रिश्तेदारी तोड़ने वाला जन्नत में दाख़िल नहीं होगा।"
+        },
+        "reference": "Sahih al-Bukhari 5984; Sahih Muslim 2556"
+    },
+    {
+        "id": "hadith-23",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "المرء على دين خليله فلينظر أحدكم من يخالل",
+            "english": "A person follows the religion of his close friend, so let each of you consider whom he befriends.",
+            "hindi": "इंसान अपने क़रीबी दोस्त के दीन पर होता है, इसलिए देखो कि किससे दोस्ती करते हो।"
+        },
+        "reference": "Abu Dawud 4833; Tirmidhi 2378 (Hasan)"
+    },
+    {
+        "id": "hadith-24",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "إنما الصبر عند الصدمة الأولى",
+            "english": "Patience is at the first shock.",
+            "hindi": "सब्र पहली मुसीबत के सदमे के वक़्त होता है।"
+        },
+        "reference": "Sahih al-Bukhari 1283; Sahih Muslim 926"
+    },
+    {
+        "id": "hadith-25",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "لا تحاسدوا ولا تباغضوا ولا تدابروا وكونوا عباد الله إخوانا",
+            "english": "Do not envy, hate or turn away from one another; be brothers, servants of Allah.",
+            "hindi": "एक-दूसरे से हसद न करो, नफ़रत न करो और मुँह न फेरो। अल्लाह के बंदो, भाई-भाई बनकर रहो।"
+        },
+        "reference": "Sahih Muslim 2563a"
+    },
+    {
+        "id": "hadith-26",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "من بنى مسجدا لله بنى الله له في الجنة مثله",
+            "english": "Whoever builds a mosque for Allah, Allah will build for him its like in Paradise.",
+            "hindi": "जो अल्लाह के लिए मस्जिद बनाए, अल्लाह उसके लिए जन्नत में वैसी ही इमारत बनाएगा।"
+        },
+        "reference": "Sahih Muslim 533b"
+    },
+    {
+        "id": "hadith-27",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "إن الله وتر يحب الوتر",
+            "english": "Allah is One and loves what is odd in number.",
+            "hindi": "अल्लाह एक है और विषम (ताक़) संख्या को पसंद करता है।"
+        },
+        "reference": "Sahih al-Bukhari 6410; Sahih Muslim 2677"
+    },
+    {
+        "id": "hadith-28",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "البر حسن الخلق",
+            "english": "Righteousness is good character.",
+            "hindi": "नेकी अच्छा अख़लाक़ है।"
+        },
+        "reference": "Sahih Muslim 2553"
+    },
+    {
+        "id": "hadith-29",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "من دل على خير فله مثل أجر فاعله",
+            "english": "Whoever guides someone to a good deed receives a reward like that of the one who does it.",
+            "hindi": "जो किसी को नेकी की राह दिखाए, उसे उस नेकी को करने वाले जैसा अज्र मिलता है।"
+        },
+        "reference": "Sahih Muslim 1893"
+    },
+    {
+        "id": "hadith-30",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "لا يدخل الجنة نمام",
+            "english": "A tale-bearer will not enter Paradise.",
+            "hindi": "चुग़ली करने वाला जन्नत में दाख़िल नहीं होगा।"
+        },
+        "reference": "Sahih Muslim 105"
+    },
+    {
+        "id": "hadith-31",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "الحياء شعبة من الإيمان",
+            "english": "Modesty is a branch of faith.",
+            "hindi": "हया ईमान की एक शाख़ है।"
+        },
+        "reference": "Sahih al-Bukhari 9; Sahih Muslim 35"
+    },
+    {
+        "id": "hadith-32",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "من لا يشكر الناس لا يشكر الله",
+            "english": "Whoever does not thank people does not thank Allah.",
+            "hindi": "जो लोगों का शुक्र अदा नहीं करता वह अल्लाह का शुक्र अदा नहीं करता।"
+        },
+        "reference": "Tirmidhi 1954 (Hasan Sahih)"
+    },
+    {
+        "id": "hadith-33",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "إن الله طيب لا يقبل إلا طيبا",
+            "english": "Allah is pure and accepts only what is pure.",
+            "hindi": "अल्लाह पाक है और सिर्फ़ पाक चीज़ क़बूल करता है।"
+        },
+        "reference": "Sahih Muslim 1015"
+    },
+    {
+        "id": "hadith-34",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "الدنيا حلوة خضرة",
+            "english": "The world is sweet and green.",
+            "hindi": "दुनिया मीठी और हरी भरी है।"
+        },
+        "reference": "Sahih Muslim 2742"
+    },
+    {
+        "id": "hadith-35",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "من حمل علينا السلاح فليس منا",
+            "english": "Whoever bears arms against us is not one of us.",
+            "hindi": "जो हमारे ख़िलाफ़ हथियार उठाए वह हम में से नहीं।"
+        },
+        "reference": "Sahih al-Bukhari 6874; Sahih Muslim 98"
+    },
+    {
+        "id": "hadith-36",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "ليس الغنى عن كثرة العرض ولكن الغنى غنى النفس",
+            "english": "Wealth is not abundance of possessions; true wealth is richness of the soul.",
+            "hindi": "अमीरी माल की कसरत का नाम नहीं, बल्कि असली अमीरी दिल की बेनियाज़ी है।"
+        },
+        "reference": "Sahih al-Bukhari 6446; Sahih Muslim 1051"
+    },
+    {
+        "id": "hadith-37",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "نعمتان مغبون فيهما كثير من الناس الصحة والفراغ",
+            "english": "There are two blessings many people lose out on: health and free time.",
+            "hindi": "दो नेमतों में बहुत से लोग घाटे में रहते हैं: सेहत और फ़ुर्सत।"
+        },
+        "reference": "Sahih al-Bukhari 6412"
+    },
+    {
+        "id": "hadith-38",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "من قرأ بالآيتين من آخر سورة البقرة في ليلة كفتاه",
+            "english": "Whoever recites the last two verses of Surah Al-Baqarah at night, they will suffice him.",
+            "hindi": "जो रात में सूरह बक़रह की आख़िरी दो आयतें पढ़े, वे उसके लिए काफ़ी होंगी।"
+        },
+        "reference": "Sahih al-Bukhari 5009; Sahih Muslim 808"
+    },
+    {
+        "id": "hadith-39",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "لا يدخل الجنة من لا يأمن جاره بوائقه",
+            "english": "One whose neighbor is not safe from his harm will not enter Paradise.",
+            "hindi": "जिसकी बुराई से उसका पड़ोसी महफ़ूज़ नहीं, वह जन्नत में दाख़िल नहीं होगा।"
+        },
+        "reference": "Sahih Muslim 46"
+    },
+    {
+        "id": "hadith-40",
+        "category": "Hadith",
+        "text":
+        {
+            "arabic": "من كان يؤمن بالله واليوم الآخر فليكرم ضيفه",
+            "english": "Whoever believes in Allah and the Last Day should honor his guest.",
+            "hindi": "जो अल्लाह और आख़िरत पर ईमान रखता है वह अपने मेहमान की इज़्ज़त करे।"
+        },
+        "reference": "Sahih al-Bukhari 6018; Sahih Muslim 47"
+    }
+]

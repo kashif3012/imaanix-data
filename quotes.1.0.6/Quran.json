@@ -1,0 +1,442 @@
+[
+    {
+        "id": "quran-1",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+            "english": "For indeed, with hardship comes ease. Indeed, with hardship comes ease.",
+            "hindi": "तो बेशक मुश्किल के साथ आसानी है। बेशक मुश्किल के साथ आसानी है।"
+        },
+        "reference": "Quran 94:5-6"
+    },
+    {
+        "id": "quran-2",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+            "english": "Indeed, Allah is with the patient.",
+            "hindi": "बेशक अल्लाह सब्र करने वालों के साथ है।"
+        },
+        "reference": "Quran 2:153"
+    },
+    {
+        "id": "quran-3",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+            "english": "Surely, in the remembrance of Allah hearts find peace.",
+            "hindi": "सुन लो, अल्लाह की याद से दिलों को सुकून मिलता है।"
+        },
+        "reference": "Quran 13:28"
+    },
+    {
+        "id": "quran-4",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا",
+            "english": "Do not despair of Allah’s mercy. Indeed, Allah forgives all sins.",
+            "hindi": "अल्लाह की रहमत से मायूस मत हो। बेशक अल्लाह सारे गुनाह माफ़ करता है।"
+        },
+        "reference": "Quran 39:53"
+    },
+    {
+        "id": "quran-5",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
+            "english": "And whoever relies upon Allah, He is sufficient for them.",
+            "hindi": "और जो अल्लाह पर भरोसा करे, तो वह उसके लिए काफ़ी है।"
+        },
+        "reference": "Quran 65:3"
+    },
+    {
+        "id": "quran-6",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً",
+            "english": "Our Lord, do not let our hearts deviate after You have guided us, and grant us mercy from Yourself.",
+            "hindi": "ऐ हमारे रब, हिदायत देने के बाद हमारे दिलों को भटकने न दे और हमें अपनी तरफ़ से रहमत अता फ़रमा।"
+        },
+        "reference": "Quran 3:8"
+    },
+    {
+        "id": "quran-7",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ",
+            "english": "And when My servants ask you about Me, indeed I am near. I answer the call of the caller when they call upon Me.",
+            "hindi": "और जब मेरे बंदे तुमसे मेरे बारे में पूछें, तो बेशक मैं क़रीब हूँ। जब कोई मुझे पुकारता है, मैं उसकी पुकार का जवाब देता हूँ।"
+        },
+        "reference": "Quran 2:186"
+    },
+    {
+        "id": "quran-8",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ",
+            "english": "And those who restrain anger and forgive people; and Allah loves those who do good.",
+            "hindi": "और जो ग़ुस्सा पी जाते हैं और लोगों को माफ़ करते हैं, और अल्लाह नेकी करने वालों से मोहब्बत करता है।"
+        },
+        "reference": "Quran 3:134"
+    },
+    {
+        "id": "quran-9",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي",
+            "english": "My Lord, expand my breast for me and ease my task for me.",
+            "hindi": "ऐ मेरे रब, मेरा सीना खोल दे और मेरा काम मेरे लिए आसान कर दे।"
+        },
+        "reference": "Quran 20:25-26"
+    },
+    {
+        "id": "quran-10",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+            "english": "Allah does not burden a soul beyond its capacity.",
+            "hindi": "अल्लाह किसी जान पर उसकी ताक़त से बढ़कर बोझ नहीं डालता।"
+        },
+        "reference": "Quran 2:286"
+    },
+    {
+        "id": "quran-11",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "وَعَسَىٰ أَن تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَّكُمْ وَعَسَىٰ أَن تُحِبُّوا شَيْئًا وَهُوَ شَرٌّ لَّكُمْ",
+            "english": "And perhaps you dislike something while it is good for you, and perhaps you love something while it is bad for you.",
+            "hindi": "और हो सकता है कि तुम किसी चीज़ को नापसंद करो और वह तुम्हारे लिए बेहतर हो, और किसी चीज़ को पसंद करो और वह तुम्हारे लिए बुरी हो।"
+        },
+        "reference": "Quran 2:216"
+    },
+    {
+        "id": "quran-12",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
+            "english": "Indeed, we belong to Allah, and to Him we shall return.",
+            "hindi": "बेशक हम अल्लाह के हैं और उसी की तरफ़ लौटने वाले हैं।"
+        },
+        "reference": "Quran 2:156"
+    },
+    {
+        "id": "quran-13",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ",
+            "english": "And my success is only through Allah.",
+            "hindi": "और मेरी कामयाबी सिर्फ़ अल्लाह की मदद से है।"
+        },
+        "reference": "Quran 11:88"
+    },
+    {
+        "id": "quran-14",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "وَاصْبِرْ وَمَا صَبْرُكَ إِلَّا بِاللَّهِ",
+            "english": "And be patient, and your patience is only through Allah.",
+            "hindi": "और सब्र करो, और तुम्हारा सब्र अल्लाह की मदद ही से है।"
+        },
+        "reference": "Quran 16:127"
+    },
+    {
+        "id": "quran-15",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+            "english": "So remember Me; I will remember you.",
+            "hindi": "तो मुझे याद करो, मैं तुम्हें याद करूँगा।"
+        },
+        "reference": "Quran 2:152"
+    },
+    {
+        "id": "quran-16",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+            "english": "If you are grateful, I will surely give you more.",
+            "hindi": "अगर तुम शुक्र करोगे, तो मैं तुम्हें ज़रूर और ज़्यादा दूँगा।"
+        },
+        "reference": "Quran 14:7"
+    },
+    {
+        "id": "quran-17",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "وَقُل رَّبِّ زِدْنِي عِلْمًا",
+            "english": "And say: My Lord, increase me in knowledge.",
+            "hindi": "और कहो: ऐ मेरे रब, मेरे इल्म में इज़ाफ़ा फ़रमा।"
+        },
+        "reference": "Quran 20:114"
+    },
+    {
+        "id": "quran-18",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "لَا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+            "english": "There is no deity except You. Glory be to You. Indeed, I was among the wrongdoers.",
+            "hindi": "तेरे सिवा कोई माबूद नहीं। तू पाक है। बेशक मैं ज़ुल्म करने वालों में से था।"
+        },
+        "reference": "Quran 21:87"
+    },
+    {
+        "id": "quran-19",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "وَقُل رَّبِّ اغْفِرْ وَارْحَمْ وَأَنتَ خَيْرُ الرَّاحِمِينَ",
+            "english": "And say: My Lord, forgive and have mercy, for You are the best of those who show mercy.",
+            "hindi": "और कहो: ऐ मेरे रब, माफ़ फ़रमा और रहम फ़रमा, और तू सबसे बेहतर रहम करने वाला है।"
+        },
+        "reference": "Quran 23:118"
+    },
+    {
+        "id": "quran-20",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+            "english": "My Lord, have mercy on them both as they raised me when I was small.",
+            "hindi": "ऐ मेरे रब, उन दोनों पर रहम फ़रमा जैसे उन्होंने बचपन में मेरी परवरिश की।"
+        },
+        "reference": "Quran 17:24"
+    },
+    {
+        "id": "quran-21",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+            "english": "Our Lord, grant us joy in our spouses and offspring, and make us leaders for the righteous.",
+            "hindi": "ऐ हमारे रब, हमारे जीवनसाथियों और औलाद को हमारी आँखों की ठंडक बना और हमें परहेज़गारों का पेशवा बना।"
+        },
+        "reference": "Quran 25:74"
+    },
+    {
+        "id": "quran-22",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+            "english": "My Lord, I am truly in need of whatever good You send down to me.",
+            "hindi": "ऐ मेरे रब, तू जो भी भलाई मेरी तरफ़ उतारे, मैं उसका मोहताज हूँ।"
+        },
+        "reference": "Quran 28:24"
+    },
+    {
+        "id": "quran-23",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+            "english": "Our Lord, grant us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.",
+            "hindi": "ऐ हमारे रब, हमें दुनिया में भलाई और आख़िरत में भलाई अता फ़रमा और आग के अज़ाब से बचा।"
+        },
+        "reference": "Quran 2:201"
+    },
+    {
+        "id": "quran-24",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "ادْعُونِي أَسْتَجِبْ لَكُمْ",
+            "english": "Call upon Me; I will answer you.",
+            "hindi": "मुझे पुकारो, मैं तुम्हारी पुकार का जवाब दूँगा।"
+        },
+        "reference": "Quran 40:60"
+    },
+    {
+        "id": "quran-25",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+            "english": "Your Lord has neither forsaken you nor detested you.",
+            "hindi": "तुम्हारे रब ने न तुम्हें छोड़ा है और न तुमसे नाराज़ हुआ है।"
+        },
+        "reference": "Quran 93:3"
+    },
+    {
+        "id": "quran-26",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "وَلَلْآخِرَةُ خَيْرٌ لَّكَ مِنَ الْأُولَىٰ",
+            "english": "And the Hereafter is better for you than the present life.",
+            "hindi": "और यक़ीनन आख़िरत तुम्हारे लिए दुनिया से बेहतर है।"
+        },
+        "reference": "Quran 93:4"
+    },
+    {
+        "id": "quran-27",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ",
+            "english": "So whoever does an atom’s weight of good will see it.",
+            "hindi": "तो जो ज़र्रे के बराबर भी नेकी करेगा, वह उसे देख लेगा।"
+        },
+        "reference": "Quran 99:7"
+    },
+    {
+        "id": "quran-28",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ",
+            "english": "And that a person will have only what they strive for.",
+            "hindi": "और इंसान के लिए वही है जिसकी उसने कोशिश की।"
+        },
+        "reference": "Quran 53:39"
+    },
+    {
+        "id": "quran-29",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ",
+            "english": "The believers are but brothers.",
+            "hindi": "मोमिन आपस में भाई हैं।"
+        },
+        "reference": "Quran 49:10"
+    },
+    {
+        "id": "quran-30",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ",
+            "english": "Indeed, the most honored of you before Allah is the most mindful of Him.",
+            "hindi": "बेशक अल्लाह के नज़दीक तुममें सबसे इज़्ज़त वाला वह है जो सबसे ज़्यादा परहेज़गार है।"
+        },
+        "reference": "Quran 49:13"
+    },
+    {
+        "id": "quran-31",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "إِنَّ اللَّهَ يُحِبُّ الْمُحْسِنِينَ",
+            "english": "Indeed, Allah loves those who do good.",
+            "hindi": "बेशक अल्लाह नेकी करने वालों से मोहब्बत करता है।"
+        },
+        "reference": "Quran 2:195"
+    },
+    {
+        "id": "quran-32",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "إِنَّ اللَّهَ يُحِبُّ الْمُتَوَكِّلِينَ",
+            "english": "Indeed, Allah loves those who rely upon Him.",
+            "hindi": "बेशक अल्लाह उस पर भरोसा करने वालों से मोहब्बत करता है।"
+        },
+        "reference": "Quran 3:159"
+    },
+    {
+        "id": "quran-33",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ",
+            "english": "Be just; that is nearer to righteousness.",
+            "hindi": "इंसाफ़ करो, यह तक़वा के ज़्यादा क़रीब है।"
+        },
+        "reference": "Quran 5:8"
+    },
+    {
+        "id": "quran-34",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "وَقُل لِّعِبَادِي يَقُولُوا الَّتِي هِيَ أَحْسَنُ",
+            "english": "And tell My servants to say what is best.",
+            "hindi": "और मेरे बंदों से कहो कि वे सबसे अच्छी बात कहें।"
+        },
+        "reference": "Quran 17:53"
+    },
+    {
+        "id": "quran-35",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ",
+            "english": "Repel evil with what is better.",
+            "hindi": "बुराई को उस तरीके से दूर करो जो बेहतर हो।"
+        },
+        "reference": "Quran 41:34"
+    },
+    {
+        "id": "quran-36",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا",
+            "english": "And those who strive for Us, We will surely guide them to Our ways.",
+            "hindi": "और जो हमारी राह में कोशिश करते हैं, हम उन्हें ज़रूर अपने रास्ते दिखाएँगे।"
+        },
+        "reference": "Quran 29:69"
+    },
+    {
+        "id": "quran-37",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنكَرِ",
+            "english": "Indeed, prayer restrains from indecency and wrongdoing.",
+            "hindi": "बेशक नमाज़ बेहयाई और बुरे कामों से रोकती है।"
+        },
+        "reference": "Quran 29:45"
+    },
+    {
+        "id": "quran-38",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "قَدْ أَفْلَحَ مَن تَزَكَّىٰ وَذَكَرَ اسْمَ رَبِّهِ فَصَلَّىٰ",
+            "english": "Successful indeed is the one who purifies himself, remembers the name of his Lord, and prays.",
+            "hindi": "बेशक वह कामयाब हुआ जिसने पाकीज़गी इख़्तियार की, अपने रब का नाम याद किया और नमाज़ पढ़ी।"
+        },
+        "reference": "Quran 87:14-15"
+    },
+    {
+        "id": "quran-39",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنظُرْ نَفْسٌ مَّا قَدَّمَتْ لِغَدٍ",
+            "english": "O believers, be mindful of Allah, and let every soul consider what it has sent ahead for tomorrow.",
+            "hindi": "ऐ ईमान वालो, अल्लाह से डरो और हर जान देखे कि उसने कल के लिए क्या आगे भेजा है।"
+        },
+        "reference": "Quran 59:18"
+    },
+    {
+        "id": "quran-40",
+        "category": "Quran",
+        "text":
+        {
+            "arabic": "وَالْعَصْرِ إِنَّ الْإِنسَانَ لَفِي خُسْرٍ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
+            "english": "By time, humanity is surely in loss, except those who believe, do righteous deeds, and urge one another to truth and patience.",
+            "hindi": "ज़माने की क़सम, बेशक इंसान घाटे में है, सिवाय उनके जो ईमान लाए, नेक अमल किए और एक दूसरे को हक़ और सब्र की ताकीद की।"
+        },
+        "reference": "Quran 103:1-3"
+    }
+]

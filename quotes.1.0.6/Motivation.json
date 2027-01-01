@@ -1,0 +1,332 @@
+[
+    {
+        "id": "motivation-1",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "التوكل الحق أن تبذل ما تستطيع من الأسباب، وتستعين بالله، وتثق به في نتيجة عملك.",
+            "english": "True tawakkul means making every reasonable effort, asking Allah for help and trusting Him with the outcome of your work.",
+            "hindi": "असली तवक्कुल यह है कि अपनी पूरी कोशिश करो, अल्लाह से मदद माँगो और नतीजे के लिए उस पर भरोसा रखो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-2",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "لا تستهن بعمل صالح صغير تفعله مخلصًا لله لمجرد أن من حولك لا يلاحظونه.",
+            "english": "Do not underestimate a small good deed done sincerely for Allah simply because nobody around you notices it.",
+            "hindi": "अल्लाह के लिए सच्चे दिल से किए गए छोटे नेक काम को कम मत समझो, सिर्फ इसलिए कि आसपास के लोग उसे नहीं देखते।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-3",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "ابدأ بما تستطيع فعله اليوم، واسأل الله أن يعينك على المداومة بعد أن يخفت حماسك الأول.",
+            "english": "Start with what you can manage today, and ask Allah to help you remain consistent long after your initial excitement fades.",
+            "hindi": "आज जितना कर सकते हो उतने से शुरू करो, और अल्लाह से मदद माँगो कि शुरुआती जोश कम होने के बाद भी लगे रहो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-4",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "حين تتعثر خططك، واصل الدعاء وابحث عن سبيل مباح آخر للمضي قدمًا.",
+            "english": "When your plans fall apart, keep making dua and look for another lawful way to move forward.",
+            "hindi": "जब तुम्हारे मंसूबे नाकाम हो जाएँ, दुआ करते रहो और आगे बढ़ने का कोई दूसरा जायज़ रास्ता तलाश करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-5",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "حين ترهقك الحياة ولا يدرك أحد مدى اجتهادك، تذكر أن الله يعلم كل محاولة صادقة تبذلها.",
+            "english": "When life exhausts you and nobody understands how hard you are trying, remember that Allah knows every sincere effort you make.",
+            "hindi": "जब ज़िंदगी थका दे और कोई तुम्हारी मेहनत न समझे, याद रखो कि अल्लाह तुम्हारी हर सच्ची कोशिश जानता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-6",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "ليس من الضروري أن تنهي محاولة فاشلة مسيرتك؛ تعلم من أخطائك واسأل الله الهداية قبل أن تحاول مجددًا.",
+            "english": "A failed attempt does not have to end your journey; learn from your mistakes and seek Allah's guidance before trying again.",
+            "hindi": "एक नाकाम कोशिश से तुम्हारा सफ़र ख़त्म होना ज़रूरी नहीं। अपनी ग़लतियों से सीखो और दोबारा कोशिश से पहले अल्लाह से रहनुमाई माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-7",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "اجعل رضا الله غايتك، حتى حين لا ينال الخير الذي تفعله تقديرًا ولا ثناءً من الناس.",
+            "english": "Let Allah's pleasure be your goal, even when the good you accomplish brings you neither recognition nor praise.",
+            "hindi": "अल्लाह की रज़ा को अपना मक़सद बनाओ, चाहे तुम्हारे नेक काम की लोग क़दर करें या न करें, तारीफ़ मिले या न मिले।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-8",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "استعن بالله، واسترح حين تحتاج إلى الراحة، ثم عد إلى مسؤولياتك بقوة متجددة.",
+            "english": "Seek help from Allah, rest when you need to, and return to your responsibilities with renewed strength.",
+            "hindi": "अल्लाह से मदद माँगो, ज़रूरत पड़ने पर आराम करो और नई ताक़त के साथ अपनी ज़िम्मेदारियों की तरफ़ लौटो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-9",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "يعينك الشكر على تقدير ما حققته دون أن تنسى شكر الله على نعمه في الطريق.",
+            "english": "Gratitude helps you appreciate how far you have come without forgetting to thank Allah for the blessings along the way.",
+            "hindi": "शुक्र तुम्हें अपनी अब तक की तरक़्क़ी की क़दर करना सिखाता है, ताकि सफ़र में मिली नेमतों के लिए अल्लाह का शुक्र न भूलो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-10",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "لا تقارن تقدمك بإنجازات غيرك؛ اسأل الله أن يبارك في سعيك ويعينك على التحسن.",
+            "english": "Do not compare your progress with someone else's achievements; ask Allah to bless your efforts and help you improve.",
+            "hindi": "अपनी तरक़्क़ी की तुलना दूसरों की कामयाबी से मत करो। अल्लाह से अपनी मेहनत में बरकत और बेहतर बनने की मदद माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-11",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "حين تشعر بالضياع في أمر دينك، ابدأ بآيات قليلة من القرآن وتأمل كيف تعمل بها في حياتك.",
+            "english": "When you feel spiritually lost, begin with a few verses of the Quran and reflect on how to live by them.",
+            "hindi": "जब दीन के मामले में भटकाव महसूस हो, क़ुरआन की कुछ आयतों से शुरुआत करो और सोचो कि उन पर कैसे अमल कर सकते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-12",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "واصل السير بالوتيرة التي تستطيع المداومة عليها ما دمت تسعى إلى ما يرضي الله.",
+            "english": "Keep moving at a pace you can sustain, as long as you are striving toward what pleases Allah.",
+            "hindi": "अपनी ताक़त के मुताबिक़ आगे बढ़ते रहो, जब तक तुम्हारी कोशिश अल्लाह की रज़ा पाने के लिए है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-13",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "لا تخف من البدء من جديد؛ اسأل الله الهداية واحمل دروس ماضيك إلى بدايتك الجديدة.",
+            "english": "Do not fear starting over; ask Allah for guidance and carry the lessons of your past into your new beginning.",
+            "hindi": "नई शुरुआत से मत डरो। अल्लाह से रहनुमाई माँगो और बीते वक़्त के सबक़ अपनी नई शुरुआत में साथ रखो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-14",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "الثقة بالله لا تعني أنك لن تخاف أبدًا؛ يمكنك أن تستعين به وتخطو خطوتك التالية رغم الخوف.",
+            "english": "Trusting Allah does not mean you will never feel afraid; you can seek His help and take the next step despite fear.",
+            "hindi": "अल्लाह पर भरोसे का मतलब यह नहीं कि कभी डर नहीं लगेगा। उससे मदद माँगकर डर के बावजूद अगला क़दम उठा सकते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-15",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "في بعض الأيام يكون التقدم مجرد أداء واجباتك رغم التعب وشكر الله على القوة التي أعانتك على ذلك.",
+            "english": "Some days, progress is simply fulfilling your duties despite exhaustion and thanking Allah for the strength to do so.",
+            "hindi": "कुछ दिनों में तरक़्क़ी बस इतनी होती है कि थकान के बावजूद अपने फ़र्ज़ निभाओ और मिली ताक़त के लिए अल्लाह का शुक्र करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-16",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "رزقك الله الشجاعة لتبدأ العمل الذي تؤجله دائمًا، والانضباط لتواصله حين يزول الحماس.",
+            "english": "May Allah grant you the courage to begin the work you keep postponing and the discipline to continue when enthusiasm disappears.",
+            "hindi": "अल्लाह तुम्हें उस काम को शुरू करने की हिम्मत दे जिसे तुम टालते रहते हो, और जोश ख़त्म होने पर भी उसे जारी रखने का हौसला दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-17",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "لا تضح بصلاتك من أجل حلم تسأل الله أصلًا أن يعينك على تحقيقه.",
+            "english": "Never sacrifice your salah for a dream you are asking Allah to help you achieve in the first place.",
+            "hindi": "जिस ख़्वाब को पूरा करने के लिए अल्लाह से मदद माँगते हो, उसी ख़्वाब के लिए अपनी नमाज़ मत छोड़ो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-18",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "إذا لم يحقق سعيك النتائج التي رجوتها، فاسأل الله الحكمة لتغير أسلوبك دون أن تتنازل عن مبادئك.",
+            "english": "If your efforts have not brought the results you hoped for, ask Allah for wisdom to change your approach without compromising your values.",
+            "hindi": "अगर मेहनत का मनचाहा नतीजा नहीं मिला, तो अल्लाह से हिकमत माँगो कि अपने उसूल छोड़े बिना कोशिश का तरीक़ा बदल सको।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-19",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "لا تحتاج إلى أن تصبح ناجحًا في أعين الناس قبل أن تبدأ حياة تسعى فيها إلى رضا الله.",
+            "english": "You do not need to become successful in people's eyes before you can begin living a life that pleases Allah.",
+            "hindi": "अल्लाह की रज़ा वाली ज़िंदगी शुरू करने के लिए पहले लोगों की नज़रों में कामयाब होना ज़रूरी नहीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-20",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "بارك الله للطالب الذي يدرس رغم غموض مستقبله، وللعامل الذي يكسب بأمانة، ولكل من يسعى لتحسين حاله بالحلال.",
+            "english": "May Allah bless the student who studies through uncertainty, the worker who earns honestly and everyone striving to improve their circumstances through halal means.",
+            "hindi": "अल्लाह उस तालिबे इल्म को बरकत दे जिसका भविष्य साफ़ नहीं, उस मेहनतकश को जो ईमानदारी से कमाता है, और हर उस इंसान को जो हलाल तरीक़े से हालात सुधार रहा है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-21",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "لا تدع خجلك من ماضيك يمنعك من تعلم شيء جديد أو العودة إلى العبادة التي أهملتها.",
+            "english": "Do not let embarrassment about your past stop you from learning something new or returning to the worship you neglected.",
+            "hindi": "अपने गुज़रे वक़्त की शर्म को कुछ नया सीखने या उस इबादत की तरफ़ लौटने से मत रोकने दो जिसे तुमने छोड़ रखा था।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-22",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "يستحق يوم تقاوم فيه عادة ضارة ابتغاء رضا الله أن تقدره، وإن لم ير أحد مجاهدتك.",
+            "english": "A day spent resisting a harmful habit for Allah's sake is worth appreciating, even if nobody sees your struggle.",
+            "hindi": "अल्लाह की रज़ा के लिए किसी बुरी आदत से लड़ते हुए गुज़रे दिन की क़दर करो, चाहे कोई तुम्हारी जद्दोजहद न देखे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-23",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "حين يؤلمك الرفض، اسمح لنفسك بالحزن واستعن بالله وتذكر أن قرار شخص واحد لا يحدد قيمتك.",
+            "english": "When rejection hurts, allow yourself to grieve, seek Allah's help and remember that one person's decision does not define your worth.",
+            "hindi": "जब ठुकराए जाने का दर्द हो, अपने ग़म को महसूस करने दो, अल्लाह से मदद माँगो और याद रखो कि किसी एक इंसान का फ़ैसला तुम्हारी क़ीमत तय नहीं करता।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-24",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "اجعل في طموحاتك مكانًا لأعمال تنفع الآخرين، لا لإنجازات تشهر اسمك وحده.",
+            "english": "Make room in your ambitions for deeds that benefit others, not just achievements that make your own name known.",
+            "hindi": "अपने ख़्वाबों में ऐसे कामों के लिए भी जगह रखो जिनसे दूसरों को फ़ायदा हो, सिर्फ उन कामों के लिए नहीं जिनसे तुम्हारा नाम हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-25",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "اسأل الله قلبًا يفرح بنجاح غيره دون أن يفقد الأمل في مسيرته الخاصة.",
+            "english": "Ask Allah for a heart that can celebrate another person's success without becoming discouraged about its own journey.",
+            "hindi": "अल्लाह से ऐसा दिल माँगो जो दूसरों की कामयाबी पर ख़ुश हो और अपने सफ़र से मायूस न हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-26",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "حتى إن لم تستطع حل كل مشكلاتك اليوم، فاسأل الله أن يعينك على اتخاذ خطوة صادقة نافعة إلى الأمام.",
+            "english": "Even if you cannot solve every problem today, ask Allah to help you take one honest and useful step forward.",
+            "hindi": "अगर आज हर मुश्किल हल नहीं कर सकते, तो अल्लाह से मदद माँगो कि आगे की तरफ़ एक सच्चा और फ़ायदेमंद क़दम उठा सको।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-27",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "في الكسب القليل من عمل حلال كرامة، وأنت تكتسب بصبر المهارات التي تحتاجها لمستقبل أفضل.",
+            "english": "There is dignity in earning a little through halal work while patiently building the skills you need for a better future.",
+            "hindi": "हलाल मेहनत से थोड़ा कमाने में भी इज़्ज़त है, जब तुम सब्र के साथ बेहतर भविष्य के लिए हुनर सीख रहे हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-28",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "اللهم احفظنا من الانشغال بتحقيق أهدافنا حتى ننسى من أعاننا في الطريق.",
+            "english": "May Allah protect us from becoming so focused on reaching our goals that we forget the people who helped us along the way.",
+            "hindi": "ऐ अल्लाह, हमें अपने मक़सद पाने में इतना मशग़ूल होने से बचा कि हम सफ़र में मदद करने वालों को भूल जाएँ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-29",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "حين تهتز ثقتك بنفسك، تذكر أن طلب المشورة والمساعدة ليس من علامات ضعف الإيمان.",
+            "english": "When your confidence is shaken, remember that seeking advice and asking for help are not signs of weak faith.",
+            "hindi": "जब ख़ुद पर भरोसा कमज़ोर पड़े, याद रखो कि मशवरा लेना और मदद माँगना कमज़ोर ईमान की निशानी नहीं है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "motivation-30",
+        "category": "Motivation",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا نجاحًا يزيد شكرنا، وعلمًا يحسن أخلاقنا، وطموحًا لا ينسينا الآخرة.",
+            "english": "O Allah, grant us success that increases our gratitude, knowledge that improves our character and ambition that never makes us forget the Akhirah.",
+            "hindi": "ऐ अल्लाह, हमें ऐसी कामयाबी दे जो हमारा शुक्र बढ़ाए, ऐसा इल्म जो हमारे अख़लाक़ सुधारे और ऐसे ख़्वाब जो हमें आख़िरत न भुलाएँ।"
+        },
+        "reference": ""
+    }
+]

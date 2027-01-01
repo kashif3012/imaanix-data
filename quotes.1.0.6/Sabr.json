@@ -1,0 +1,387 @@
+[
+    {
+        "id": "sabr-1",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "معية الله للصابرين أعظم من زوال البلاء",
+            "english": "Allah being with you through patience is greater than the hardship ending.",
+            "hindi": "सब्र में अल्लाह का साथ मिल जाना, मुसीबत के खत्म होने से भी बड़ी नेमत है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-2",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "قد يكون في تأخر ما تتمناه رحمة لا تدركها الآن.",
+            "english": "A delay in what you wish for may hold a mercy you cannot see yet.",
+            "hindi": "तुम्हारी चाहत पूरी होने में हुई देरी में शायद ऐसी रहमत हो जिसे तुम अभी समझ नहीं पा रहे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-3",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "بعض الصبر أن يبقى قلبك جميلًا رغم ما مرّ به",
+            "english": "Some patience is keeping a beautiful heart after everything it has endured.",
+            "hindi": "कुछ सब्र यह है कि इंसान का दिल तमाम तकलीफ़ों के बाद भी खूबसूरत बना रहे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-4",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "ليس الصبر ألا تشعر بالألم، بل أن تحفظ أدبك مع الله وأنت تتألم.",
+            "english": "Patience is not the absence of pain, but remaining respectful towards Allah even when you are hurting.",
+            "hindi": "सब्र का मतलब दर्द महसूस न करना नहीं, बल्कि दर्द में भी अल्लाह के साथ अपना अदब बनाए रखना है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-5",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "من الصبر أن تثق بحكمة الله وإن لم تجر الأمور كما تمنيت.",
+            "english": "Sometimes patience means trusting Allah’s wisdom when life does not unfold as you wished.",
+            "hindi": "कभी-कभी सब्र यह है कि हालात तुम्हारी चाहत के मुताबिक़ न हों, फिर भी अल्लाह की हिकमत पर भरोसा रखो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-6",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "بعض الصبر يبدّل روحك قبل أن يبدّل حالك",
+            "english": "Some patience changes your soul before it changes your situation.",
+            "hindi": "कुछ सब्र हालात से पहले इंसान की रूह को बदल देते हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-7",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "الصبر الذي لا يراه الناس لا يخفى على الله.",
+            "english": "The patience no one sees is never hidden from Allah.",
+            "hindi": "जो सब्र दुनिया नहीं देखती, वह अल्लाह से छुपा नहीं है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-8",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "الصبر يعلّم قلبك أن يطمئن قبل أن يفهم",
+            "english": "Patience teaches the heart to find peace before understanding.",
+            "hindi": "सब्र दिल को समझ आने से पहले भी सुकून पाना सिखा देता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-9",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "الصبر لا يغيّر الحدث دائمًا لكنه يغيّر من تكون أثناءه",
+            "english": "Patience does not always change the event, but it changes who you become while living through it.",
+            "hindi": "सब्र हमेशा हालात को नहीं बदलता, लेकिन वह इंसान को उस हालात के बीच बदल देता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-10",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "حين تثق بحكمة الله يخف وجع الانتظار",
+            "english": "Trusting Allah’s wisdom softens the pain of waiting.",
+            "hindi": "जब इंसान अल्लाह की हिकमत पर भरोसा करे, तो इंतज़ार का दर्द हल्का हो जाता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-11",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "في أصعب الأيام، قد يكون صبرك لله عبادة خفية.",
+            "english": "On your hardest days, patience for Allah can be a hidden act of worship.",
+            "hindi": "सबसे मुश्किल दिनों में अल्लाह के लिए किया गया सब्र एक छुपी हुई इबादत हो सकता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-12",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "ليس الصبر ألا تبكي، بل ألا تفقد يقينك بالله وأنت تبكي.",
+            "english": "Patience does not mean holding back your tears. It means holding on to your faith in Allah even as you cry.",
+            "hindi": "सब्र का मतलब आँसू रोकना नहीं, बल्कि रोते हुए भी अल्लाह पर अपना यक़ीन बनाए रखना है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-13",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "بعض الصبر أن تحمل وجعك دون أن تورثه لغيرك",
+            "english": "Some patience is carrying your pain without passing it to others.",
+            "hindi": "कुछ सब्र यह है कि इंसान अपना दर्द उठाए मगर उसे दूसरों तक न पहुँचाए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-14",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "أحيانا يكون الصبر أن تكف عن كلمة جارحة قبل أن تنطق بها.",
+            "english": "Sometimes patience is holding back a hurtful word before it leaves your lips.",
+            "hindi": "कभी-कभी सब्र यह है कि तकलीफ़ देने वाले अल्फ़ाज़ ज़ुबान तक आने से पहले रोक लिए जाएँ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-15",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "حين يطول الصبر يعلّمك أن بعض الراحة ليست في النهاية بل في الطريق",
+            "english": "When patience stretches long, it teaches you that some peace is found not at the end, but along the way.",
+            "hindi": "जब सब्र लंबा हो जाता है, तो वह सिखाता है कि कुछ सुकून मंज़िल में नहीं, बल्कि सफर में मिलता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-16",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "لا تستعجل الفرج فتنسى أجر الصبر.",
+            "english": "Do not rush towards relief and forget the reward of patience.",
+            "hindi": "राहत की जल्दी में सब्र के अज्र को मत भूलो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-17",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "خذ بالأسباب واصبر، ولا تجعل تأخر النتائج يقطع رجاءك بالله.",
+            "english": "Keep making an effort and be patient. Do not let slow progress weaken your hope in Allah.",
+            "hindi": "कोशिश करते रहो और सब्र रखो। नतीजे मिलने में देरी को अल्लाह से अपनी उम्मीद कम मत करने दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-18",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "ليس عليك أن تكون قويا كل يوم؛ استعن بالله وخذ قسطا من الراحة.",
+            "english": "You do not have to be strong every day. Seek Allah’s help and allow yourself to rest.",
+            "hindi": "हर दिन मज़बूत रहना ज़रूरी नहीं। अल्लाह से मदद माँगो और खुद को आराम करने का वक़्त भी दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-19",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "لا تجعل يوما صعبا ينسيك نعم الله في سائر أيامك.",
+            "english": "Do not let one difficult day make you forget Allah’s blessings throughout your life.",
+            "hindi": "एक मुश्किल दिन की वजह से अपनी ज़िंदगी में मिली अल्लाह की नेमतों को मत भूलो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-20",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "اصبر على الطاعة حين يغيب الحماس، فالإخلاص ليس شعورا عابرا.",
+            "english": "Stay patient in worship when motivation fades. Sincerity is more than a passing feeling.",
+            "hindi": "जब इबादत का जोश कम हो जाए, तब भी सब्र के साथ इबादत करते रहो। इख़लास कोई पल भर का एहसास नहीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-21",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "لا تجعل ألمك عذرا لظلم غيرك.",
+            "english": "Never let your pain become an excuse to wrong someone else.",
+            "hindi": "अपने दर्द को किसी दूसरे पर ज़ुल्म करने का बहाना मत बनाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-22",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "حين تضيق بك الحياة، ادع الله ولو لم تجد الكلمات المناسبة.",
+            "english": "When life feels overwhelming, turn to Allah in dua, even if you cannot find the right words.",
+            "hindi": "जब ज़िंदगी बोझ लगने लगे, अल्लाह से दुआ करो, भले ही तुम्हें सही अल्फ़ाज़ न मिलें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-23",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "قد يكون الصبر أن تبدأ من جديد بعد كل تعثر، مستعينا بالله.",
+            "english": "Sometimes patience means starting over after every setback, with Allah’s help.",
+            "hindi": "कभी-कभी सब्र यह है कि हर नाकामी के बाद अल्लाह की मदद से फिर शुरुआत करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-24",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "لا تقارن ابتلاءك براحة غيرك؛ فأنت لا تعرف كل ما يمر به.",
+            "english": "Do not compare your hardship with someone else’s comfort. You do not know everything they are going through.",
+            "hindi": "अपनी मुश्किलों का मुकाबला दूसरों की राहत से मत करो। तुम्हें नहीं मालूम कि वे किन हालात से गुज़र रहे हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-25",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "الصبر على الحلال خير من استعجال الحرام.",
+            "english": "Waiting for what is halal is better than rushing towards what is haram.",
+            "hindi": "हराम की तरफ़ जल्दी करने से बेहतर है हलाल के लिए सब्र करना।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-26",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "لا بأس أن تطلب المساعدة؛ فالصبر لا يعني أن تواجه كل شيء وحدك.",
+            "english": "It is okay to ask for help. Sabr does not mean facing every hardship alone.",
+            "hindi": "मदद माँगने में कोई हर्ज़ नहीं। सब्र का मतलब हर मुश्किल का अकेले सामना करना नहीं है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-27",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "لا تتخذ قرارا في لحظة غضب قد تندم عليه طويلا.",
+            "english": "Be patient in anger. A decision made in a moment may leave you with years of regret.",
+            "hindi": "गुस्से में सब्र करो। एक लम्हे में लिया गया फ़ैसला सालों के पछतावे की वजह बन सकता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-28",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "لا تجعل تأخر أمنية يمنعك من شكر الله على ما بين يديك.",
+            "english": "Do not let an unanswered wish stop you from thanking Allah for the blessings already in your hands.",
+            "hindi": "एक अधूरी तमन्ना की वजह से उन नेमतों पर अल्लाह का शुक्र करना मत छोड़ो जो तुम्हारे पास हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-29",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "من الصبر أن تعفو حين تقدر، دون أن تسمح باستمرار الأذى.",
+            "english": "Patience can mean forgiving when you are able, without allowing the harm to continue.",
+            "hindi": "सब्र यह भी है कि जब मुमकिन हो माफ़ कर दो, मगर ज़ुल्म को जारी रहने की इजाज़त न दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-30",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "قد يطول طريقك، فلا تجعل طول الطريق سببا لترك الخير.",
+            "english": "Your journey may be long, but do not let its length become a reason to abandon what is good.",
+            "hindi": "तुम्हारा सफ़र लंबा हो सकता है, मगर रास्ते की लंबाई को नेकी छोड़ने की वजह मत बनाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-31",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "حين لا تستطيع تغيير الأمس، استغفر الله وأحسن العمل اليوم.",
+            "english": "When you cannot change yesterday, seek Allah’s forgiveness and make better choices today.",
+            "hindi": "जब बीता हुआ कल बदल न सको, अल्लाह से मग़फ़िरत माँगो और आज बेहतर अमल करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-32",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "لا تجعل الخوف من الغد يحرمك من طاعة الله اليوم.",
+            "english": "Do not let fear of tomorrow steal your worship today.",
+            "hindi": "आने वाले कल का डर आज की इबादत तुमसे न छीन ले।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-33",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "قد لا تجد جوابا لكل سؤال، لكن يمكنك أن تدعو الله بالهداية وتواصل السير.",
+            "english": "You may not find an answer to every question, but you can ask Allah for guidance and keep moving forward.",
+            "hindi": "हर सवाल का जवाब शायद न मिले, मगर अल्लाह से हिदायत माँगकर तुम आगे बढ़ सकते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-34",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "اصبر على إصلاح نفسك، ولا تيأس إن تكرر تعثرك. تب إلى الله وجاهد نفسك من جديد.",
+            "english": "Be patient with your own growth. If you stumble again, repent to Allah and renew your effort instead of giving up.",
+            "hindi": "अपनी इस्लाह में सब्र रखो। अगर फिर गलती हो जाए, तो हार मानने के बजाय अल्लाह से तौबा करो और दोबारा कोशिश करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "sabr-35",
+        "category": "Sabr",
+        "text":
+        {
+            "arabic": "في أيام الحزن، لا تقس على نفسك. اسأل الله العون، وتمسك بما تستطيع من الخير ولو كان قليلا.",
+            "english": "On days of grief, be gentle with yourself. Ask Allah for strength and hold on to whatever good you can manage, however small.",
+            "hindi": "ग़म के दिनों में खुद पर सख़्ती मत करो। अल्लाह से मदद माँगो और जितनी नेकी कर सको, करते रहो, चाहे वह थोड़ी ही हो।"
+        },
+        "reference": ""
+    }
+]

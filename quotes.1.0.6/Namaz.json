@@ -1,0 +1,277 @@
+[
+    {
+        "id": "namaz-1",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "الصلاة ليست مجرد مهمة أخرى في يومك، فالجأ بها إلى الله حين تثقل عليك أعباء الحياة.",
+            "english": "Prayer is not merely another task in your day; turn to Allah through it when the burdens of life feel heavy.",
+            "hindi": "नमाज़ दिन का सिर्फ़ एक और काम नहीं है, जब ज़िंदगी का बोझ भारी लगे तो इसके ज़रिए अल्लाह की तरफ़ रुजू करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-2",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "حين تشتت الدنيا أفكارك خصص وقتا في الصلاة لتجمع انتباهك وتذكر الله.",
+            "english": "When the world leaves your thoughts scattered, take time in prayer to gather your attention and remember Allah.",
+            "hindi": "जब दुनिया तुम्हारे ख़यालों को बिखेर दे, तो नमाज़ में ध्यान लगाने और अल्लाह को याद करने के लिए वक़्त निकालो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-3",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "كل صلاة فرصة أخرى لتقبل على الله بإخلاص وتبدأ بإصلاح أخطاء يومك.",
+            "english": "Every prayer is another opportunity to turn sincerely to Allah and begin correcting the mistakes you made today.",
+            "hindi": "हर नमाज़ सच्चे दिल से अल्लाह की तरफ़ लौटने और आज की ग़लतियों को सुधारने का एक और मौक़ा है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-4",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "قد تبقى ظروفك كما هي بعد الصلاة، لكن يمكنك أن تسأل الله القوة لمواجهتها.",
+            "english": "Your circumstances may remain unchanged after Salah, but you can ask Allah for the strength to face them.",
+            "hindi": "नमाज़ के बाद हालात शायद वैसे ही रहें, लेकिन तुम अल्लाह से उनका सामना करने की ताक़त माँग सकते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-5",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا قلوبا تشتاق إلى الصلاة ولا تكتفي بانتظار انتهائها.",
+            "english": "May Allah grant us hearts that look forward to prayer rather than hearts that merely wait for it to end.",
+            "hindi": "अल्लाह हमें ऐसे दिल अता करे जो नमाज़ का इंतज़ार करें, न कि सिर्फ़ उसके ख़त्म होने का।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-6",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "لتذكرك كل سجدة بأن أي إنجاز دنيوي لا يبرر تكبرك أمام الله.",
+            "english": "Let every sajdah remind you that no worldly achievement gives you a reason to be arrogant before Allah.",
+            "hindi": "हर सज्दा तुम्हें याद दिलाए कि दुनिया की कोई कामयाबी अल्लाह के सामने ग़ुरूर करने की वजह नहीं बन सकती।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-7",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "حين تقوم للصلاة حاول أن تترك ضجيج هموم يومك خلفك وتركز على عبادة الله.",
+            "english": "When you stand for Salah, try to leave the noise of your daily worries behind and focus on worshipping Allah.",
+            "hindi": "जब नमाज़ के लिए खड़े हो, तो रोज़ की फ़िक्रों को पीछे छोड़कर अल्लाह की इबादत पर ध्यान देने की कोशिश करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-8",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "اذكر في دعائك الهموم التي تعجز عن شرحها للناس، فالله يعلم ما يحمله قلبك.",
+            "english": "Bring the worries you cannot explain to people into your duas, knowing that Allah already knows what your heart carries.",
+            "hindi": "जिन परेशानियों को लोगों से बयान नहीं कर पाते, उन्हें अपनी दुआओं में रखो, अल्लाह जानता है तुम्हारे दिल में क्या है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-9",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "مهما طال تقصيرك في الصلاة فلا تدع الخجل يمنعك من العودة إلى الله اليوم.",
+            "english": "No matter how long you have neglected your prayers, do not let shame stop you from returning to Allah today.",
+            "hindi": "चाहे कितने अरसे से नमाज़ में कोताही हुई हो, शर्म को आज अल्लाह की तरफ़ लौटने से मत रोकने दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-10",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "حين يحين وقت الصلاة فلا تستمر في تأجيل عبادتك لأعمال يمكنها الانتظار قليلا.",
+            "english": "When the time for Salah arrives, do not keep postponing your worship for tasks that can wait a little longer.",
+            "hindi": "जब नमाज़ का वक़्त आए, तो उन कामों के लिए इबादत टालते मत रहो जो थोड़ी देर इंतज़ार कर सकते हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-11",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "اللهم اجعل صلاة الفجر أحب إلى قلوبنا من راحة فراشنا في الصباح البارد حين يغلبنا النعاس.",
+            "english": "May Allah make Fajr dearer to our hearts than the comfort of our beds on cold and sleepy mornings.",
+            "hindi": "अल्लाह सर्द और नींद भरी सुबहों में फ़ज्र को हमारे दिलों के लिए बिस्तर के आराम से ज़्यादा प्यारा बना दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-12",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "لا تنتظر حتى يشعر قلبك بالاستعداد للصلاة، بل صل حتى في الأيام التي يصعب عليك فيها التركيز.",
+            "english": "Do not wait until your heart feels ready for Salah; pray even on the days when concentration feels difficult.",
+            "hindi": "नमाज़ के लिए दिल तैयार होने का इंतज़ार मत करो, उन दिनों भी नमाज़ पढ़ो जब ध्यान लगाना मुश्किल हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-13",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "حين تستيقظ للتهجد تذكر في دعائك من يخفون آلامهم وراء ابتساماتهم.",
+            "english": "When you wake for Tahajjud, remember in your duas the people whose pain remains hidden behind their smiles.",
+            "hindi": "जब तहज्जुद के लिए उठो, तो अपनी दुआओं में उन लोगों को याद करो जिनका दर्द उनकी मुस्कुराहट के पीछे छुपा है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-14",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "رتب يومك حول صلواتك الخمس بدلا من محاولة أدائها في أي وقت يتبقى لك.",
+            "english": "Build your day around your five prayers instead of trying to fit them into whatever time happens to remain.",
+            "hindi": "अपने दिन को पाँचों नमाज़ों के हिसाब से तय करो, बजाय इसके कि बचे हुए वक़्त में उन्हें पढ़ने की कोशिश करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-15",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "اللهم أعنا على فهم ما نتلوه في الصلاة والعمل بما فيه من هداية.",
+            "english": "May Allah help us understand the words we recite in Salah and live by the guidance they contain.",
+            "hindi": "अल्लाह हमें नमाज़ में पढ़े जाने वाले अल्फ़ाज़ समझने और उनकी हिदायत पर अमल करने की तौफ़ीक़ दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-16",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "لتكن سجادتك التي تبسطها شكرا في أيام الفرح مألوفة لك كذلك في أيام خيبة الأمل.",
+            "english": "The prayer mat you unfold in gratitude on happy days should be just as familiar on days of disappointment.",
+            "hindi": "जिस जानमाज़ को ख़ुशी के दिनों में शुक्र के लिए बिछाते हो, मायूसी के दिनों में भी उससे उतना ही रिश्ता रखो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-17",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "لا تنشغل بطلب مستقبل أفضل من الله حتى تهمل الصلوات التي فرضها عليك.",
+            "english": "Never become so busy asking Allah for a better future that you neglect the prayers He has already prescribed for you.",
+            "hindi": "अल्लाह से बेहतर मुस्तक़बिल माँगने में इतने मसरूफ़ मत हो जाओ कि उसकी फ़र्ज़ की हुई नमाज़ों में कोताही करने लगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-18",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "إذا شرد ذهنك في الصلاة فأعد انتباهك برفق بدلا من اليأس من محاولة التركيز.",
+            "english": "When your thoughts wander during Salah, gently bring your attention back instead of giving up on trying to concentrate.",
+            "hindi": "जब नमाज़ में ख़याल भटक जाएँ, तो ध्यान लगाने की कोशिश छोड़ने के बजाय नरमी से अपना ध्यान वापस लाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-19",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "اللهم اجعل أبناءنا يذكروننا لا بما وفرناه لهم فحسب، بل بتعليمهم حب الصلاة أيضا.",
+            "english": "May our children remember us not only for providing for them, but also for teaching them to love Salah.",
+            "hindi": "अल्लाह करे हमारी औलाद हमें सिर्फ़ उनकी ज़रूरतें पूरी करने के लिए नहीं, बल्कि नमाज़ से मोहब्बत सिखाने के लिए भी याद करे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-20",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "حين تسمع الأذان وسط يوم مزدحم تذكر أن عبادتك تستحق من وقتك أيضا.",
+            "english": "When you hear the Adhan in the middle of a busy day, remember that your worship deserves your time too.",
+            "hindi": "जब मसरूफ़ दिन के बीच अज़ान सुनो, तो याद रखो कि तुम्हारी इबादत भी तुम्हारे वक़्त की हक़दार है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-21",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "اسأل الله أن يجعل صلاتك خالصة في خلوتك كما تحرص على إحسانها أمام الناس.",
+            "english": "Ask Allah to make your prayers sincere in private, just as you strive to perform them well before people.",
+            "hindi": "अल्लाह से माँगो कि तन्हाई में भी तुम्हारी नमाज़ में इख़लास हो, जैसे लोगों के सामने उसे अच्छे से पढ़ने की कोशिश करते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-22",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "لا تقس قيمة صلاتك بدموعك، وواصل عبادة الله حتى حين لا تنزل الدموع.",
+            "english": "Do not measure the value of your Salah by the tears you shed; keep worshipping Allah even when tears do not come.",
+            "hindi": "अपनी नमाज़ की क़दर आँसुओं से मत आँको, आँसू न आएँ तब भी अल्लाह की इबादत करते रहो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-23",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "اللهم أعنا على حمل تواضع سجودنا إلى معاملتنا للناس بعد الصلاة.",
+            "english": "May Allah help us carry the humility of our sajdah into the way we treat people after prayer.",
+            "hindi": "अल्लाह हमें तौफ़ीक़ दे कि सज्दे की आजिज़ी नमाज़ के बाद लोगों से हमारे बर्ताव में भी नज़र आए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-24",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "في الأيام التي تشعر فيها بالبعد عن الله اسأله الهداية وابدأ بالصلاة التالية حين يحين وقتها.",
+            "english": "On days when you feel spiritually distant, ask Allah for guidance and begin with the next prayer due.",
+            "hindi": "जिन दिनों अल्लाह से दूरी महसूस हो, उससे हिदायत माँगो और अगली नमाज़ का वक़्त आते ही उसे पढ़ो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "namaz-25",
+        "category": "Namaz",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا القوة للمحافظة على صلواتنا طوال حياتنا وتقبل عبادتنا برحمتك.",
+            "english": "O Allah, grant us the strength to guard our prayers throughout our lives and accept our worship by Your mercy.",
+            "hindi": "या अल्लाह, हमें उम्र भर अपनी नमाज़ों की पाबंदी करने की ताक़त दे और अपनी रहमत से हमारी इबादत क़बूल फ़रमा।"
+        },
+        "reference": ""
+    }
+]

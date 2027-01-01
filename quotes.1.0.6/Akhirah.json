@@ -1,0 +1,442 @@
+[
+    {
+        "id": "akhirah-1",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "كل ما تجمعه في الدنيا سيزول يوما، فاجعل من سعيك نصيبا لما يبقى عند الله من صالح العمل",
+            "english": "Everything you gather in this world will one day fade, so devote part of your efforts to the good deeds that remain with Allah.",
+            "hindi": "दुनिया में जो कुछ जमा कर रहे हो, एक दिन मिट जाएगा। अपनी मेहनत का कुछ हिस्सा उन नेक अमलों के लिए भी रखो जो अल्लाह के यहाँ बाक़ी रहेंगे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-2",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "من الحكمة أن تتذكر وجهتك قبل أن تبدأ رحلتك، وأن تختار طريقك على ضوء تلك الغاية",
+            "english": "Wisdom is remembering your destination before the journey begins, and choosing a path that brings you closer to it.",
+            "hindi": "अक़्लमंदी यह है कि सफ़र शुरू करने से पहले अपनी मंज़िल याद रखो और ऐसा रास्ता चुनो जो तुम्हें उसके क़रीब ले जाए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-3",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "حين تتذكر الآخرة تدرك أن فوات شيء من الدنيا لا يعني أنك خسرت كل شيء",
+            "english": "When you remember the Hereafter, you realize that missing out on something in this world does not mean you have lost everything.",
+            "hindi": "जब आख़िरत याद रहती है, तो एहसास होता है कि दुनिया की कोई चीज़ हाथ से निकल जाने का मतलब सब कुछ खो देना नहीं है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-4",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "الآخرة أقرب مما تظن، فلا تؤجل الاستعداد لها إلى أيام لا تدري هل تدركها",
+            "english": "The Hereafter is closer than you think. Do not postpone preparing for it until days you may never live to see.",
+            "hindi": "आख़िरत तुम्हारी सोच से भी क़रीब है। उसकी तैयारी उन दिनों के लिए मत टालो जिन्हें देखना भी तुम्हें नसीब हो या न हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-5",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "ليست كل راحة نعمة إذا أبعدتك عن الآخرة",
+            "english": "Not every comfort is a blessing if it takes you away from the Hereafter.",
+            "hindi": "हर आराम नेमत नहीं, अगर वह तुम्हें आख़िरत से दूर कर दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-6",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "لا تجعل آخر ما يبقى منك في الدنيا ذنبًا لم تتب منه",
+            "english": "Do not let the last thing you leave behind be a sin you never repented from.",
+            "hindi": "इस दुनिया में अपने पीछे आख़िरी निशानी ऐसा गुनाह न छोड़ो जिससे तुमने तौबा न की हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-7",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "ليس كل ما يلمع في الدنيا يستحق أن تحمل وزره معك إلى الآخرة",
+            "english": "Not everything that shines in this world is worth carrying as a burden into the Hereafter.",
+            "hindi": "दुनिया की हर चमक इस लायक़ नहीं कि उसका बोझ अपने साथ आख़िरत तक ले जाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-8",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "حين تثقل عليك أيام الدنيا، اصبر وارج رحمة الله والراحة التي تسأله إياها في الآخرة",
+            "english": "When the days of this world weigh heavily on you, be patient and keep hoping for Allah’s mercy and the peace you seek in the Hereafter.",
+            "hindi": "जब दुनिया के दिन बोझिल लगने लगें, सब्र करो और अल्लाह की रहमत व आख़िरत के उस सुकून की उम्मीद रखो जो तुम उससे माँगते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-9",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "حين تتعارض رغبة نفسك مع ما ينفعك في آخرتك، اختر ما ينفعك حين تزول تلك الرغبة",
+            "english": "When your desires conflict with what benefits your Hereafter, choose what will benefit you long after that desire has faded.",
+            "hindi": "जब नफ़्स की ख़्वाहिश और आख़िरत के फ़ायदे में से किसी एक को चुनना पड़े, तो उसे चुनो जो उस ख़्वाहिश के मिट जाने के बाद भी काम आए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-10",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "الدنيا سوق والناس فيها يبيعون أعمارهم فاختر لمن تبيع أيامك",
+            "english": "This world is a marketplace, and people are selling their lives in it — choose carefully to whom you sell your days.",
+            "hindi": "यह दुनिया एक बाज़ार है और लोग इसमें अपनी उम्र बेच रहे हैं — सोच-समझकर तय करो कि अपने दिन किसके लिए खर्च कर रहे हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-11",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "لا تحزن إن لم يقدّر الناس معروفك، فما فعلته بإخلاص لله لا يضيع عنده",
+            "english": "Do not grieve when people fail to appreciate your kindness. No good deed done sincerely for Allah is lost with Him.",
+            "hindi": "अगर लोग तुम्हारी नेकी की क़द्र न करें तो ग़म मत करो। अल्लाह की रज़ा के लिए ख़ुलूस से किया गया कोई नेक अमल उसके यहाँ ज़ाया नहीं होता।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-12",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "قد تملك من الدنيا ما يتمناه الناس، ثم تأتي الآخرة مثقلا بحقوقهم، فلا تجعل نجاحك على حساب آخرتك",
+            "english": "You may possess everything people dream of, yet arrive in the Hereafter burdened by their rights. Never build your success at the expense of your Akhirah.",
+            "hindi": "मुमकिन है तुम्हारे पास दुनिया की हर चाही हुई चीज़ हो, मगर आख़िरत में लोगों के हक़ का बोझ हो। अपनी कामयाबी के लिए आख़िरत का नुक़सान मत करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-13",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "اجعل لبعض لحظات صمتك نصيبا من ذكر الله، فالعمر يمضي ولا تعود لحظاته",
+            "english": "Give some of your quiet moments to the remembrance of Allah, for life passes and its moments never return.",
+            "hindi": "अपनी ख़ामोशी के कुछ लम्हे अल्लाह के ज़िक्र में गुज़ारो, क्योंकि उम्र गुज़रती जाती है और बीते हुए लम्हे लौटकर नहीं आते।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-14",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "احذر أن تندم على ما فاتك من الدنيا وتنسى ما يفوتك من خير الآخرة",
+            "english": "Do not regret missed worldly gains while overlooking missed opportunities for the Hereafter.",
+            "hindi": "दुनिया की छूटी चीज़ों के अफ़सोस में आख़िरत की नेकियों के मौक़े मत गँवाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-15",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "كل لحظة تمر تقربك من لقاء الله فاختر كيف تريد أن تلقاه",
+            "english": "Every passing moment brings you closer to meeting Allah — choose how you wish to meet Him.",
+            "hindi": "हर गुजरता लम्हा तुम्हें अल्लाह से मुलाक़ात के करीब ला रहा है — तय करो तुम उससे कैसे मिलना चाहते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-16",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "رب عمل خفي ترجوه عند الله يوم الحساب",
+            "english": "A hidden good deed may be a source of hope on the Day of Judgment.",
+            "hindi": "कोई छुपी हुई नेकी क़यामत के दिन तुम्हारी उम्मीद बन सकती है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-17",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "من أخطر ما تؤجله التوبة، فأنت تعلم ما مضى من عمرك ولا تعلم كم بقي منه",
+            "english": "One of the most dangerous things to postpone is repentance. You know how much of your life has passed, but not how much remains.",
+            "hindi": "सबसे ख़तरनाक कामों में से एक तौबा को टालना है। तुम्हें मालूम है कितनी उम्र गुज़र चुकी है, मगर कितनी बाक़ी है यह नहीं जानते।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-18",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "تذكر قصر الحياة كلما شغلتك الدنيا عن العمل لما بعدها",
+            "english": "Remember how brief this life is whenever the world distracts you from preparing for what comes after it.",
+            "hindi": "जब दुनिया तुम्हें आख़िरत की तैयारी से ग़ाफ़िल करे, तो याद करो कि यह ज़िंदगी कितनी छोटी है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-19",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "سيأتي يوم تصبح فيه أمنيات الدنيا كلها أصغر من نعمة واحدة من نعيم الجنة",
+            "english": "One blessing of Jannah will make every worldly dream seem small.",
+            "hindi": "जन्नत की एक नेमत दुनिया की हर ख़्वाहिश को छोटा कर देगी।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-20",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "حين ترحل عن الدنيا تترك وراءك ما جمعت من مال، وتبقى معك أعمالك، فاعتن بما سيصحبك",
+            "english": "When you leave this world, the wealth you gathered stays behind, but your deeds remain with you. Take care of what will accompany you.",
+            "hindi": "जब तुम दुनिया से रुख़्सत होगे, जमा की हुई दौलत पीछे रह जाएगी, मगर तुम्हारे अमल साथ रहेंगे। उसकी फ़िक्र करो जो तुम्हारे साथ जाएगा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-21",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "لا تنشغل ببناء حياة ستتركها يوما حتى تنسى الاستعداد للحياة التي لا تنتهي",
+            "english": "Do not become so busy building a life you will eventually leave that you forget to prepare for the life that never ends.",
+            "hindi": "जिस ज़िंदगी को एक दिन छोड़ जाना है, उसे सँवारने में इतना मत खो जाओ कि हमेशा रहने वाली ज़िंदगी की तैयारी भूल जाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-22",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "عش في الدنيا وانتفع بما أحل الله لك، ولكن لا تجعل حبها يستولي على قلبك",
+            "english": "Live in this world and enjoy what Allah has made lawful, but never let its love possess your heart.",
+            "hindi": "दुनिया में रहो और अल्लाह की हलाल की हुई नेमतों से फ़ायदा उठाओ, मगर उसकी मोहब्बत को अपने दिल पर हावी मत होने दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-23",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "لا تجعل ذنبًا عابرًا يثقل عليك يوم الحساب",
+            "english": "Do not let a moment of sin become a burden on the Day of Judgment.",
+            "hindi": "चंद लम्हों के गुनाह को क़यामत के दिन का बोझ मत बनाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-24",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "لا تستصغر معروفا تستطيع فعله اليوم، فقد تحتاج إلى ثوابه يوم تقف للحساب",
+            "english": "Never underestimate a kindness you can offer today. You may need its reward when you stand for judgment.",
+            "hindi": "आज जो नेकी कर सकते हो उसे छोटा मत समझो। हिसाब के दिन जब खड़े होगे, शायद तुम्हें उसी के अज्र की ज़रूरत पड़े।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-25",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "استعد للقاء الله بالتوبة والعمل الصالح، ولا تجعل خوفك من تقصيرك ينسيك سعة رحمته",
+            "english": "Prepare to meet Allah through repentance and good deeds, but never let fear of your shortcomings make you forget the vastness of His mercy.",
+            "hindi": "तौबा और नेक अमलों के ज़रिए अल्लाह से मुलाक़ात की तैयारी करो, मगर अपनी कमियों का डर तुम्हें उसकी बेशुमार रहमत न भुला दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-26",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "كما تحرص على زيادة مالك فاحرص على زيادة حسناتك، فإنك ستحتاج إلى زاد الآخرة",
+            "english": "Just as you strive to increase your wealth, strive to increase your good deeds, for you will need provisions for the Hereafter.",
+            "hindi": "जिस तरह दौलत बढ़ाने की फ़िक्र करते हो, उसी तरह नेकियाँ बढ़ाने की भी फ़िक्र करो, क्योंकि आख़िरत के सफ़र के लिए उनकी ज़रूरत होगी।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-27",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "لا تخسر آخرتك طلبا لرضا الناس، فرضاهم يتغير وأنت مسؤول عن اختياراتك أمام الله",
+            "english": "Do not sacrifice your Hereafter for the approval of people. Their opinions change, but you are accountable to Allah for your choices.",
+            "hindi": "लोगों की ख़ुशी के लिए अपनी आख़िरत मत गँवाओ। उनकी राय बदलती रहती है, मगर अपने फ़ैसलों का जवाब तुम्हें अल्लाह के सामने देना है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-28",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "تصدق أحيانا في الخفاء، ولا تجعل ثناء الناس غايتك حين تستطيع أن تعمل ابتغاء وجه الله",
+            "english": "Give charity in secret sometimes. Do not make the praise of people your goal when you can do good seeking Allah’s pleasure.",
+            "hindi": "कभी छुपकर भी सदक़ा दो। जब अल्लाह की रज़ा के लिए नेकी कर सकते हो, तो लोगों की तारीफ़ को अपना मक़सद मत बनाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-29",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "تذكر الموت لا لتكره الحياة بل لتحسن العمل فيها",
+            "english": "Remember death, not to hate life, but to live it righteously.",
+            "hindi": "मौत को याद करो, ज़िंदगी से नफ़रत करने के लिए नहीं, बल्कि उसे नेक बनाने के लिए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-30",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "قد تمتد أحلامك إلى سنوات بعيدة، لكنك لا تملك ضمان يوم واحد، فلا تنس نصيب آخرتك",
+            "english": "Your dreams may stretch years into the future, yet you are not guaranteed a single day. Do not forget your share of the Hereafter.",
+            "hindi": "तुम्हारी ख़्वाहिशें आने वाले कई सालों तक फैली हो सकती हैं, मगर एक दिन की भी ज़मानत नहीं। अपनी आख़िरत की फ़िक्र मत भूलो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-31",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "حين يصعب عليك اختيار الحلال تذكر ما ترجوه عند الله",
+            "english": "When choosing halal feels difficult, remember the reward you seek from Allah.",
+            "hindi": "जब हलाल रास्ता मुश्किल लगे, तो उस अज्र को याद करो जिसकी उम्मीद तुम्हें अल्लाह से है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-32",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "اطلب من الله الجنة واعمل لها ولا تغتر بعملك",
+            "english": "Ask Allah for Jannah, strive for it, and never become proud of your deeds.",
+            "hindi": "अल्लाह से जन्नत माँगो, उसके लिए नेक अमल करो और अपनी नेकियों पर ग़ुरूर मत करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-33",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "رد الحقوق إلى أهلها ما دمت تستطيع، ولا تؤجل إصلاح ظلم يمكنك إصلاحه اليوم إلى يوم الحساب",
+            "english": "Return people’s rights while you still can. Do not leave an injustice you can put right today until the Day of Judgment.",
+            "hindi": "जब तक मुमकिन है लोगों के हक़ अदा कर दो। जिस ज़ुल्म की आज भरपाई कर सकते हो, उसे क़यामत के हिसाब तक मत टालो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-34",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "ليكن شوقك إلى الجنة أقوى من تعلقك بزينة الدنيا",
+            "english": "Let your longing for Jannah outweigh your attachment to worldly beauty.",
+            "hindi": "जन्नत की चाहत दुनिया की चमक-दमक से ज़्यादा रखो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-35",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "لا تنس من سبقوك إلى الآخرة، واجعل لهم نصيبا من دعائك كلما تذكرت الأيام التي جمعتك بهم",
+            "english": "Do not forget those who have gone before you into the Hereafter. Remember them in your duas whenever you recall the days you shared.",
+            "hindi": "जो तुमसे पहले आख़िरत के सफ़र पर जा चुके हैं उन्हें मत भूलो। जब उनके साथ गुज़रे दिन याद आएँ, तो उन्हें अपनी दुआओं में भी याद करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-36",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "ازرع في الدنيا خيرا ينتفع به الناس بعد رحيلك، وارج من الله أن يستمر لك أجره",
+            "english": "Leave behind something good that benefits people after you are gone, and hope that Allah continues to grant you its reward.",
+            "hindi": "दुनिया में ऐसी नेकी छोड़ जाओ जिससे तुम्हारे जाने के बाद भी लोगों को फ़ायदा मिले, और अल्लाह से उसके जारी रहने वाले अज्र की उम्मीद रखो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-37",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "مهما أثقلتك ذنوب الماضي فلا تيأس من رحمة الله، وابدأ من اليوم بتوبة صادقة وعمل صالح",
+            "english": "No matter how heavily your past sins weigh upon you, never despair of Allah’s mercy. Begin today with sincere repentance and good deeds.",
+            "hindi": "बीते हुए गुनाहों का बोझ कितना भी हो, अल्लाह की रहमत से मायूस मत होना। आज ही सच्ची तौबा और नेक अमलों से नई शुरुआत करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-38",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "حاسب نفسك اليوم وأصلح ما تستطيع قبل يوم الحساب",
+            "english": "Hold yourself accountable today and correct what you can before the Day of Judgment.",
+            "hindi": "क़यामत के हिसाब से पहले आज अपना हिसाब करो और जो सुधार सकते हो, सुधार लो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-39",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "لا تجعل الصلاة آخر ما تفكر فيه بعد انتهاء أشغالك، بل رتب يومك بحيث تحفظ أوقاتها",
+            "english": "Do not make prayer the last thing you think about after finishing your work. Arrange your day around its appointed times.",
+            "hindi": "नमाज़ को अपने सारे काम ख़त्म होने के बाद की चीज़ मत बनाओ। अपने दिन को इस तरह सँवारो कि नमाज़ अपने वक़्त पर अदा हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "akhirah-40",
+        "category": "Akhirah",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا توبة صادقة قبل الموت وحسن الخاتمة، واجعل آخر أعمالنا من خير أعمالنا",
+            "english": "O Allah, grant us sincere repentance before death and a good ending, and make our final deeds among our best deeds.",
+            "hindi": "या अल्लाह, मौत से पहले सच्ची तौबा और अच्छा ख़ातिमा नसीब फ़रमा, और हमारे आख़िरी अमलों को हमारे बेहतरीन अमलों में शामिल फ़रमा।"
+        },
+        "reference": ""
+    }
+]
