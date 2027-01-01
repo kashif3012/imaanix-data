@@ -1,0 +1,332 @@
+[
+    {
+        "id": "tawakkul-1",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "التوكل أن تبذل ما تستطيع من جهد، ثم تفوض أمرك إلى الله بقلب مطمئن.",
+            "english": "Tawakkul is doing everything you can, then entrusting your affairs to Allah with a hopeful heart.",
+            "hindi": "तवक्कुल यह है कि अपनी पूरी कोशिश करो, फिर उम्मीद भरे दिल से अपना मामला अल्लाह के हवाले कर दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-2",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "إذا ضاقت بك الدنيا فتذكر أن أمرها كله بيد الله",
+            "english": "When the world feels narrow, remember it is still entirely in Allah’s hands.",
+            "hindi": "जब दुनिया तंग लगने लगे, तो याद रखो कि उसका हर मामला अब भी अल्लाह के हाथ में है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-3",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "ارم همك عند الله وامضِ خفيف القلب فإن الذي حفظك أمس لن ينساك اليوم",
+            "english": "Lay your worries before Allah and move on with a lighter heart, for the One who protected you yesterday has not forgotten you today.",
+            "hindi": "अपनी फिक्र अल्लाह के हवाले कर दो और हल्के दिल के साथ आगे बढ़ो, क्योंकि जिसने तुम्हें कल संभाला था, वह आज भी तुम्हें नहीं भूला।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-4",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "حين يسكت كل شيء حولك يكفي أن يبقى يقينك بأن الله يسمعك",
+            "english": "When everything around you falls silent, it is enough that your heart still knows Allah hears you.",
+            "hindi": "जब तुम्हारे आस-पास सब कुछ खामोश हो जाए, तो इतना काफी है कि तुम्हारा दिल यह यक़ीन रखे कि अल्लाह तुम्हें सुन रहा है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-5",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "قد لا يختصر التوكل الطريق، لكنه يخفف ثقله على قلبك.",
+            "english": "Tawakkul may not shorten the road, but it can lighten the burden on your heart.",
+            "hindi": "तवक्कुल शायद रास्ता छोटा न करे, लेकिन दिल का बोझ हल्का कर सकता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-6",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "التوكل لا يمحو الخوف، لكنه يعلمك ألا تدعه يتحكم فيك.",
+            "english": "Tawakkul does not erase fear, but it teaches you not to let fear control you.",
+            "hindi": "तवक्कुल डर को मिटाता नहीं, बल्कि सिखाता है कि डर को खुद पर हावी मत होने दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-7",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "التوكل أن لا تجعل النتائج شرطًا لطمأنينة قلبك",
+            "english": "Tawakkul is not making outcomes a condition for your peace.",
+            "hindi": "तवक्कुल यह है कि तुम अपने दिल के सुकून को नतीजों से न जोड़ो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-8",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "ما قدره الله لك سيصيبك ولو طال الطريق.",
+            "english": "What Allah has decreed for you will reach you, even if the journey takes longer.",
+            "hindi": "अल्लाह ने तुम्हारे लिए जो मुक़द्दर किया है, वह तुम्हें मिलेगा, चाहे सफ़र लंबा हो जाए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-9",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "بعض الطمأنينة أن تعلم أن الله يرى ما لا تراه",
+            "english": "Part of peace is knowing Allah sees what you cannot.",
+            "hindi": "सुकून का एक हिस्सा यह जानना है कि अल्लाह वह भी देखता है जो तुम नहीं देख सकते।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-10",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "التوكل أن يبقى رجاؤك حيًا ولو طال الانتظار",
+            "english": "Tawakkul is keeping hope alive, even through a long wait.",
+            "hindi": "तवक्कुल यह है कि इंतज़ार लंबा हो जाए, फिर भी उम्मीद ज़िंदा रहे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-11",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "لا تحتاج إلى معرفة الغد لتثق بربك.",
+            "english": "You do not need to know tomorrow to trust your Lord.",
+            "hindi": "अपने रब पर भरोसा करने के लिए कल का हाल जानना ज़रूरी नहीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-12",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "خطط لمستقبلك، ولكن لا تجعل خططك أكبر من ثقتك بحكمة الله.",
+            "english": "Plan your future, but never place more trust in your plans than in Allah’s wisdom.",
+            "hindi": "अपने मुस्तक़बिल की तैयारी करो, मगर अपने मंसूबों पर अल्लाह की हिकमत से ज़्यादा भरोसा मत रखो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-13",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "إذا لم تنجح محاولتك، فتعلم منها وحاول من جديد مستعينا بالله.",
+            "english": "If your attempt fails, learn from it and try again with Allah’s help.",
+            "hindi": "अगर कोशिश कामयाब न हो, तो उससे सीखो और अल्लाह की मदद लेकर फिर कोशिश करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-14",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "اطلب المساعدة من الناس، واجعل اعتماد قلبك على الله.",
+            "english": "Seek help from people, but let your heart rely on Allah.",
+            "hindi": "लोगों से मदद लो, मगर दिल का भरोसा अल्लाह पर रखो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-15",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "لا تجعل رزق غيرك سببا للشك في رزقك. اسع في الحلال وتوكل على الله.",
+            "english": "Do not let someone else’s provision make you doubt your own. Seek halal sustenance and trust Allah.",
+            "hindi": "दूसरों का रिज़्क़ देखकर अपने रिज़्क़ पर शक मत करो। हलाल की कोशिश करो और अल्लाह पर भरोसा रखो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-16",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "استخِر الله، واستشر أهل الخبرة، ثم امض في قرارك دون أن تستسلم للتردد.",
+            "english": "Seek Allah’s guidance, consult those with experience, then move forward without surrendering to indecision.",
+            "hindi": "अल्लाह से इस्तिख़ारा करो, तजुर्बेकार लोगों से मशवरा लो, फिर हिचकिचाहट में पड़े बिना आगे बढ़ो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-17",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "ليس عليك أن تحل مشكلات الغد كلها اليوم. استعن بالله وابدأ بما تستطيع الآن.",
+            "english": "You do not have to solve all of tomorrow’s problems today. Seek Allah’s help and start with what you can do now.",
+            "hindi": "कल की सारी परेशानियाँ आज ही हल करना ज़रूरी नहीं। अल्लाह से मदद माँगो और आज जो कर सकते हो, उससे शुरुआत करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-18",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "لا تجعل خيبة واحدة تنسيك سعة رحمة الله.",
+            "english": "Do not let one disappointment make you forget the vastness of Allah’s mercy.",
+            "hindi": "एक मायूसी की वजह से अल्लाह की बेशुमार रहमत को मत भूलो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-19",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "قد تخالف النتيجة أمنيتك، لكن لا تجعل ذلك سببا لترك الدعاء أو العمل.",
+            "english": "The outcome may differ from your wish, but do not let that stop you from praying or trying.",
+            "hindi": "नतीजा तुम्हारी तमन्ना से अलग हो सकता है, मगर उसकी वजह से दुआ और कोशिश मत छोड़ो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-20",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "خذ بالأسباب، ولا تجعلها موضع رجائك الأخير.",
+            "english": "Take the necessary steps, but do not place your ultimate hope in them.",
+            "hindi": "ज़रूरी कोशिश करो, मगर अपनी आख़िरी उम्मीद उन कोशिशों से मत जोड़ो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-21",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "حين تحتار بين الخيارات، اسأل الله أن يهديك إلى الخير، لا إلى ما تشتهيه نفسك فقط.",
+            "english": "When choosing between paths, ask Allah to guide you toward what is good, not merely what you desire.",
+            "hindi": "जब रास्ता चुनने में उलझन हो, तो अल्लाह से भलाई की राह माँगो, सिर्फ अपनी चाहत नहीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-22",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "يمكنك أن تخاف من المستقبل وتظل متوكلا على الله. فامض رغم خوفك مستعينا به.",
+            "english": "You can fear the future and still trust Allah. Move forward despite your fear, seeking His help.",
+            "hindi": "मुस्तक़बिल का डर होने के बावजूद अल्लाह पर भरोसा रखा जा सकता है। डर के साथ भी उसकी मदद लेकर आगे बढ़ो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-23",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "لا تجعل كثرة التفكير بديلا عن الدعاء والعمل.",
+            "english": "Do not let overthinking become a substitute for dua and action.",
+            "hindi": "हद से ज़्यादा सोचने को दुआ और कोशिश की जगह मत लेने दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-24",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "إذا تغيرت خططك، فلا تتوقف عن طلب الخير من الله.",
+            "english": "When your plans change, keep asking Allah for what is good.",
+            "hindi": "जब तुम्हारे मंसूबे बदल जाएँ, तब भी अल्लाह से भलाई माँगते रहो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-25",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "لا تقِس رحمة الله بسرعة تحقق أمنياتك.",
+            "english": "Do not measure Allah’s mercy by how quickly your wishes come true.",
+            "hindi": "अल्लाह की रहमत को अपनी तमन्नाओं के पूरा होने की जल्दी से मत आँको।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-26",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "قبل أن تنام، ادع الله بما يقلقك، واسترح لتستأنف سعيك غدا.",
+            "english": "Before you sleep, tell Allah what worries you, then rest so you can continue your efforts tomorrow.",
+            "hindi": "सोने से पहले अपनी फ़िक्र अल्लाह से कहो, फिर आराम करो ताकि कल अपनी कोशिश जारी रख सको।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-27",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "ليس التوكل أن ترفض العلاج، بل أن تتداوى وترجو الشفاء من الله.",
+            "english": "Tawakkul is not refusing treatment; it is seeking treatment while hoping for healing from Allah.",
+            "hindi": "तवक्कुल इलाज छोड़ना नहीं, बल्कि इलाज कराते हुए अल्लाह से शिफ़ा की उम्मीद रखना है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-28",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "لا تدع استعجالك للنتائج يدفعك إلى طريق لا يرضي الله.",
+            "english": "Never let your impatience for results lead you down a path that displeases Allah.",
+            "hindi": "नतीजे की जल्दबाज़ी में ऐसा रास्ता मत चुनो जो अल्लाह की रज़ा के ख़िलाफ़ हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-29",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "حين تنجح، تذكر فضل الله؛ وحين تتعثر، استعن به لتنهض من جديد.",
+            "english": "When you succeed, remember Allah’s favor. When you stumble, seek His help to rise again.",
+            "hindi": "कामयाबी मिले तो अल्लाह का फ़ज़्ल याद रखो, और ठोकर लगे तो फिर उठने के लिए उसकी मदद माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "tawakkul-30",
+        "category": "Tawakkul",
+        "text":
+        {
+            "arabic": "قد لا تفهم كل ما يحدث في حياتك، لكن يمكنك أن تسأل الله الهداية والقوة لتواجهه.",
+            "english": "You may not understand everything happening in your life, but you can ask Allah for guidance and strength to face it.",
+            "hindi": "ज़िंदगी में जो हो रहा है, शायद सब समझ न आए, मगर उसका सामना करने के लिए अल्लाह से हिदायत और हिम्मत माँग सकते हो।"
+        },
+        "reference": ""
+    }
+]

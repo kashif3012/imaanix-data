@@ -1,0 +1,387 @@
+[
+    {
+        "id": "random-1",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "قد يجعل الصدق الموقف أصعب، لكنه يريح الضمير. فلا تخسر سلامك الداخلي من أجل راحة مؤقتة.",
+            "english": "Truth may make a moment harder, but it can ease your conscience. Never trade your inner peace for temporary comfort.",
+            "hindi": "सच हालात को मुश्किल बना सकता है, मगर ज़मीर को सुकून देता है। थोड़ी देर की राहत के लिए अपना सुकून मत खोओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-2",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "لا تجعل غايتك من العلم كثرة المعلومات، بل تعلم ما يقربك من الله ويصلح أخلاقك.",
+            "english": "Do not seek knowledge merely to know more. Seek knowledge that brings you closer to Allah and improves your character.",
+            "hindi": "इल्म सिर्फ़ जानकारी बढ़ाने के लिए हासिल मत करो। ऐसा इल्म सीखो जो तुम्हें अल्लाह के करीब लाए और अख़लाक़ सँवारे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-3",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "كل يوم يمضي يقربك من الآخرة. فاجعل في يومك عملا صالحا تفرح به حين تلقى ربك.",
+            "english": "Every passing day brings you closer to the Hereafter. Fill your days with deeds you hope to rejoice in when you meet your Lord.",
+            "hindi": "हर गुज़रता दिन तुम्हें आख़िरत के करीब लाता है। अपने दिन ऐसे नेक अमल से भरो जिनसे रब के सामने ख़ुशी मिले।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-4",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "بالنية الصالحة قد تتحول العادات المباحة إلى عبادة. فلا تغفل عن نيتك حتى في أبسط أعمالك اليومية.",
+            "english": "With a sincere intention, ordinary lawful habits can become worship. Be mindful of your intention even in the simplest things you do.",
+            "hindi": "नेक नीयत से जायज़ आदतें भी इबादत बन सकती हैं। रोज़मर्रा के छोटे से छोटे काम में भी अपनी नीयत का ख़याल रखो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-5",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "في القرآن حياة للقلوب. فلا تكتف بتلاوة كلماته، بل تأمل معانيه واجعل هدايته جزءا من حياتك.",
+            "english": "In the Quran, hearts find life. Do not merely recite its words; reflect on their meaning and live by its guidance.",
+            "hindi": "क़ुरआन में दिलों की ज़िंदगी है। सिर्फ़ तिलावत मत करो, उसके मायने समझो और उसकी हिदायत को अपनी ज़िंदगी में उतारो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-6",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "لحظة غضب قد تهدم أعواما من المودة. فتمهل قبل أن تقول كلمة قد تندم عليها طويلا.",
+            "english": "One moment of anger can destroy years of love. Think before speaking words that you may regret for a long time.",
+            "hindi": "ग़ुस्से का एक लम्हा सालों की मोहब्बत तोड़ सकता है। ऐसे अल्फ़ाज़ कहने से पहले सोचो जिन पर लंबे वक़्त तक पछताना पड़े।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-7",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "الإخلاص لا يحتاج إلى ضجيج. فليكن همك أن تعمل لله، لا أن يعرف الناس مقدار ما فعلت.",
+            "english": "Sincerity needs no noise. Let your concern be doing good for Allah, not making sure everyone knows how much you have done.",
+            "hindi": "इख़लास को शोर की ज़रूरत नहीं होती। फ़िक्र यह हो कि अमल अल्लाह के लिए हो, न कि लोगों को तुम्हारी नेकी का पता चले।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-8",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "قد يبقى أثر إحسانك بعد أن ينسى الناس اسمك. فلا تستهن بخير تتركه في حياة أحد.",
+            "english": "The kindness you show may outlive the memory of your name. Never underestimate the good you leave in someone’s life.",
+            "hindi": "तुम्हारी नेकी का असर तुम्हारा नाम भुला दिए जाने के बाद भी रह सकता है। किसी की ज़िंदगी में किए गए इहसान को मामूली मत समझो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-9",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "الحياء يحفظ جمال الروح. فليظهر في كلامك وتصرفاتك، لا في مظهرك وحده.",
+            "english": "Modesty protects the beauty of the soul. Let it be reflected in your words and actions, not merely in your appearance.",
+            "hindi": "हया रूह की खूबसूरती की हिफ़ाज़त करती है। इसे सिर्फ़ अपने पहनावे में नहीं, बल्कि अपनी बातों और किरदार में भी ज़ाहिर करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-10",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "يبدأ التغيير الحقيقي بإصلاح النفس. فقبل أن تطلب من العالم أن يتغير، انظر إلى ما تستطيع إصلاحه في نفسك.",
+            "english": "Real change begins within. Before wishing the world would become better, look at what you can improve in your own character.",
+            "hindi": "असली बदलाव अपनी इस्लाह से शुरू होता है। दुनिया को बदलने की ख़्वाहिश से पहले देखो कि अपने किरदार में क्या सुधार सकते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-11",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "الزهد أن تملك متاع الدنيا دون أن يملك قلبك. فاستعمل نعمها ولا تجعلها غاية حياتك.",
+            "english": "Detachment means possessing worldly things without letting them possess your heart. Enjoy your blessings without making them the purpose of your life.",
+            "hindi": "ज़ुह्द यह है कि दुनिया तुम्हारे पास हो, मगर तुम्हारे दिल पर उसका राज न हो। नेमतों से फ़ायदा उठाओ, उन्हें ज़िंदगी का मक़सद मत बनाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-12",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "نور القلب يغير نظرتك للحياة. فربما رأيت في أمر عادي نعمة كنت تمر بها دون انتباه.",
+            "english": "The heart’s light changes how you see life. An ordinary moment may reveal a blessing you once passed without noticing.",
+            "hindi": "दिल का नूर ज़िंदगी को देखने का नज़रिया बदल देता है। कभी एक मामूली लम्हे में भी वह नेमत दिखती है जिसे पहले नज़रअंदाज़ करते थे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-13",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "حين يرضى القلب يجد الفرح في أبسط النعم. فلا تنتظر أن تملك كل شيء حتى تشكر الله.",
+            "english": "A content heart finds joy in the simplest blessings. Do not wait until you have everything before you begin thanking Allah.",
+            "hindi": "क़नाअत वाला दिल छोटी-छोटी नेमतों में भी ख़ुशी पाता है। अल्लाह का शुक्र करने के लिए सब कुछ मिलने का इंतज़ार मत करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-14",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "لا تجعل قيمتك رهينة لآراء الناس. احفظ كرامتك واجعل رضا الله أهم من إعجابهم بك.",
+            "english": "Do not let people’s opinions determine your worth. Preserve your dignity and value Allah’s pleasure above their approval.",
+            "hindi": "अपनी क़ीमत लोगों की राय पर मत छोड़ो। अपनी इज़्ज़त का ख़याल रखो और उनकी तारीफ़ से बढ़कर अल्लाह की रज़ा को अहमियत दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-15",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "من أعظم النعم أن يبقى الإيمان حيا في قلبك وسط الفتن. فاسأل الله الثبات كلما اضطربت من حولك الأمور.",
+            "english": "Keeping faith alive amid trials is a precious blessing. Ask Allah for steadfastness whenever the world around you feels uncertain.",
+            "hindi": "फ़ितनों के बीच दिल में ईमान ज़िंदा रहना बड़ी नेमत है। जब आसपास के हालात बदलने लगें, अल्लाह से ईमान पर साबित क़दम रहने की दुआ करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-16",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "لا تجعل إعجاب الناس غايتك. فمدحهم يتغير، واجعل طلب رضا الله أساس ما تفعل.",
+            "english": "Seek Allah’s pleasure, not people’s applause. Their praise may change tomorrow, so let your actions be guided by a higher purpose.",
+            "hindi": "लोगों की तारीफ़ नहीं, अल्लाह की रज़ा तलाश करो। लोगों की राय कल बदल सकती है, इसलिए अपने अमल का मक़सद अल्लाह की रज़ा रखो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-17",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "اجعل لك عملا صالحا لا يعلم به أحد. يكفيك أن الله يعلم ما فعلت ولو لم يمدحك الناس.",
+            "english": "Keep a good deed that no one knows about. Let it be enough that Allah knows, even when nobody praises you.",
+            "hindi": "कोई नेक अमल ऐसा रखो जिसके बारे में कोई न जानता हो। इतना काफ़ी है कि अल्लाह जानता है, चाहे कोई तुम्हारी तारीफ़ न करे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-18",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "لا تؤجل التوبة إلى غد لا تملكه. عد إلى الله اليوم ولا تنتظر أن تصبح ظروفك مثالية.",
+            "english": "Do not postpone repentance to a tomorrow you do not own. Return to Allah today, without waiting for the perfect moment.",
+            "hindi": "तौबा को उस कल पर मत टालो जो तुम्हारे इख़्तियार में नहीं। आज ही अल्लाह की तरफ़ लौटो, सही वक़्त का इंतज़ार मत करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-19",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "قبل أن تحصي عيوب الناس، انظر إلى عيوبك. فالوقت الذي تقضيه في إصلاح نفسك خير من تتبع زلات الآخرين.",
+            "english": "Before counting other people’s faults, look at your own. Spend more time improving yourself than searching for mistakes in others.",
+            "hindi": "दूसरों की कमियाँ गिनने से पहले अपनी कमियों को देखो। दूसरों की ग़लतियाँ तलाशने से बेहतर है कि अपनी इस्लाह में वक़्त लगाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-20",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "لا يستحق انتصار أن تخسر أخلاقك من أجله. فحافظ على أدبك حتى حين يسيء إليك من يخالفك.",
+            "english": "No victory is worth losing your character for. Protect your manners even when someone who disagrees with you treats you poorly.",
+            "hindi": "कोई जीत ऐसी नहीं जिसके लिए अपना अख़लाक़ खो दिया जाए। अपना अदब तब भी बनाए रखो जब सामने वाला तुमसे बुरा बर्ताव करे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-21",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "حين تعجز عن التعبير، ادع الله بما تستطيع. فهو يعلم ما في قلبك وإن لم تجد الكلمات المناسبة.",
+            "english": "When words fail, speak to Allah as best you can. He knows what is in your heart even when you cannot explain it.",
+            "hindi": "जब अल्फ़ाज़ साथ न दें, जितना कह सको अल्लाह से कहो। वह तुम्हारे दिल का हाल जानता है, चाहे तुम उसे बयान न कर पाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-22",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "لا تجعل ذنب الأمس يمنعك من طاعة اليوم. تب إلى الله وابدأ من جديد، ولا تستسلم لليأس.",
+            "english": "Do not let yesterday’s sin stop today’s worship. Repent, begin again, and never let despair keep you away from Allah.",
+            "hindi": "कल के गुनाह को आज की इबादत में रुकावट मत बनने दो। तौबा करो, नई शुरुआत करो और मायूसी को अल्लाह से दूर मत करने दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-23",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "قد تكون الكلمة الطيبة أجمل ما تهديه اليوم. فأنت لا تعلم كم يحتاج إليها قلب من أمامك.",
+            "english": "A kind word may be the best gift you give today. You never know how deeply someone may need to hear it.",
+            "hindi": "आज तुम्हारा सबसे खूबसूरत तोहफ़ा एक अच्छी बात हो सकती है। तुम नहीं जानते कि सामने वाले के दिल को उसकी कितनी ज़रूरत है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-24",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "لا تنشغل بنعم الآخرين حتى تنسى نعمك. تأمل ما أعطاك الله قبل أن تحزن على ما ليس عندك.",
+            "english": "Do not become so focused on other people’s blessings that you forget your own. Notice what Allah has already given you.",
+            "hindi": "दूसरों की नेमतों में इतना मत उलझो कि अपनी नेमतें भूल जाओ। उन चीज़ों पर ग़म करने से पहले सोचो जो अल्लाह ने तुम्हें दी हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-25",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "اجعل القرآن جزءا من يومك، لا رفيقا في أوقات حزنك وحدها. اقرأه في الرخاء كما تقرؤه في الشدة.",
+            "english": "Make the Quran part of your everyday life, not just your companion in sorrow. Read it in ease as well as hardship.",
+            "hindi": "क़ुरआन को अपनी रोज़मर्रा की ज़िंदगी का हिस्सा बनाओ, सिर्फ़ ग़म का साथी नहीं। मुश्किल में जैसे पढ़ते हो, आसानी में भी पढ़ो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-26",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "اختر الرحمة حتى حين تستطيع أن تكون قاسيا. فالقوة ليست عذرا لإيذاء من هو أضعف منك.",
+            "english": "Choose mercy even when you have the power to be harsh. Strength is never an excuse to hurt someone weaker than you.",
+            "hindi": "रहमदिली चुनो, तब भी जब तुम सख़्ती कर सकते हो। ताक़त अपने से कमज़ोर इंसान को तकलीफ़ देने का बहाना नहीं है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-27",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "لا تجعل هاتفك آخر ما يشغلك في الليل. اترك قبل نومك وقتا لذكر الله والاستغفار وشكر نعمه.",
+            "english": "Do not let your phone consume the final moments of your night. Make time before sleep to remember Allah and seek forgiveness.",
+            "hindi": "रात के आख़िरी लम्हे फ़ोन में मत गुज़ारो। सोने से पहले अल्लाह के ज़िक्र और इस्तिग़फ़ार के लिए थोड़ा वक़्त निकालो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-28",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "لا تحتقر خطوة صغيرة في طريق الخير. فالمداومة على العمل الصالح خير من حماس ينطفئ سريعا.",
+            "english": "Never belittle a small step toward goodness. Consistent good deeds are better than enthusiasm that disappears as quickly as it arrived.",
+            "hindi": "नेकी की राह में छोटे क़दम को मामूली मत समझो। थोड़े वक़्त के जोश से बेहतर है नेक अमल पर पाबंदी से क़ायम रहना।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-29",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "احفظ كرامة من أخطأ وأنت تنصحه. فغاية النصيحة إصلاح الخطأ، لا إحراج صاحبه أمام الناس.",
+            "english": "Protect someone’s dignity even when correcting their mistake. The purpose of advice is to help them improve, not to embarrass them.",
+            "hindi": "किसी की ग़लती सुधारते वक़्त उसकी इज़्ज़त का ख़याल रखो। नसीहत का मक़सद इस्लाह है, लोगों के सामने शर्मिंदा करना नहीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-30",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "ليس عليك أن ترد على كل كلمة تؤذيك. أحيانا يكون الصمت الحكيم خيرا من جواب يزيد الخصام.",
+            "english": "You do not have to answer every word that hurts you. Sometimes wise silence is better than a reply that deepens conflict.",
+            "hindi": "हर दिल दुखाने वाली बात का जवाब देना ज़रूरी नहीं। कभी समझदारी से ख़ामोश रहना उस जवाब से बेहतर है जो झगड़ा बढ़ा दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-31",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "تذكر الآخرة حين تغريك الدنيا بما لا يدوم. ولا تجعل متعة عابرة تصرفك عن عمل صالح تستطيع فعله.",
+            "english": "Remember the Hereafter when this world tempts you with fleeting pleasures. Do not let a passing delight distract you from doing good.",
+            "hindi": "जब दुनिया की फ़ानी खुशियाँ लुभाएँ, तो आख़िरत को याद करो। थोड़ी देर की ख़ुशी को नेक अमल से दूर करने की वजह मत बनने दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-32",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "لا تجعل انشغالك بالدنيا عذرا لتضييع الصلاة. رتب أعمال يومك بحيث تجد للصلاة وقتها مهما كثرت مسؤولياتك.",
+            "english": "Do not let a busy life become an excuse to neglect prayer. Arrange your day around it, however many responsibilities you carry.",
+            "hindi": "दुनिया की मसरूफ़ियत को नमाज़ छोड़ने का बहाना मत बनाओ। ज़िम्मेदारियाँ कितनी भी हों, अपने दिन में नमाज़ का वक़्त मुक़र्रर रखो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-33",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "اسأل الله العافية وقلبا شاكرا. وتذكر نعمه حتى في الأيام التي لا تسير فيها الأمور كما تريد.",
+            "english": "Ask Allah for well-being and a grateful heart. Remember His blessings even on days when things do not go as you hoped.",
+            "hindi": "अल्लाह से आफ़ियत और शुक्र करने वाला दिल माँगो। उन दिनों में भी उसकी नेमतें याद रखो जब हालात तुम्हारी उम्मीद के मुताबिक़ न हों।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-34",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "حين تفعل الخير، لا تنتظر مقابلا من الناس. ساعدهم بإخلاص ولو لم تسمع منهم كلمة شكر.",
+            "english": "When you do good, do not expect anything in return. Help others sincerely, even if you never hear a word of thanks.",
+            "hindi": "नेकी करो तो बदले में लोगों से कुछ पाने की उम्मीद मत रखो। इख़लास से मदद करो, चाहे शुक्रिया का एक लफ़्ज़ भी न सुनो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "random-35",
+        "category": "Random",
+        "text":
+        {
+            "arabic": "لا تقس صلاحك بمظهرك أمام الناس وحده. تأمل اختياراتك في الخلوة حين لا يراك أحد من البشر.",
+            "english": "Do not measure your piety by appearances alone. Reflect on the choices you make in private, when no other person is watching.",
+            "hindi": "अपनी परहेज़गारी को सिर्फ़ लोगों के सामने के किरदार से मत आँको। तन्हाई में अपने फ़ैसलों पर ग़ौर करो, जब कोई इंसान तुम्हें नहीं देख रहा होता।"
+        },
+        "reference": ""
+    }
+]

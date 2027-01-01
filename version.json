@@ -1,7 +1,7 @@
 {
-    "version": "1.0.5",
-    "folder": "quotes-1.0.5",
-    "updatedAt": "2026-06-13",
+    "version": "1.0.6",
+    "folder": "quotes-1.0.6",
+    "updatedAt": "2027-01-01",
     "files":
     [
         {
@@ -83,10 +83,6 @@
         {
             "file": "Namaz.json",
             "category": "Namaz"
-        },
-        {
-            "file": "Muharram.json",
-            "category": "Muharram"
         }
     ]
 }

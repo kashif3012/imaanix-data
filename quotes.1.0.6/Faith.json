@@ -1,0 +1,442 @@
+[
+    {
+        "id": "faith-1",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "الإيمان ليس مجرد كلمات على لسانك، بل هداية تسترشد بها في اختياراتك حين يضطرب كل ما حولك.",
+            "english": "Faith is more than words on your lips; let it guide your choices when everything around you begins to shake.",
+            "hindi": "ईमान सिर्फ़ ज़ुबान के अल्फ़ाज़ नहीं है। जब चारों तरफ़ सब कुछ डगमगाने लगे, तब भी अपने फ़ैसले ईमान की रौशनी में करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-2",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "حين يشتد ظلام الطريق، تذكر أن هداية الله أثمن من كل راحة قد تجدها في الدنيا.",
+            "english": "When the road grows dark, remember that Allah's guidance is worth more than any worldly comfort.",
+            "hindi": "जब रास्ते में अँधेरा बढ़ने लगे, तो याद रखो कि अल्लाह की हिदायत दुनिया के हर आराम से ज़्यादा क़ीमती है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-3",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "الإيمان لا يعني أنك لن تسقط أبدا، بل يعلمك أن تستعين بالله وتنهض بعد كل خطأ.",
+            "english": "Faith does not mean you will never fall; it teaches you to seek Allah's help and rise after every mistake.",
+            "hindi": "ईमान का मतलब यह नहीं कि तुम कभी गिरोगे नहीं, बल्कि यह तुम्हें हर ग़लती के बाद अल्लाह से मदद माँगकर फिर उठना सिखाता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-4",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "لا تجعل أخطاء ماضيك تمنعك من العودة الصادقة إلى الله وطلب مغفرته اليوم.",
+            "english": "Do not let the mistakes of your past keep you from sincerely returning to Allah and seeking His forgiveness today.",
+            "hindi": "अपने गुज़रे हुए कल की ग़लतियों को आज सच्चे दिल से अल्लाह की तरफ़ लौटने और मग़फ़िरत माँगने में रुकावट मत बनने दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-5",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "لا تستهن بمعروف صغير تفعله بإخلاص لله، ولو لم يلتفت إليه أحد.",
+            "english": "Never underestimate a small kindness done sincerely for Allah, even when nobody notices it.",
+            "hindi": "अल्लाह के लिए इख़लास से की गई छोटी सी नेकी को मामूली मत समझो, चाहे किसी की उस पर नज़र भी न पड़े।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-6",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "احذر حين يألف قلبك البعد عن الله ولا تعود تشعر بالحاجة إلى الرجوع إليه.",
+            "english": "Be careful when your heart grows comfortable with distance from Allah, and you no longer feel the need to return.",
+            "hindi": "उस वक़्त से सावधान रहो जब दिल अल्लाह से दूरी का आदी हो जाए और तुम्हें उसकी तरफ़ लौटने की ज़रूरत भी महसूस न हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-7",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "الرضا ليس في سهولة الحياة، بل في قبول قضاء الله مع مواصلة السعي إلى الخير.",
+            "english": "Contentment is not about having an easy life; it is about accepting Allah's decree while continuing to seek what is good.",
+            "hindi": "रज़ा का मतलब आसान ज़िंदगी नहीं, बल्कि अल्लाह के फ़ैसले को क़ुबूल करते हुए भलाई की कोशिश जारी रखना है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-8",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "ليكن خوفك من فقدان قربك من الله أعظم من خوفك من فقدان رضا الناس.",
+            "english": "Let the fear of losing your closeness to Allah matter more to you than the fear of losing people's approval.",
+            "hindi": "लोगों की रज़ामंदी खोने के डर से ज़्यादा तुम्हें अल्लाह की नज़दीकी खोने की फ़िक्र होनी चाहिए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-9",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "تمتع بنعم الدنيا، ولكن لا تجعل جمالها في قلبك أغلى من إيمانك.",
+            "english": "Enjoy the blessings of this world, but never let their beauty become dearer to your heart than faith.",
+            "hindi": "दुनिया की नेमतों का लुत्फ़ उठाओ, मगर उनकी ख़ूबसूरती को अपने दिल में ईमान से ज़्यादा अज़ीज़ मत होने दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-10",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "احفظ إيمانك في خلوتك حين لا يوجد من يعجب بعبادتك أو يمدح أخلاقك.",
+            "english": "Protect the faith you carry in private, when there is no audience to admire your worship or praise your character.",
+            "hindi": "तन्हाई में भी अपने ईमान की हिफ़ाज़त करो, जब तुम्हारी इबादत की तारीफ़ करने वाला या अख़लाक़ को सराहने वाला कोई न हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-11",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "حين تخرج أمور الحياة عن سيطرتك، تذكر أن لا شيء يعجز الله، وواصل فعل ما تستطيع.",
+            "english": "When life slips beyond your control, remember that nothing is beyond Allah's power, and continue doing what you can.",
+            "hindi": "जब ज़िंदगी के हालात तुम्हारे बस से बाहर हो जाएँ, याद रखो कि अल्लाह की क़ुदरत से कुछ बाहर नहीं और अपनी कोशिश जारी रखो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-12",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "قد لا ترى الطريق أمامك بوضوح، لكن يمكنك أن تخطو خطوتك التالية راجيا الله.",
+            "english": "You may not see the road ahead, but you can take the next step with hope in Allah.",
+            "hindi": "भले ही आगे का रास्ता न दिखे, तुम अल्लाह से उम्मीद रखते हुए अगला क़दम बढ़ा सकते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-13",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "ليس عليك أن تفهم الحكمة وراء كل ألم حتى تثق بالله؛ فقد تبقى بعض الأسئلة بلا جواب في هذه الدنيا.",
+            "english": "You do not have to understand the wisdom behind every pain to trust Allah; some questions may remain unanswered in this life.",
+            "hindi": "अल्लाह पर भरोसा रखने के लिए हर दर्द की हिकमत समझना ज़रूरी नहीं। कुछ सवालों के जवाब शायद इस ज़िंदगी में न मिलें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-14",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "تأمل النعم التي لم تكد تنتبه إليها، واشكر الله على لطفه الذي ربما اعتدت عليه.",
+            "english": "Think of the blessings you barely noticed, and thank Allah for the kindness you may have taken for granted.",
+            "hindi": "उन नेमतों पर ग़ौर करो जिन पर तुम्हारा ध्यान भी नहीं गया, और अल्लाह के उस करम का शुक्र करो जिसे तुम मामूली समझते रहे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-15",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "قد لا يكون ما تتمناه أكثر من غيره هو الأفضل لك، فاسأل الله أن يرزقك الخير ولو خالف أمنياتك.",
+            "english": "What you desire most may not be best for you; ask Allah for goodness even if it differs from your wishes.",
+            "hindi": "जिस चीज़ की तुम्हें सबसे ज़्यादा ख़्वाहिश है, ज़रूरी नहीं कि वही तुम्हारे हक़ में बेहतर हो। अल्लाह से भलाई माँगो, चाहे वह तुम्हारी ख़्वाहिश से अलग हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-16",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "ليظهر إيمانك في معاملتك لمن لا يملكون أن يقدموا لك شيئا في المقابل.",
+            "english": "Let your faith be visible in the way you treat people who have nothing to offer you in return.",
+            "hindi": "तुम्हारा ईमान उन लोगों के साथ तुम्हारे सुलूक में नज़र आए जिनके पास बदले में तुम्हें देने के लिए कुछ नहीं है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-17",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "حين لا يكتشف أحد كذبك، يكون اختيار الصدق لله تعبيرا جميلا عن الإيمان.",
+            "english": "Choosing honesty for Allah when nobody would discover your lie is a beautiful expression of faith.",
+            "hindi": "जब तुम्हारा झूठ किसी को पता न चले, तब भी अल्लाह के लिए सच चुनना ईमान की ख़ूबसूरत निशानी है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-18",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "لا تنتظر حتى تشعر بأن قلبك مستعد تماما لعبادة الله، بل ابدأ اليوم بخطوة صادقة.",
+            "english": "Do not wait for your heart to feel perfectly ready before you begin worshipping Allah; take the first sincere step today.",
+            "hindi": "अल्लाह की इबादत शुरू करने के लिए दिल के पूरी तरह तैयार होने का इंतज़ार मत करो, आज ही इख़लास के साथ पहला क़दम बढ़ाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-19",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "من علامات الإيمان الجميلة أن تذكر الله حين تستقيم أمور حياتك، لا حين تحتاج إلى شيء منه فحسب.",
+            "english": "A beautiful sign of faith is remembering Allah when life is going well, not only when you need something from Him.",
+            "hindi": "ईमान की एक ख़ूबसूरत निशानी यह है कि ज़िंदगी अच्छी गुज़र रही हो तब भी अल्लाह को याद करो, सिर्फ़ ज़रूरत के वक़्त नहीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-20",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "لا تقس محبة الله لك بما تملك أو بما تراه في أيدي الآخرين.",
+            "english": "Do not measure Allah's love for you by the possessions you have or the possessions you see in someone else's hands.",
+            "hindi": "अल्लाह की मुहब्बत को न अपनी दौलत से आँको, न उस दौलत से जो तुम्हें दूसरों के पास दिखाई देती है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-21",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "القرآن يستحق أكثر من مكان جميل على رفك، فاجعل لهدايته مكانا في قراراتك اليومية.",
+            "english": "The Quran deserves more than a beautiful place on your shelf; give its guidance a place in your daily decisions.",
+            "hindi": "क़ुरआन को सिर्फ़ अपनी अलमारी में ख़ूबसूरत जगह मत दो, उसकी हिदायत को अपने रोज़ के फ़ैसलों में भी जगह दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-22",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "قد تشعر في بعض الأيام بضعف إيمانك أكثر من الأمس، فلا تيأس من رحمة الله، وواصل الرجوع إليه ولو ثقل عليك الطريق.",
+            "english": "Some days, your Imaan may feel weaker than yesterday. Do not despair of Allah's mercy; keep returning to Him even when the journey feels difficult.",
+            "hindi": "कुछ दिनों में अपना ईमान कल से भी कमज़ोर महसूस हो सकता है। अल्लाह की रहमत से मायूस मत हो, उसकी तरफ़ लौटते रहो, चाहे रास्ता कितना भी मुश्किल लगे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-23",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "من جميل الصحبة أن تجد من يذكرك بالله برفق ويعينك على إصلاح نفسك دون أن يغذي فيك الشعور بالتفوق على الآخرين.",
+            "english": "Beautiful companionship is finding someone who gently reminds you of Allah and helps you grow without making you feel superior to others.",
+            "hindi": "ख़ूबसूरत दोस्ती वह है जिसमें कोई प्यार से तुम्हें अल्लाह की याद दिलाए और बेहतर बनने में मदद करे, मगर दूसरों से बेहतर होने का एहसास न दिलाए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-24",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "لا تجعل جمال كلماتك الدينية يخفي قسوة سلوكك مع أقرب الناس إليك.",
+            "english": "Do not let the beauty of your religious words hide the harshness of your behaviour toward the people closest to you.",
+            "hindi": "अपनी दीनी बातों की ख़ूबसूरती के पीछे अपने सबसे क़रीबी लोगों के साथ किए जाने वाले सख़्त सुलूक को मत छुपाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-25",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "في الاعتراف بالخطأ وطلب مغفرة الله وإصلاح ما أفسدته مع من آذيتهم كرامة.",
+            "english": "There is dignity in admitting that you were wrong, asking Allah for forgiveness, and making things right with those you hurt.",
+            "hindi": "अपनी ग़लती मानने, अल्लाह से मग़फ़िरत माँगने और जिन्हें तकलीफ़ दी उनसे अपना मामला दुरुस्त करने में इज़्ज़त है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-26",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "لتلهمك محبتك للنبي ﷺ الرحمة في كلامك والصدق في معاملاتك والرفق في بيتك.",
+            "english": "Let your love for the Prophet ﷺ inspire mercy in your speech, honesty in your dealings, and kindness in your home.",
+            "hindi": "नबी ﷺ की मुहब्बत तुम्हारी बातों में रहम, लेन-देन में ईमानदारी और घर में नरमी की वजह बने।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-27",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "لا تغتر بعبادتك حتى تنسى أن تسأل الله قبولها وأن يحفظك من الكبر.",
+            "english": "Never become so proud of your worship that you forget to ask Allah to accept it and protect you from arrogance.",
+            "hindi": "अपनी इबादत पर इतना ग़ुरूर मत करो कि अल्लाह से उसकी क़ुबूलियत और तकब्बुर से हिफ़ाज़त माँगना भूल जाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-28",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "ما أجمل أن تحب الله إلى حد يدفعك إلى كظم غيظك حين تكون قادرا على الرد بكلام جارح.",
+            "english": "There is beauty in loving Allah enough to hold back your anger when you could easily respond with hurtful words.",
+            "hindi": "अल्लाह से ऐसी मुहब्बत कितनी ख़ूबसूरत है जो तुम्हें ग़ुस्सा रोकने की ताक़त दे, जब तुम आसानी से किसी का दिल दुखाने वाली बात कह सकते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-29",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "ليكن حبك لله أعظم من رغبتك فيما حرم، مهما اشتاق قلبك إليه.",
+            "english": "May your love for Allah be greater than your desire for what He has forbidden, even when your heart longs for it.",
+            "hindi": "अल्लाह से तुम्हारी मुहब्बत उस चीज़ की ख़्वाहिश से बढ़कर हो जिसे उसने हराम किया है, चाहे तुम्हारा दिल उसे कितना भी चाहे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-30",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "وسط ضجيج الحياة، لا تنس أن لقلبك حاجة إلى ذكر الله لا يغني عنها انشغالك بكل ما تحب.",
+            "english": "Amid the noise of life, remember that even the things you love cannot replace your heart's need for the remembrance of Allah.",
+            "hindi": "ज़िंदगी के शोर में याद रखो कि तुम्हारी पसंदीदा चीज़ें भी दिल की अल्लाह के ज़िक्र की ज़रूरत पूरी नहीं कर सकतीं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-31",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "لا تجعل حيرتك تبعدك عن طلب الهداية؛ اقترب من العلم بقلب متواضع واسأل الله أن يرزقك الفهم.",
+            "english": "When questions trouble your heart, seek knowledge with humility and ask Allah to grant you understanding.",
+            "hindi": "जब सवाल तुम्हारे दिल को परेशान करें, तो आजिज़ी के साथ इल्म हासिल करो और अल्लाह से समझ अता करने की दुआ माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-32",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "قد تلامس موعظة قلوب كثير من الناس، لكن ما أجمل أن تكون أنت أول من ينتفع بها.",
+            "english": "An Islamic reminder may touch many hearts, but how beautiful it is when your own heart benefits from it first.",
+            "hindi": "दीन की कोई नसीहत बहुत से दिलों को छू सकती है, मगर कितनी ख़ूबसूरत बात है जब सबसे पहले तुम्हारा अपना दिल उससे फ़ायदा उठाए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-33",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "قد يحزن القلب المؤمن بالله أيضا؛ فلا تجعل حزن أحد مقياسا لإيمانه.",
+            "english": "A heart that believes in Allah can still grieve; never measure someone's faith by their sadness.",
+            "hindi": "अल्लाह पर ईमान रखने वाला दिल भी ग़मगीन हो सकता है। किसी के ग़म से उसके ईमान का अंदाज़ा मत लगाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-34",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "من جميل الإيمان أن تستحيي من الله في خلواتك كما تستحيي من الناس حين تكون أمام أعينهم.",
+            "english": "There is beauty in being mindful of Allah in solitude, just as you are mindful of people when they can see you.",
+            "hindi": "ईमान की ख़ूबसूरती यह भी है कि तन्हाई में तुम्हें अल्लाह का लिहाज़ रहे, जैसे लोगों के सामने तुम्हें उनका लिहाज़ रहता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-35",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "قد يكون من أجمل آثار الإيمان أن يشعر الناس بالأمان معك، حتى في غيابهم.",
+            "english": "One beautiful expression of faith is making people feel safe with you, even in their absence.",
+            "hindi": "ईमान की एक ख़ूबसूरत निशानी यह है कि लोग अपनी ग़ैरमौजूदगी में भी तुमसे ख़ुद को महफ़ूज़ समझें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-36",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "لا تجعل ذنوب الآخرين تشغلك عن عيوب قلبك التي لا تزال تحتاج إلى إصلاح.",
+            "english": "Do not let another person's sins distract you from the faults in your own heart that still need your attention.",
+            "hindi": "दूसरों के गुनाहों में इतना मत उलझो कि अपने दिल की उन कमियों को भूल जाओ जिन्हें अभी सुधारने की ज़रूरत है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-37",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "حين يرزقك الله نعمة، فليظهر شكرك في طريقة استعمالك لها، لا في كلماتك وحدها.",
+            "english": "When Allah grants you a blessing, let your gratitude show in how you use it.",
+            "hindi": "जब अल्लाह तुम्हें कोई नेमत अता करे, तो तुम्हारा शुक्र उस नेमत के इस्तेमाल में भी नज़र आए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-38",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "لا تجعل ندمك على الأيام التي فرطت فيها يحرمك من اغتنام اليوم؛ استغفر الله وابدأ من جديد بقلب صادق.",
+            "english": "Do not let regret over neglected days steal the opportunity of today. Seek Allah's forgiveness and begin again with a sincere heart.",
+            "hindi": "गुज़रे दिनों की कोताही का अफ़सोस तुम्हें आज का मौक़ा गँवाने पर मजबूर न करे। अल्लाह से मग़फ़िरत माँगो और सच्चे दिल से नई शुरुआत करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-39",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "ليخفف إيمانك بالآخرة تعلقك بمدح الناس، فإن إرضاءهم ليس غاية وجودك.",
+            "english": "Let your belief in the Hereafter soften your attachment to praise, because pleasing people is not the purpose of your existence.",
+            "hindi": "आख़िरत पर तुम्हारा ईमान लोगों की तारीफ़ से तुम्हारे लगाव को कम करे, क्योंकि लोगों को ख़ुश करना तुम्हारी ज़िंदगी का मक़सद नहीं है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "faith-40",
+        "category": "Faith",
+        "text":
+        {
+            "arabic": "اسأل الله الثبات على الإيمان لا في أوقات الشدة وحدها، بل حين يجعلك النجاح والراحة غافلا أيضا.",
+            "english": "Ask Allah for steadfast faith not only in moments of hardship, but also when success and comfort make you forgetful.",
+            "hindi": "अल्लाह से ईमान पर साबित क़दम रहने की दुआ सिर्फ़ मुश्किलों में नहीं, बल्कि तब भी करो जब कामयाबी और आराम तुम्हें ग़ाफ़िल कर दें।"
+        },
+        "reference": ""
+    }
+]

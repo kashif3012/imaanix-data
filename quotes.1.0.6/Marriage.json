@@ -1,0 +1,332 @@
+[
+    {
+        "id": "marriage-1",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "ليس الزواج سكينة دائمة، بل هو تعلم العودة إلى بعضكما بالصدق والرحمة.",
+            "english": "Marriage is not constant peace; it is learning to find your way back to each other with honesty and mercy.",
+            "hindi": "निकाह हमेशा सुकून का नाम नहीं, बल्कि सच्चाई और रहमदिली के साथ फिर एक-दूसरे के क़रीब आना सीखना है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-2",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "حين تُعامل الزوجة بكرامة في بيتها، قد تعني لها أبسط لفتات اللطف الكثير.",
+            "english": "When a wife is treated with dignity in her own home, even the smallest gestures of kindness can mean so much.",
+            "hindi": "जब बीवी को अपने घर में इज़्ज़त मिलती है, तो प्यार की छोटी-सी बात भी उसके लिए बहुत मायने रखती है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-3",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "أحيانًا يكون أعظم الدعم في الزواج أن تعين شريكك في لحظة ضعفه دون أن تشعره بالخجل.",
+            "english": "Sometimes the greatest support in marriage is helping your spouse through a moment of weakness without making them feel ashamed.",
+            "hindi": "कभी-कभी निकाह में सबसे बड़ा सहारा यह है कि अपने साथी की कमज़ोरी के वक़्त उसकी मदद करो, उसे शर्मिंदा किए बिना।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-4",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "يسعى الزوج الصالح إلى الوقوف بجانب زوجته حين تصعب الحياة، بدلًا من تركها تكافح وحدها.",
+            "english": "A righteous husband strives to stand beside his wife when life becomes difficult, rather than leaving her to struggle alone.",
+            "hindi": "नेक शौहर मुश्किल वक़्त में अपनी बीवी का साथ देने की कोशिश करता है, उसे अकेले जूझने के लिए नहीं छोड़ता।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-5",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "خيركم خيركم لأهله وأنا خيركم لأهلي",
+            "english": "The best of you are those who are best to their families, and I am the best of you to my family.",
+            "hindi": "तुम में सबसे बेहतर वह है जो अपने घरवालों के लिए सबसे बेहतर है, और मैं अपने घरवालों के लिए तुम सब से बेहतर हूँ।"
+        },
+        "reference": "Jami` al-Tirmidhi 3895"
+    },
+    {
+        "id": "marriage-6",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "تظهر أخلاقك في احترامك لشريكك، ولا سيما حين تختلف معه.",
+            "english": "Your character is revealed in the respect you show your spouse, especially when you disagree with them.",
+            "hindi": "तुम्हारे अख़लाक उस इज़्ज़त से ज़ाहिर होते हैं जो तुम अपने साथी को देते हो, ख़ासकर जब तुम दोनों की राय अलग हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-7",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "ينمو بعض أعمق الحب في الزواج من الصبر واللطف المتبادل بين الزوجين في الأيام الصعبة.",
+            "english": "Some of the deepest love in marriage grows through the patience and kindness spouses show each other during difficult days.",
+            "hindi": "निकाह की कुछ सबसे गहरी मोहब्बत मुश्किल दिनों में एक-दूसरे के साथ सब्र और नरमी बरतने से बढ़ती है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-8",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "من أنقى صور الحب أن يكون لك شريك يعينك على الثبات على دينك.",
+            "english": "One of the purest forms of love is having a spouse who helps you stay firm upon your deen.",
+            "hindi": "मोहब्बत की सबसे पाक सूरतों में से एक ऐसा हमसफ़र मिलना है जो तुम्हें दीन पर क़ायम रहने में मदद करे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-9",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "أحيانًا يكون الإصغاء إلى شريكك باهتمام صادق أول خطوة لجبر جرح لا تكفي الكلمات وحدها لجبره.",
+            "english": "Sometimes listening to your spouse with genuine concern is the first step toward healing a hurt that words alone cannot mend.",
+            "hindi": "कभी-कभी अपने साथी की बात सच्ची फ़िक्र के साथ सुनना उस ज़ख़्म को भरने का पहला क़दम होता है जिसे सिर्फ़ अल्फ़ाज़ नहीं भर सकते।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-10",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "ليس الزواج انتصارًا في كل خلاف، بل بحث عن حل عادل دون نسيان المودة بينكما.",
+            "english": "Marriage is not about winning every argument; it is about seeking a fair solution without forgetting your love for each other.",
+            "hindi": "निकाह हर बहस जीतने का नाम नहीं, बल्कि आपसी मोहब्बत को याद रखते हुए इंसाफ़ वाला हल तलाश करने का नाम है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-11",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "قد يكون بيت متواضع يسوده اللطف والشكر أثمن من بيت فخم يخلو من المودة.",
+            "english": "A modest home filled with kindness and gratitude can be more precious than a luxurious home without affection.",
+            "hindi": "नरमी और शुक्र से भरा मामूली घर उस आलीशान घर से ज़्यादा क़ीमती हो सकता है जिसमें मोहब्बत न हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-12",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "في الزواج سكينة خاصة حين يستطيع الزوجان البوح بمخاوفهما دون سخرية أو إيذاء متعمد.",
+            "english": "There is a special comfort in marriage when both spouses can share their fears without being mocked or deliberately hurt.",
+            "hindi": "निकाह में एक ख़ास सुकून होता है जब दोनों अपने डर बता सकें, बिना मज़ाक उड़ाए जाने या जानबूझकर ठेस पहुँचाए जाने के।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-13",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "قبل أن تزين بيتك الجديد بالأشياء الجميلة، اسأل الله أن يملأه بالرحمة والشكر والمودة الصادقة.",
+            "english": "Before decorating your new home with beautiful things, ask Allah to fill it with mercy, gratitude and sincere love.",
+            "hindi": "अपने नए घर को ख़ूबसूरत चीज़ों से सजाने से पहले अल्लाह से दुआ करो कि वह उसे रहमत, शुक्र और सच्ची मोहब्बत से भर दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-14",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "الصحبة الجميلة تعني حفظ كرامة بعضكما، والمواساة في الشدائد، وصون الخصوصيات من الإفشاء بلا حاجة.",
+            "english": "Beautiful companionship means protecting each other’s dignity, offering comfort in hardship and keeping private matters safe from unnecessary exposure.",
+            "hindi": "ख़ूबसूरत हमसफ़री का मतलब एक-दूसरे की इज़्ज़त की हिफ़ाज़त, मुश्किल में सहारा देना और निजी बातों को बेवजह ज़ाहिर न करना है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-15",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "الزوج الصالح نعمة لا في الدنيا وحدها، بل أيضًا بوصفه رفيقًا في السعي إلى الجنة.",
+            "english": "A righteous spouse is a blessing not only for this life, but also as a companion in striving for Jannah.",
+            "hindi": "नेक हमसफ़र सिर्फ़ दुनिया की नेमत नहीं, बल्कि जन्नत पाने की कोशिश में भी एक साथी है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-16",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا أزواجًا يذكرون أسماءنا في دعائهم، خاصة حين لا نكون معهم لنسمعهم.",
+            "english": "May Allah grant us spouses who remember our names in their duas, especially when we are not there to hear them.",
+            "hindi": "अल्लाह हमें ऐसे हमसफ़र अता करे जो दुआओं में हमारा नाम लें, ख़ासकर जब हम उन्हें सुनने के लिए पास न हों।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-17",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "حين تدعو بزوج صالح، اسأل الله أن يعينك على أن تكون أنت أيضًا الزوج الصالح الذي تتمناه.",
+            "english": "When you pray for a righteous spouse, ask Allah to help you become the kind of spouse you are praying for.",
+            "hindi": "जब नेक हमसफ़र की दुआ करो, तो अल्लाह से यह भी माँगो कि तुम्हें वैसा ही नेक हमसफ़र बनने की तौफ़ीक़ दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-18",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "بارك الله في الحب الذي يبدأ بالنكاح وينمو عبر سنوات من الدعاء المشترك والتضحيات الصامتة واللطف المتبادل.",
+            "english": "May Allah bless the love that begins with nikah and grows through years of shared prayers, quiet sacrifices and mutual kindness.",
+            "hindi": "अल्लाह उस मोहब्बत में बरकत दे जो निकाह से शुरू हो और बरसों की साझा दुआओं, ख़ामोश क़ुर्बानियों और आपसी नरमी से बढ़े।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-19",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "لا تدع فرحة الزفاف تنسيك المسؤوليات التي تصحب قبول النكاح طوال الحياة.",
+            "english": "Do not let the excitement of a wedding make you forget the lifelong responsibilities that come with saying yes to nikah.",
+            "hindi": "शादी की ख़ुशी में उन ज़िम्मेदारियों को मत भूलो जो निकाह क़ुबूल करने के साथ ज़िंदगी भर जुड़ी रहती हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-20",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "اللهم ارزقنا زواجًا لا يضطر فيه أحد الزوجين إلى التوسل طلبًا للطف والاحترام اللذين يستحقهما.",
+            "english": "May Allah grant us a marriage where neither spouse has to beg for the kindness and respect they deserve.",
+            "hindi": "अल्लाह हमें ऐसा निकाह अता करे जिसमें किसी को भी अपने हक़ की नरमी और इज़्ज़त के लिए मिन्नतें न करनी पड़ें।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-21",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "ما أجمل أن تكبر في السن بجانب من لا يزال يذكرك بالصلاة ويحمد الله على صحبتك.",
+            "english": "There is beauty in growing old beside someone who still reminds you to pray and thanks Allah for your companionship.",
+            "hindi": "कितना ख़ूबसूरत है किसी ऐसे हमसफ़र के साथ उम्र गुज़ारना जो अब भी नमाज़ याद दिलाए और तुम्हारे साथ पर अल्लाह का शुक्र करे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-22",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "قد يعبر شريكك عن حبه دون كلمة غزل واحدة حين يلاحظ تعبك ويشاركك مسؤولياتك بهدوء.",
+            "english": "A spouse who notices your exhaustion and quietly shares your responsibilities can express love without saying a single romantic word.",
+            "hindi": "जब हमसफ़र तुम्हारी थकान समझकर ख़ामोशी से तुम्हारी ज़िम्मेदारियाँ बाँट ले, तो बिना प्यार भरे अल्फ़ाज़ के भी मोहब्बत ज़ाहिर हो जाती है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-23",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "اسأل الله البركة في زواجك، ولا تنس أن تشكر شريكك على ما يفعله كل يوم من أمور بسيطة.",
+            "english": "Ask Allah for barakah in your marriage, and remember to thank your spouse for the ordinary things they do every day.",
+            "hindi": "अपने निकाह में बरकत की दुआ करो और उन छोटी-छोटी बातों के लिए हमसफ़र का शुक्रिया अदा करना मत भूलो जो वह रोज़ करता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-24",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "قد يكون انتظار الزواج موحشًا، لكن قيمتك عند الله لا تتحدد بكونك متزوجًا أم لا.",
+            "english": "Waiting for nikah can feel lonely, but your worth before Allah is not determined by whether you are married.",
+            "hindi": "निकाह का इंतज़ार तन्हा महसूस करा सकता है, मगर अल्लाह के नज़दीक तुम्हारी क़दर शादीशुदा होने या न होने से तय नहीं होती।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-25",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "اللهم أعنا على الاعتذار بصدق حين نؤذي أزواجنا، وعلى إثبات ندمنا بتغيير حقيقي في سلوكنا.",
+            "english": "May Allah help us apologize sincerely when we hurt our spouses, and prove our regret through a genuine change in behavior.",
+            "hindi": "अल्लाह हमें अपने हमसफ़र को ठेस पहुँचाने पर सच्चे दिल से माफ़ी माँगने और अपने बर्ताव में बदलाव से पछतावा ज़ाहिर करने की तौफ़ीक़ दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-26",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "الصبر في الزواج لا يعني قبول الإساءة، وطلب الأمان والمساعدة الموثوقة ليس ضعفًا في الإيمان.",
+            "english": "Sabr in marriage does not mean accepting abuse; seeking safety and trustworthy help is not a failure of faith.",
+            "hindi": "निकाह में सब्र का मतलब ज़ुल्म सहना नहीं है; अपनी हिफ़ाज़त और भरोसेमंद मदद तलाश करना ईमान की कमज़ोरी नहीं है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-27",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "اللهم أعن الزوجين عند ضيق المال على الحديث بصدق عن همومهما ومواجهة الصعوبات المالية معًا.",
+            "english": "Even when money is tight, may Allah help spouses speak honestly about their worries and face financial difficulties as a team.",
+            "hindi": "पैसों की तंगी में भी अल्लाह मियाँ-बीवी को अपनी फ़िक्र खुलकर बताने और माली मुश्किलों का मिलकर सामना करने की तौफ़ीक़ दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-28",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "المودة التي تظهرها لشريكك في الخلوة تستحق من العناية مثل الصورة الجميلة لزواجك التي تعرضها أمام الناس.",
+            "english": "The love you show your spouse in private deserves as much care as the beautiful image of marriage you share publicly.",
+            "hindi": "अकेले में अपने हमसफ़र से की जाने वाली मोहब्बत भी उतनी ही तवज्जो की हक़दार है जितनी लोगों के सामने दिखने वाली शादी की ख़ूबसूरती।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-29",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "اللهم اجبر قلوب من انتهت زيجاتهم بألم، واهدهم إلى مستقبل مليء بالكرامة والأمل.",
+            "english": "May Allah grant healing to those whose marriages ended painfully, and guide them toward a future filled with dignity and hope.",
+            "hindi": "अल्लाह उन लोगों के दिलों को सुकून दे जिनके निकाह दर्द के साथ ख़त्म हुए, और उन्हें इज़्ज़त व उम्मीद भरे मुस्तक़बिल की राह दिखाए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "marriage-30",
+        "category": "Marriage",
+        "text":
+        {
+            "arabic": "اللهم لا تجعل حبنا لبعضنا يلهينا عنك، واجمعنا في الجنة برحمتك.",
+            "english": "May our love for each other never distract us from Allah, and may He reunite us in Jannah by His mercy.",
+            "hindi": "ऐ अल्लाह, हमारी आपसी मोहब्बत हमें तुझसे ग़ाफ़िल न करे और तू अपनी रहमत से हमें जन्नत में फिर मिला दे।"
+        },
+        "reference": ""
+    }
+]

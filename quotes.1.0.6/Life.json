@@ -1,0 +1,552 @@
+[
+    {
+        "id": "life-1",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "التوكل على الله لا يعني أنك لن تخاف أبدا، بل يعني أن تواصل اتخاذ الخطوات الصحيحة رغم خوفك.",
+            "english": "Trusting Allah does not mean you will never feel afraid; it means you can keep taking the right steps despite your fear.",
+            "hindi": "अल्लाह पर भरोसे का मतलब यह नहीं कि कभी डर नहीं लगेगा, बल्कि डर के बावजूद सही क़दम उठाते रहना है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-2",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "حتى البيت المليء بالأشياء الجميلة لا يغني عن قلب شاكر لنعم الله.",
+            "english": "Even a house full of beautiful things cannot replace a heart that is grateful for Allah’s blessings.",
+            "hindi": "ख़ूबसूरत चीज़ों से भरा घर भी उस दिल की जगह नहीं ले सकता जो अल्लाह की नेमतों का शुक्र अदा करता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-3",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "حتى حين تسير حياتك على غير ما دعوت به، واصل الرجوع إلى الله برجاء وتواضع.",
+            "english": "Even when life unfolds differently from what you prayed for, keep turning to Allah with hope and humility.",
+            "hindi": "जब ज़िंदगी तुम्हारी दुआओं के मुताबिक़ न गुज़रे, तब भी उम्मीद और आजिज़ी के साथ अल्लाह की तरफ़ लौटते रहो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-4",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "الأيام التي تمر بها مسرعا لن تعود، فخصص وقتا لأعمال ترجو أن تجد ثوابها في الآخرة.",
+            "english": "The days you are rushing through will never return; make time for deeds you hope to find rewarded in the Akhirah.",
+            "hindi": "जिन दिनों को तुम जल्दबाज़ी में गुज़ार रहे हो वे लौटकर नहीं आएँगे। उन अमलों के लिए वक़्त निकालो जिनका अज्र आख़िरत में पाने की उम्मीद है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-5",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "لا تجعل تصفيق الناس أهم عندك من طلب رضا الله.",
+            "english": "Do not let the applause of people become more important to you than seeking the pleasure of Allah.",
+            "hindi": "लोगों की तारीफ़ को अल्लाह की रज़ा हासिल करने से ज़्यादा अहम मत बनने दो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-6",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "يعلمك الشكر أن تنتبه إلى النعم التي دعوت الله بها يوما ثم أصبحت تكاد تنسى شكره عليها.",
+            "english": "Gratitude teaches you to notice the blessings you once prayed for but now barely remember to thank Allah for.",
+            "hindi": "शुक्र तुम्हें उन नेमतों की क़दर करना सिखाता है जिन्हें कभी दुआ में माँगा था, मगर अब उनका शुक्र अदा करना भूल जाते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-7",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "حتى العناية ببيتك قد تكون وسيلة لطلب الأجر من الله إذا كانت بنية صادقة.",
+            "english": "Even caring for your home can become a means of seeking Allah’s reward when done with sincere intention.",
+            "hindi": "सच्ची नीयत से घर की देखभाल करना भी अल्लाह से अज्र पाने का ज़रिया बन सकता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-8",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "قد ينسى الناس كلماتك، لكن لطفك بهم في أصعب أيامهم قد يبقى في ذاكرتهم سنوات.",
+            "english": "People may forget the words you spoke, but the kindness you showed during their hardest days may remain with them for years.",
+            "hindi": "लोग तुम्हारे अल्फ़ाज़ भूल सकते हैं, मगर उनके मुश्किल दिनों में दिखाई गई तुम्हारी नरमी बरसों तक उन्हें याद रह सकती है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-9",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "احذر أن تنشغل ببناء حياتك الدنيوية حتى تهمل صلتك بالله.",
+            "english": "Be careful not to become so busy building your worldly life that you neglect your relationship with Allah.",
+            "hindi": "दुनियावी ज़िंदगी सँवारने में इतने मशगूल मत हो जाना कि अल्लाह से अपना रिश्ता ही भूल जाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-10",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "ألا بذكر الله تطمئن القلوب",
+            "english": "Indeed, in the remembrance of Allah do hearts find peace.",
+            "hindi": "बेशक अल्लाह के ज़िक्र से ही दिलों को सुकून मिलता है।"
+        },
+        "reference": "Quran 13:28"
+    },
+    {
+        "id": "life-11",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "وَمَا عِندَ اللَّهِ خَيْرٌ وَأَبْقَى",
+            "english": "What is with Allah is better and everlasting.",
+            "hindi": "अल्लाह के पास जो है वही बेहतर और हमेशा रहने वाला है।"
+        },
+        "reference": "Quran 28:60"
+    },
+    {
+        "id": "life-12",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+            "english": "Allah does not burden a soul beyond what it can bear.",
+            "hindi": "अल्लाह किसी जान पर उसकी ताकत से ज्यादा बोझ नहीं डालता।"
+        },
+        "reference": "Quran 2:286"
+    },
+    {
+        "id": "life-13",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "كل صباح تستيقظ فيه فرصة أخرى لشكر الله وإصلاح خطأ وفعل خير.",
+            "english": "Every morning you wake up is another opportunity to thank Allah, correct a mistake and do something good.",
+            "hindi": "हर सुबह जागना अल्लाह का शुक्र अदा करने, किसी ग़लती को सुधारने और कोई नेक काम करने का एक और मौक़ा है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-14",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "اسع إلى حياة أفضل، ولا تنس شكر الله على النعم الموجودة في طريقك.",
+            "english": "Seek a better life, but remember to thank Allah for the blessings already present along the way.",
+            "hindi": "बेहतर ज़िंदगी के लिए कोशिश करो, मगर इस सफ़र में मिली नेमतों पर अल्लाह का शुक्र अदा करना मत भूलो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-15",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "في سجدة بعيدا عن أعين الناس، اسأل الله القوة لإحداث التغييرات التي طالما أجلتها.",
+            "english": "In a private sajdah, ask Allah for strength to make the changes you have been postponing.",
+            "hindi": "लोगों की नज़रों से दूर सज्दे में अल्लाह से उन बदलावों की हिम्मत माँगो जिन्हें तुम लंबे अरसे से टाल रहे हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-16",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "رزقنا الله حياة لا تكلفنا فيها طموحاتنا صلاتنا ولا صدقنا ولا لطفنا.",
+            "english": "May Allah grant us a life in which our ambitions never cost us our prayers, our honesty or our kindness.",
+            "hindi": "अल्लाह हमें ऐसी ज़िंदगी दे जिसमें कामयाबी पाने की चाह हमारी नमाज़, ईमानदारी और रहमदिली छीन न ले।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-17",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "قد تصبح بعض اللحظات التي تعدها عادية اليوم ذكريات تتمنى لو استطعت أن تعيشها مرة أخرى بأي ثمن.",
+            "english": "Some of the moments you call ordinary today may become the memories you would give anything to experience again.",
+            "hindi": "आज जिन लम्हों को मामूली समझते हो, शायद कल उन्हें दोबारा जीने के लिए कुछ भी देने को तैयार हो जाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-18",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "حين تشعر أنك تأخرت في الحياة، اسأل الله الهداية بدلا من مقارنة تقدمك بتقدم الآخرين.",
+            "english": "When you feel left behind in life, ask Allah for guidance instead of comparing your progress with others.",
+            "hindi": "जब ज़िंदगी में पीछे छूटने का एहसास हो, दूसरों की तरक़्क़ी से अपनी तुलना करने के बजाय अल्लाह से रहनुमाई माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-19",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "فصل صعب لا يجعل حياتك كلها فاشلة، فاستعن بالله وابدأ بما تستطيع تغييره اليوم.",
+            "english": "A difficult chapter does not make your entire life a failure; seek Allah’s help and begin with what you can change today.",
+            "hindi": "ज़िंदगी का एक मुश्किल दौर पूरी ज़िंदगी की नाकामी नहीं है। अल्लाह से मदद माँगो और आज जो बदल सकते हो उससे शुरुआत करो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-20",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "آنس الله من يبتسمون نهارا ويقضون لياليهم في صمت يصارعون هموما لا يستطيعون شرحها.",
+            "english": "May Allah comfort those who smile through the day and spend their nights quietly struggling with worries they cannot explain.",
+            "hindi": "अल्लाह उन्हें सुकून दे जो दिन भर मुस्कुराते हैं, मगर रातों में चुपचाप ऐसी फ़िक्रों से जूझते हैं जिन्हें किसी से कह नहीं पाते।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-21",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "ليس عليك أن تفهم كل خسارة قبل أن تسمح لنفسك بالحزن وطلب الدعم والرجوع إلى الله.",
+            "english": "You do not have to understand every loss before you allow yourself to grieve, seek support and turn to Allah.",
+            "hindi": "ग़म करने, सहारा लेने और अल्लाह की तरफ़ रुजू करने से पहले हर नुकसान की वजह समझना ज़रूरी नहीं है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-22",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "أفسح في حياتك مكانا لمن يذكرونك بالله دون أن يشعروك بالخجل من معاناتك.",
+            "english": "Make room in your life for people who remind you of Allah without making you feel ashamed of your struggles.",
+            "hindi": "अपनी ज़िंदगी में उन लोगों को जगह दो जो तुम्हारी जद्दोजहद पर शर्मिंदा किए बिना तुम्हें अल्लाह की याद दिलाएँ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-23",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "قبل أن تتمنى عمرا أطول، اسأل الله أن يعينك على الانتفاع بسنوات عمرك التي بين يديك فيما ينفع.",
+            "english": "Before wishing for a longer life, ask Allah to help you use the years you already have in meaningful ways.",
+            "hindi": "लंबी उम्र की ख़्वाहिश से पहले अल्लाह से दुआ करो कि जो उम्र अभी तुम्हारे पास है उसे अच्छे कामों में गुज़ार सको।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-24",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "في الاعتراف بحاجتك إلى المساعدة كرامة، فالتوكل على الله لا يقتضي أن تحمل كل الأعباء وحدك.",
+            "english": "There is dignity in admitting that you need help; trusting Allah does not require you to carry every burden alone.",
+            "hindi": "अपनी मदद की ज़रूरत मानने में भी इज़्ज़त है। अल्लाह पर भरोसे का मतलब हर बोझ अकेले उठाना नहीं है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-25",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "وقانا الله أن نعتاد نعمه حتى لا ندرك قيمتها إلا بعد فقدها.",
+            "english": "May Allah protect us from becoming so accustomed to our blessings that we notice their value only after losing them.",
+            "hindi": "अल्लाह हमें नेमतों का इतना आदी होने से बचाए कि उनकी क़दर हमें सिर्फ़ उन्हें खोने के बाद हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-26",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "ليكن في البيت الذي تحلم ببنائه مكان للصلاة والعفو والكلام اللطيف، لا للأثاث الجميل فحسب.",
+            "english": "The home you dream of building should have room for prayer, forgiveness and gentle words, not merely beautiful furniture.",
+            "hindi": "जिस घर का ख़्वाब देखते हो उसमें सिर्फ़ ख़ूबसूरत सामान नहीं, नमाज़, माफ़ी और नरम अल्फ़ाज़ की भी जगह हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-27",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "لا تؤجل الإحسان حتى تصبح حياتك أيسر، فقد يحتاج أحد إلى الخير القليل الذي تستطيع تقديمه اليوم.",
+            "english": "Do not postpone kindness until your own life becomes easier; someone may need the little goodness you can offer today.",
+            "hindi": "भलाई को अपनी ज़िंदगी आसान होने तक मत टालो। किसी को उस थोड़ी सी नेकी की ज़रूरत हो सकती है जो आज तुम कर सकते हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-28",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "أمسية هادئة مع أحبائك نعمة تستحق شكر الله، حتى إن بقيت أحلامك الكبيرة دون تحقيق.",
+            "english": "A peaceful evening with your loved ones is a blessing worth thanking Allah for, even when your bigger dreams remain unfinished.",
+            "hindi": "अपनों के साथ सुकून भरी शाम भी अल्लाह का शुक्र अदा करने लायक़ नेमत है, चाहे तुम्हारे बड़े ख़्वाब अभी अधूरे हों।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-29",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "حين يشتد غضبك، اذكر الله قبل أن تقول كلمات قد يبقى ألمها في قلب أحد بعد أن تنساها بوقت طويل.",
+            "english": "When anger rises, remember Allah before saying words that may leave someone carrying pain long after you forget them.",
+            "hindi": "जब ग़ुस्सा बढ़े तो कुछ कहने से पहले अल्लाह को याद करो। शायद तुम्हारे भूले हुए अल्फ़ाज़ का दर्द किसी के दिल में लंबे अरसे तक रहे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-30",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "اسأل الله قلبا يفرح بنعم الآخرين دون أن ينسى الخير الموجود في حياتك.",
+            "english": "Ask Allah for a heart that celebrates the blessings of others without forgetting the goodness already present in your own life.",
+            "hindi": "अल्लाह से ऐसा दिल माँगो जो दूसरों की नेमतों पर ख़ुश हो और अपनी ज़िंदगी में मौजूद भलाई को न भूले।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-31",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "قد لا تعرف أبدا كم عنى إحسان صغير لشخص كان على وشك فقدان الأمل.",
+            "english": "You may never know how much a small act of mercy meant to someone who was close to losing hope.",
+            "hindi": "शायद तुम्हें कभी पता न चले कि तुम्हारी छोटी सी मेहरबानी उस शख़्स के लिए कितनी अहम थी जो उम्मीद खोने वाला था।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-32",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "أسأل الله أن يجعلك بعد صعوبات الحياة أكثر رحمة وتواضعا وذكرا له.",
+            "english": "May Allah make the person you become through life’s struggles kinder, humbler and more mindful of Him.",
+            "hindi": "अल्लाह ज़िंदगी की मुश्किलों से गुज़रने के बाद तुम्हें और रहमदिल, आजिज़ और अपना ज़िक्र करने वाला बनाए।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-33",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "اللهم أعنا على السعي لغد أفضل دون أن ننسى شكرك على نعم اليوم.",
+            "english": "O Allah, help us pursue a better tomorrow without forgetting to thank You for the blessings of today.",
+            "hindi": "या अल्लाह, बेहतर कल के लिए मेहनत करते हुए आज की नेमतों पर तेरा शुक्र अदा करना हमें न भूलने दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-34",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "التقدم في العمر تذكير بأن تقلل الوقت الذي تقضيه في إثبات نفسك للناس وتزيد استعدادك للقاء الله.",
+            "english": "Growing older is a reminder to spend less time proving yourself to people and more time preparing to meet Allah.",
+            "hindi": "बढ़ती उम्र याद दिलाती है कि लोगों के सामने ख़ुद को साबित करने में कम और अल्लाह से मुलाक़ात की तैयारी में ज़्यादा वक़्त लगाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-35",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "حين لا تستطيع تغيير ما حدث بالأمس، اسأل الله أن يهديك في الاختيارات التي لا تزال بيدك اليوم.",
+            "english": "When you cannot change what happened yesterday, ask Allah to guide the choices that are still yours to make today.",
+            "hindi": "जब कल का गुज़रा हुआ बदल नहीं सकते, तो आज जो फ़ैसले तुम्हारे हाथ में हैं उनमें अल्लाह से रहनुमाई माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-36",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "لا تدع كثرة مشاغلك تقنعك بأنه لم يبق وقت لذكر من منحك الوقت.",
+            "english": "Never let a busy schedule convince you that there is no time left to remember the One who granted you time.",
+            "hindi": "अपनी मसरूफ़ियत को यह यक़ीन मत दिलाने दो कि वक़्त अता करने वाले अल्लाह के ज़िक्र के लिए वक़्त ही नहीं बचा।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-37",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "رزقنا الله صداقات تيسر الطاعة وقلوبا تقبل النصيحة الصادقة وشجاعة لإصلاح عيوبنا.",
+            "english": "May Allah grant us friendships that make obedience easier, hearts that accept sincere advice and courage to correct our own faults.",
+            "hindi": "अल्लाह हमें ऐसी दोस्ती दे जो फ़रमाँबरदारी आसान करे, सच्ची नसीहत क़ुबूल करने वाले दिल और अपने ऐब सुधारने की हिम्मत दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-38",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "حين تشعر أن لا أحد يلتفت إليك في عالم يحتفي بالمال والمظاهر، تذكر أن الله يعلم صدق مساعيك الخفية.",
+            "english": "When you feel invisible in a world that celebrates wealth and appearances, remember that Allah knows the sincerity behind your quiet efforts.",
+            "hindi": "जब दौलत और दिखावे की दुनिया में तुम्हें लगे कि कोई तुम्हारी क़दर नहीं करता, याद रखो कि अल्लाह तुम्हारी ख़ामोश कोशिशों का इख़लास जानता है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-39",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "في بعض الأيام يكون أهم تقدم هو المحافظة على صلاتك وأداء مسؤولياتك ورفض الاستسلام لليأس.",
+            "english": "Some days, the most meaningful progress is keeping your prayer, fulfilling your responsibilities and refusing to give in to despair.",
+            "hindi": "कुछ दिनों में सबसे अहम तरक़्क़ी नमाज़ की पाबंदी, अपनी ज़िम्मेदारियाँ निभाना और मायूसी के आगे हार न मानना होती है।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-40",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "إن أنعم الله عليك بأكثر مما تحتاج، فتذكر من لا تزال حاجاتهم اليومية من مطالب دعائهم.",
+            "english": "If you have been blessed with more than you need, remember those whose everyday necessities are still part of their duas.",
+            "hindi": "अगर अल्लाह ने तुम्हें ज़रूरत से ज़्यादा अता किया है, तो उन्हें याद करो जिनकी रोज़मर्रा की ज़रूरतें अब भी उनकी दुआओं में शामिल हैं।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-41",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "يمكنك أن تشتاق إلى شخص بشدة وتظل تشكر الله على الوقت الذي أنعم عليك بقضائه معه.",
+            "english": "You can miss someone deeply and still thank Allah for the time you were blessed to spend together.",
+            "hindi": "किसी की बहुत याद आने के बावजूद तुम उस वक़्त के लिए अल्लाह का शुक्र अदा कर सकते हो जो उसके साथ गुज़ारना नसीब हुआ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-42",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "لا تنتظر جنازة لتتذكر قصر الحياة، بل اجعل هذا الوعي يزيد لطفك.",
+            "english": "Do not wait for a funeral to remember how short life is; let that awareness make you kinder.",
+            "hindi": "ज़िंदगी कितनी छोटी है, यह याद करने के लिए किसी जनाज़े का इंतज़ार मत करो। इस एहसास से अपने बर्ताव में नरमी लाओ।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-43",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "في الأمسيات التي تشعر فيها بالوحدة، اسأل الله الصحبة الصالحة والشجاعة للتواصل مع من تثق به.",
+            "english": "On lonely evenings, ask Allah for righteous companionship and the courage to reach out to someone you trust.",
+            "hindi": "तन्हाई भरी शामों में अल्लाह से नेक साथियों की दुआ करो और किसी भरोसेमंद इंसान से बात करने की हिम्मत माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-44",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "حياة الإيمان ليست حياة بلا أسئلة، فواصل التعلم وطلب الإرشاد الصحيح واسأل الله الفهم.",
+            "english": "A life of faith is not a life without questions; keep learning, seeking sound guidance and asking Allah for understanding.",
+            "hindi": "ईमान वाली ज़िंदगी सवालों से ख़ाली नहीं होती। सीखते रहो, सही रहनुमाई तलाश करो और अल्लाह से समझ माँगो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-45",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "حين يأتمنك أحد على ألمه، فاستمع إليه برحمة بدلا من المسارعة إلى تفسير سبب ابتلائه.",
+            "english": "When someone trusts you with their pain, listen with mercy rather than rushing to explain why their hardship happened.",
+            "hindi": "जब कोई भरोसे से अपना दर्द बताए, तो उसकी मुश्किल की वजह बताने की जल्दबाज़ी के बजाय रहमदिली से सुनो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-46",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "اللهم اجعل آخر سنواتنا عامرة بالعبادة الصادقة وإصلاح العلاقات والشكر على ما رحمتنا به.",
+            "english": "O Allah, fill our final years with sincere worship, restored relationships and gratitude for the mercy You have shown us.",
+            "hindi": "या अल्लाह, हमारी उम्र के आख़िरी बरस सच्ची इबादत, सँवरे हुए रिश्तों और तेरी रहमत के शुक्र से भर दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-47",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "الخير الذي تفعله دون أن يمدحك أحد يستحق أن تواصل فعله، ولتكن نيتك طلب الأجر من الله.",
+            "english": "The good you do when nobody praises you is worth continuing; let your intention be to seek Allah’s reward.",
+            "hindi": "जिस नेकी पर कोई तुम्हारी तारीफ़ नहीं करता उसे भी जारी रखो। तुम्हारी नीयत अल्लाह से अज्र पाने की हो।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-48",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "حين تتغير حياتك على نحو لم تتوقعه، اسأل الله أن يهدي خطواتك القادمة دون أن تفقد صدقك أو رحمتك.",
+            "english": "When life takes an unexpected turn, ask Allah to guide your next steps without losing your honesty or compassion.",
+            "hindi": "जब ज़िंदगी अचानक बदल जाए, अल्लाह से अगले क़दमों की रहनुमाई माँगो ताकि तुम्हारी ईमानदारी और रहमदिली बनी रहे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-49",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "اللهم لا تجعل حبنا لهذه الدنيا الفانية يلهينا عن الحياة الباقية التي تنتظرنا.",
+            "english": "O Allah, do not let our love for this temporary world make us careless about the everlasting life that awaits us.",
+            "hindi": "या अल्लाह, इस फ़ानी दुनिया की मुहब्बत हमें आने वाली हमेशा की ज़िंदगी से ग़ाफ़िल न कर दे।"
+        },
+        "reference": ""
+    },
+    {
+        "id": "life-50",
+        "category": "Life",
+        "text":
+        {
+            "arabic": "أعاننا الله على قضاء ما بقي من أيامنا في فعل الخير وأداء واجباتنا والاستعداد للآخرة.",
+            "english": "May Allah help us spend our remaining days doing good, fulfilling our duties and preparing for the Akhirah.",
+            "hindi": "अल्लाह हमें बाक़ी ज़िंदगी नेक काम करने, अपने फ़र्ज़ निभाने और आख़िरत की तैयारी में गुज़ारने की तौफ़ीक़ दे।"
+        },
+        "reference": ""
+    }
+]
