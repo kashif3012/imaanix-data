@@ -1,7 +1,7 @@
 {
-  "updateId": "2026-11-15-v1",
-  "latestVersion": "3.0.0",
-  "minimumSupportedVersion": "3.0.0",
+  "updateId": "2027-01-01-v1",
+  "latestVersion": "3.1.0",
+  "minimumSupportedVersion": "3.1.0",
   "title": "Update Imaanix",
   "optionalMessage": "A newer version of Imaanix is available with fixes and improvements.",
   "forcedMessage": "An update is required to continue using Imaanix.",
